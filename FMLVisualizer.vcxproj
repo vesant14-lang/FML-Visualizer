@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+ <ItemGroup Label="ProjectConfigurations"><ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration></ItemGroup>
+ <PropertyGroup Label="Globals"><ProjectGuid>{A0E84B29-CF14-43A3-81F3-723A890DDCEF}</ProjectGuid><Keyword>Win32Proj</Keyword><WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion></PropertyGroup>
+ <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+ <PropertyGroup Label="Configuration"><ConfigurationType>Application</ConfigurationType><UseDebugLibraries>false</UseDebugLibraries><PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+ <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+ <PropertyGroup><Root>$(MSBuildThisFileDirectory)</Root><OutDir>$(Root)build\</OutDir><IntDir>$(Root)build\obj\</IntDir><TargetName>FMLVisualizer</TargetName><LinkIncremental>false</LinkIncremental><PreferredToolArchitecture>x64</PreferredToolArchitecture></PropertyGroup>
+ <ItemDefinitionGroup>
+  <ClCompile><WarningLevel>Level3</WarningLevel><DebugInformationFormat>None</DebugInformationFormat><Optimization>MaxSpeed</Optimization><RuntimeLibrary>MultiThreaded</RuntimeLibrary><ExceptionHandling>Sync</ExceptionHandling><LanguageStandard>stdcpp17</LanguageStandard><FunctionLevelLinking>true</FunctionLevelLinking><AdditionalIncludeDirectories>$(Root)third_party\SDL3-3.4.14\include;$(Root)third_party\imgui;$(Root)src\fml_app;$(Root)src\fml_core;$(Root)src\fml_render;$(Root)src\tools;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories><DisableSpecificWarnings>4996;4267;4244</DisableSpecificWarnings><PreprocessorDefinitions>NOMINMAX;WIN32_LEAN_AND_MEAN;%(PreprocessorDefinitions)</PreprocessorDefinitions><AdditionalOptions>/utf-8 /bigobj /Gw %(AdditionalOptions)</AdditionalOptions><MultiProcessorCompilation>true</MultiProcessorCompilation><ProcessorNumber>2</ProcessorNumber><ObjectFileName>$(IntDir)%(Filename).obj</ObjectFileName></ClCompile>
+  <Link><SubSystem>Windows</SubSystem><EntryPointSymbol>mainCRTStartup</EntryPointSymbol><GenerateDebugInformation>false</GenerateDebugInformation><OptimizeReferences>true</OptimizeReferences><EnableCOMDATFolding>true</EnableCOMDATFolding><AdditionalDependencies>$(Root)third_party\SDL3-3.4.14\lib\x64\SDL3.lib;opengl32.lib;shell32.lib;d3d11.lib;dxgi.lib;windowsapp.lib;mfplat.lib;mfreadwrite.lib;mfuuid.lib;ole32.lib;dwrite.lib;windowscodecs.lib;comdlg32.lib;version.lib;%(AdditionalDependencies)</AdditionalDependencies></Link>
+ </ItemDefinitionGroup>
+ <ItemGroup>
+  <ClCompile Include="src\fml_runtime\Scene.cpp" />
+  <ClCompile Include="src\fml_formats\AnimateAtlas.cpp" />
+  <ClCompile Include="src\fml_formats\SparrowAtlas.cpp" />
+  <ClCompile Include="src\fml_runtime\LibraryDependencies.cpp" />
+  <ClCompile Include="src\fml_io\SafeWrite.cpp" />
+  <ClCompile Include="src\fml_io\Vfs.cpp" />
+  <ClCompile Include="third_party\pugixml.cpp" />
+  <ClCompile Include="third_party\miniz\miniz.c" />
+  <ClCompile Include="third_party\miniz\miniz_tdef.c" />
+  <ClCompile Include="third_party\miniz\miniz_tinfl.c" />
+  <ClCompile Include="third_party\miniz\miniz_zip.c" />
+  <ClCompile Include="src\fml_core\Hash.cpp" />
+  <ClCompile Include="src\fml_app\FfmpegPipe.cpp" />
+  <ClCompile Include="src\fml_app\FileDialog.cpp" />
+  <ClCompile Include="src\fml_app\GifWriter.cpp" />
+  <ClCompile Include="src\fml_app\Mp4Writer.cpp" />
+  <ClCompile Include="src\fml_app\Recents.cpp" />
+  <ClCompile Include="src\fml_app\UiText.cpp" />
+  <ClCompile Include="src\fml_app\Visualizer.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerCharacterControls.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerClipMotion.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerClipMotionUI.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerCompoundEditing.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerCompounds.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerContentTiming.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerCurves.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerDocumentIO.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerDocumentTransaction.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerEditorOperations.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerEditorTools.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerEffectAnimation.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerEffectBrowser.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerEffectCatalog.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerEffectRegions.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerEffects.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerExportActions.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerExportPreflight.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerFrameEffects.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerGroupEditing.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerGroupGeometry.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerGroups.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerHistory.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerHoverPreview.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerKeyTiming.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerLayerEditing.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerLayerKeyActions.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerLayerPanel.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerLayouts.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerMasks.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerMediaBrowser.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerMediaImport.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerMidi.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerMotion.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerParameterAudio.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerParticles.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerPatterns.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerPreciseEditing.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerPresetWizard.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerSegmentBake.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerSourceEditing.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerSpectrum.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerSpectrumSources.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerTextInspector.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerTextStyles.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerTimelineLayout.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerVideo.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerVideoTime.cpp" />
+  <ClCompile Include="src\fml_app\VisualizerWorkspace.cpp" />
+  <ClCompile Include="src\fml_audio\AudioEngine.cpp" />
+  <ClCompile Include="src\fml_render\FxShaders.cpp" />
+  <ClCompile Include="src\fml_render\GlRenderer.cpp" />
+  <ClCompile Include="src\fml_render\TextRaster.cpp" />
+  <ClCompile Include="src\fml_render\TimelineVideo.cpp" />
+  <ClCompile Include="src\fml_render\VisualizerRenderTargets.cpp" />
+  <ClCompile Include="src\fml_render\VlcVideo.cpp" />
+  <ClCompile Include="src\fml_standalone\main.cpp" />
+  <ClCompile Include="third_party\imgui\imgui.cpp" />
+  <ClCompile Include="third_party\imgui\imgui_draw.cpp" />
+  <ClCompile Include="third_party\imgui\imgui_impl_opengl3.cpp" />
+  <ClCompile Include="third_party\imgui\imgui_impl_sdl3.cpp" />
+  <ClCompile Include="third_party\imgui\imgui_tables.cpp" />
+  <ClCompile Include="third_party\imgui\imgui_widgets.cpp" />
+  <ClCompile Include="src\tools\stb_vorbis_impl.c" />
+ </ItemGroup>
+ <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+ <Target Name="RuntimeFiles" AfterTargets="Build"><Copy SourceFiles="$(Root)third_party\SDL3-3.4.14\lib\x64\SDL3.dll" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" /></Target>
+</Project>

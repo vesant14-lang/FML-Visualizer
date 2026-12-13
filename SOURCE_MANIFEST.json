@@ -1,0 +1,3710 @@
+{
+  "upstream": "Visualizer RC9.15",
+  "sources": [
+    "src/fml_runtime/Scene.cpp",
+    "src/fml_formats/AnimateAtlas.cpp",
+    "src/fml_formats/SparrowAtlas.cpp",
+    "src/fml_runtime/LibraryDependencies.cpp",
+    "src/fml_io/SafeWrite.cpp",
+    "src/fml_io/Vfs.cpp",
+    "third_party/pugixml.cpp",
+    "third_party/miniz/miniz.c",
+    "third_party/miniz/miniz_tdef.c",
+    "third_party/miniz/miniz_tinfl.c",
+    "third_party/miniz/miniz_zip.c",
+    "src/fml_core/Hash.cpp",
+    "src/fml_app/FfmpegPipe.cpp",
+    "src/fml_app/FileDialog.cpp",
+    "src/fml_app/GifWriter.cpp",
+    "src/fml_app/Mp4Writer.cpp",
+    "src/fml_app/Recents.cpp",
+    "src/fml_app/UiText.cpp",
+    "src/fml_app/Visualizer.cpp",
+    "src/fml_app/VisualizerCharacterControls.cpp",
+    "src/fml_app/VisualizerClipMotion.cpp",
+    "src/fml_app/VisualizerClipMotionUI.cpp",
+    "src/fml_app/VisualizerCompoundEditing.cpp",
+    "src/fml_app/VisualizerCompounds.cpp",
+    "src/fml_app/VisualizerContentTiming.cpp",
+    "src/fml_app/VisualizerCurves.cpp",
+    "src/fml_app/VisualizerDocumentIO.cpp",
+    "src/fml_app/VisualizerDocumentTransaction.cpp",
+    "src/fml_app/VisualizerEditorOperations.cpp",
+    "src/fml_app/VisualizerEditorTools.cpp",
+    "src/fml_app/VisualizerEffectAnimation.cpp",
+    "src/fml_app/VisualizerEffectBrowser.cpp",
+    "src/fml_app/VisualizerEffectCatalog.cpp",
+    "src/fml_app/VisualizerEffectRegions.cpp",
+    "src/fml_app/VisualizerEffects.cpp",
+    "src/fml_app/VisualizerExportActions.cpp",
+    "src/fml_app/VisualizerExportPreflight.cpp",
+    "src/fml_app/VisualizerFrameEffects.cpp",
+    "src/fml_app/VisualizerGroupEditing.cpp",
+    "src/fml_app/VisualizerGroupGeometry.cpp",
+    "src/fml_app/VisualizerGroups.cpp",
+    "src/fml_app/VisualizerHistory.cpp",
+    "src/fml_app/VisualizerHoverPreview.cpp",
+    "src/fml_app/VisualizerKeyTiming.cpp",
+    "src/fml_app/VisualizerLayerEditing.cpp",
+    "src/fml_app/VisualizerLayerKeyActions.cpp",
+    "src/fml_app/VisualizerLayerPanel.cpp",
+    "src/fml_app/VisualizerLayouts.cpp",
+    "src/fml_app/VisualizerMasks.cpp",
+    "src/fml_app/VisualizerMediaBrowser.cpp",
+    "src/fml_app/VisualizerMediaImport.cpp",
+    "src/fml_app/VisualizerMidi.cpp",
+    "src/fml_app/VisualizerMotion.cpp",
+    "src/fml_app/VisualizerParameterAudio.cpp",
+    "src/fml_app/VisualizerParticles.cpp",
+    "src/fml_app/VisualizerPatterns.cpp",
+    "src/fml_app/VisualizerPreciseEditing.cpp",
+    "src/fml_app/VisualizerPresetWizard.cpp",
+    "src/fml_app/VisualizerSegmentBake.cpp",
+    "src/fml_app/VisualizerSourceEditing.cpp",
+    "src/fml_app/VisualizerSpectrum.cpp",
+    "src/fml_app/VisualizerSpectrumSources.cpp",
+    "src/fml_app/VisualizerTextInspector.cpp",
+    "src/fml_app/VisualizerTextStyles.cpp",
+    "src/fml_app/VisualizerTimelineLayout.cpp",
+    "src/fml_app/VisualizerVideo.cpp",
+    "src/fml_app/VisualizerVideoTime.cpp",
+    "src/fml_app/VisualizerWorkspace.cpp",
+    "src/fml_audio/AudioEngine.cpp",
+    "src/fml_render/FxShaders.cpp",
+    "src/fml_render/GlRenderer.cpp",
+    "src/fml_render/TextRaster.cpp",
+    "src/fml_render/TimelineVideo.cpp",
+    "src/fml_render/VisualizerRenderTargets.cpp",
+    "src/fml_render/VlcVideo.cpp",
+    "src/fml_standalone/main.cpp",
+    "third_party/imgui/imgui.cpp",
+    "third_party/imgui/imgui_draw.cpp",
+    "third_party/imgui/imgui_impl_opengl3.cpp",
+    "third_party/imgui/imgui_impl_sdl3.cpp",
+    "third_party/imgui/imgui_tables.cpp",
+    "third_party/imgui/imgui_widgets.cpp",
+    "src/tools/stb_vorbis_impl.c"
+  ],
+  "originalInputs": {
+    "src/fml_app/FfmpegFinishPoll.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\FfmpegFinishPoll.inl",
+      "sha256": "9bb50d87ca588a6b30ed20a5498dd0b4edb746b020f45f059d32deea82b6a1e2"
+    },
+    "src/fml_app/FfmpegFramePool.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\FfmpegFramePool.hpp",
+      "sha256": "f143c3d574bed02846cc7b21cd8e4544bb62aee2b986223e41758e5a6d434481"
+    },
+    "src/fml_app/FfmpegPipe.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\FfmpegPipe.cpp",
+      "sha256": "f4be509858b84e0a1c7d7bedff6f84fc4288e6c54479fa6ab085fdf5fce8534d"
+    },
+    "src/fml_app/FfmpegPipe.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\FfmpegPipe.hpp",
+      "sha256": "7f2f4ea5b6aab11eac89f767117c259930cc54a57820a13d07474e937ae7c3a1"
+    },
+    "src/fml_app/FfmpegQueuedInput.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\FfmpegQueuedInput.hpp",
+      "sha256": "0a0e3001e38b2e256c60941667d900d5fc45e1ab5a8bfad2c1af632345de27a2"
+    },
+    "src/fml_app/UiText.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\UiText.cpp",
+      "sha256": "3ffa7866e67cc4a686fbdf6226d0ce0f05c6c08429f2dacdfaa0985c7b112c83"
+    },
+    "src/fml_app/Visualizer.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\Visualizer.cpp",
+      "sha256": "e9659c7ac5d619b381e8a15e8db00e2a0c239146b9e70d92d92defd2bed34e4b"
+    },
+    "src/fml_app/Visualizer.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\Visualizer.hpp",
+      "sha256": "583f4e2958701cf095b4aa993b7ad3c6d3ce8be78018b9ae4da3927999b11469"
+    },
+    "src/fml_app/VisualizerBakeJob.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerBakeJob.hpp",
+      "sha256": "a4a32b9b0265d39807a2a3cce2957a884e096c0a2689acca97fb9b0375cd9633"
+    },
+    "src/fml_app/VisualizerBakeStore.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerBakeStore.hpp",
+      "sha256": "0f84df4ae22084424689e7bf9aad54538fc9860bd435f85ed4134f03a3b32e83"
+    },
+    "src/fml_app/VisualizerCharacterControls.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerCharacterControls.cpp",
+      "sha256": "36d5bbd0102e576943289fe868fdbcc30995f9dea55473517f5c24d4f086e49f"
+    },
+    "src/fml_app/VisualizerClipMotion.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerClipMotion.cpp",
+      "sha256": "756f823fd55ade05c8894f378c7df0acb4b6da2df3dc80773f490f6f3ecb4174"
+    },
+    "src/fml_app/VisualizerClipMotionUI.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerClipMotionUI.cpp",
+      "sha256": "35a775c7074c6e5e5a689db209fe725f7aafc613daf07ad7903ea7c4e084880f"
+    },
+    "src/fml_app/VisualizerCompoundCache.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerCompoundCache.inl",
+      "sha256": "29dd02f34a89e22d53e842601bb5be7f1b6614030b44e901b88cc7596b6d63e7"
+    },
+    "src/fml_app/VisualizerCompoundCacheDraw.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerCompoundCacheDraw.hpp",
+      "sha256": "d5b60a6cce5274bfc9886ba56830b5847cb123a652bc10e6526019c6a0992be9"
+    },
+    "src/fml_app/VisualizerCompoundEditing.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerCompoundEditing.cpp",
+      "sha256": "dfa3bfc9ab614ffd8560acb606bc79882813b5e350267ca80de076c957590ff1"
+    },
+    "src/fml_app/VisualizerCompounds.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerCompounds.cpp",
+      "sha256": "c0ff44b302629c666a3bf992e41c2aabba5297ad0848818fdeb3ecb846a3a325"
+    },
+    "src/fml_app/VisualizerContentTiming.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerContentTiming.cpp",
+      "sha256": "e1cbcc912f61835f66252a5292457eba3efbe936a41bd433a7cecdcf5bc9dccb"
+    },
+    "src/fml_app/VisualizerCurves.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerCurves.cpp",
+      "sha256": "1a02add0e826b2b7bdc2e9f201c35bf98d40dc944075741a7e9b5b4071a69ed0"
+    },
+    "src/fml_app/VisualizerDocumentIO.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerDocumentIO.cpp",
+      "sha256": "de246cd533067aa83a5b7c987f28bfe9663c8abb3c510b4db6436ec98444db67"
+    },
+    "src/fml_app/VisualizerDocumentTransaction.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerDocumentTransaction.cpp",
+      "sha256": "d1f8f9b12fffa18e22f585f404b9ea9af6b1ef76704508fcab4722e307d11fd7"
+    },
+    "src/fml_app/VisualizerEditorOperations.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerEditorOperations.cpp",
+      "sha256": "eb57aa2bd24f485c0ece7ce2929e5e443826ecffbfc25aa5bad1db5561080b01"
+    },
+    "src/fml_app/VisualizerEditorTools.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerEditorTools.cpp",
+      "sha256": "3479ff902983e36e99a8680c9b6e4ff9267ae14056e277ad6cdba94832fdf089"
+    },
+    "src/fml_app/VisualizerEffectAnimation.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerEffectAnimation.cpp",
+      "sha256": "cfca55e569b7e5ca47a89524fccee09e69477ef207250ba445aa04d5aa82c1c9"
+    },
+    "src/fml_app/VisualizerEffectBrowser.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerEffectBrowser.cpp",
+      "sha256": "ef6e85abf997959443183096ca122bf7876113b2d1e9632c5d80715d0cf78443"
+    },
+    "src/fml_app/VisualizerEffectCatalog.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerEffectCatalog.cpp",
+      "sha256": "031af866c0817b8cdd1a2690768738913ae077e9d2ba405ce76b7157ad44e057"
+    },
+    "src/fml_app/VisualizerEffectRegions.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerEffectRegions.cpp",
+      "sha256": "4a9dd69be2d8c319bbe61d46aec83bc084c43554df6223c970f216cfa81cae7e"
+    },
+    "src/fml_app/VisualizerEffects.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerEffects.cpp",
+      "sha256": "28c7a584d15577456096aa73a8f83829d9708b788ea258e88ecee3ca0249b440"
+    },
+    "src/fml_app/VisualizerExportActions.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerExportActions.cpp",
+      "sha256": "29f1b25d102cbb7a790ee9dafa0b837cd69b2a60d6d13ac2b97df7095a1744b6"
+    },
+    "src/fml_app/VisualizerExportAudio.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerExportAudio.inl",
+      "sha256": "d07078442e1f4ada8a6e9ce61d6a3daa83fbb5acf225193d2fcf82520e3d688a"
+    },
+    "src/fml_app/VisualizerExportAudioJob.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerExportAudioJob.hpp",
+      "sha256": "1eaabcd85e1dbf73b4bd016569492a5ae9123843908876fa106974bb298cfea1"
+    },
+    "src/fml_app/VisualizerExportPreflight.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerExportPreflight.cpp",
+      "sha256": "69c2615207eea2daa7cc12374e8621f0495db392d61158f4488e018239441451"
+    },
+    "src/fml_app/VisualizerExportPump.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerExportPump.inl",
+      "sha256": "0babc83a92b8b67ecca2cf7e4ca3e6dedd9d3d583ca2482cda94b6219633eabc"
+    },
+    "src/fml_app/VisualizerExportReadback.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerExportReadback.inl",
+      "sha256": "12de92e7227383fd22066c2151f40c5386d1e3c4c73ae40764ca1d1767dec7b8"
+    },
+    "src/fml_app/VisualizerFfmpegExport.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerFfmpegExport.inl",
+      "sha256": "458eb6ffef0c9961ea556cdf340b99f657fd2002ebc172cc85a1339b50ae0185"
+    },
+    "src/fml_app/VisualizerFrameEffects.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerFrameEffects.cpp",
+      "sha256": "80c1e252e98a618dbfe65909f9fa64e86dda37f9b159fb2e3f4b4fd0df76362d"
+    },
+    "src/fml_app/VisualizerGroupEditing.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerGroupEditing.cpp",
+      "sha256": "0d887d763343a0078e10ccd3399f4e14a9f146d8a84b4742d9b4c63ab6ac5409"
+    },
+    "src/fml_app/VisualizerGroupGeometry.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerGroupGeometry.cpp",
+      "sha256": "28d762f3323a14fe6b8214bb0a2c29acf910f570f6532cebc8eec1def74e6270"
+    },
+    "src/fml_app/VisualizerGroups.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerGroups.cpp",
+      "sha256": "a76aad4e2edb0e81a96d7826963ea59518cc911678c345f61c5736e227ad404b"
+    },
+    "src/fml_app/VisualizerHistory.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerHistory.cpp",
+      "sha256": "76abb50eba5223c42fd98f28d5955a846d700202dbdce42efd3ff754d60bb5e9"
+    },
+    "src/fml_app/VisualizerHoverPreview.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerHoverPreview.cpp",
+      "sha256": "2bce44c080b9b06ac02e2c9acae157d54998de25033c4c3f7eb502477b639c90"
+    },
+    "src/fml_app/VisualizerKeyTiming.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerKeyTiming.cpp",
+      "sha256": "6cf62eff51fb6150a9ce0be2daa00ed0b8386978688e6cd07b4b12e741945709"
+    },
+    "src/fml_app/VisualizerLayerEditing.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerLayerEditing.cpp",
+      "sha256": "ee73e8956fb793690b00f3a899b52f69ae31888505bac112e9cd9de496878884"
+    },
+    "src/fml_app/VisualizerLayerKeyActions.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerLayerKeyActions.cpp",
+      "sha256": "2fbb75681073573405f0258fdd4c828e47a1d064057b84584ccbf95d73850bde"
+    },
+    "src/fml_app/VisualizerLayerPanel.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerLayerPanel.cpp",
+      "sha256": "e330615520752691d05ef66796b0ed7f28ffa9b9dce1f99ff4185f86b774dad4"
+    },
+    "src/fml_app/VisualizerLayouts.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerLayouts.cpp",
+      "sha256": "9f5a95d9afd8fd1706957475bd33b6d07ffaef9bded56930dc7ec77205ce2015"
+    },
+    "src/fml_app/VisualizerMasks.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerMasks.cpp",
+      "sha256": "f8f38044639459b954071ffaca2ea498d2894686080400a42ae393aeb32060ca"
+    },
+    "src/fml_app/VisualizerMediaBrowser.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerMediaBrowser.cpp",
+      "sha256": "e8389043d64646c6659575b2b5f8b3cdd421c8146f6f9391eff327932a88824c"
+    },
+    "src/fml_app/VisualizerMediaImport.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerMediaImport.cpp",
+      "sha256": "84d9d7cb53f0350a4992fc4059d15a29c7d8c44de9880025ce533f2bf903c66e"
+    },
+    "src/fml_app/VisualizerMotion.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerMotion.cpp",
+      "sha256": "8bcc906212b405fce25a0e3cf47c1651b8cf4b2e9f8b6d613331dc0117f41bcf"
+    },
+    "src/fml_app/VisualizerParameterAudio.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerParameterAudio.cpp",
+      "sha256": "da3a4577d675054172d48633410b7e08d23a743cc1d4673adf2e632c307a90cf"
+    },
+    "src/fml_app/VisualizerParticles.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerParticles.cpp",
+      "sha256": "99bc863ebb0d63011fd1e838f5ae54cb40e1caf2080fc60f6b7a88dfc7ef7d0e"
+    },
+    "src/fml_app/VisualizerPreciseEditing.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerPreciseEditing.cpp",
+      "sha256": "e7b35d2d4c118b73662bd50414c0de552bb000491c5aa25aa40b9039731d5bec"
+    },
+    "src/fml_app/VisualizerPresetWizard.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerPresetWizard.cpp",
+      "sha256": "dd3d7c789faa14771da7847c285e81e922f8245267922efd8ea3e3b49df9a261"
+    },
+    "src/fml_app/VisualizerPreviewQuality.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerPreviewQuality.hpp",
+      "sha256": "a087a87eccfb3a14c3db95d7dbe9b13031ab7ac4b421b750fc10d35fc66e699a"
+    },
+    "src/fml_app/VisualizerProxyCache.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerProxyCache.hpp",
+      "sha256": "6ca88312be18c273f8c89d71bd74f6eb21ca955326a5949001294f31bce4179b"
+    },
+    "src/fml_app/VisualizerProxyStore.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerProxyStore.hpp",
+      "sha256": "56a327222c9e6465e6caf6f02c0f6a63067c78266388ac3a1d3deacc50654364"
+    },
+    "src/fml_app/VisualizerSegmentBake.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerSegmentBake.cpp",
+      "sha256": "51818c5c341c3a507161f1a3c16ab82397db73eb531135db0aebf1167bd87992"
+    },
+    "src/fml_app/VisualizerSourceEditing.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerSourceEditing.cpp",
+      "sha256": "9fcda38150b15f1e0603a4cfdccab3bdf955b193728ae74e94e9bd113c5a3413"
+    },
+    "src/fml_app/VisualizerSpectrum.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerSpectrum.cpp",
+      "sha256": "0e55cfd4680861dde97a48ffede035d5c3e05154e1af3aebf0f6b7b3937989c7"
+    },
+    "src/fml_app/VisualizerSpectrumSources.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerSpectrumSources.cpp",
+      "sha256": "3b9fd8608bb54ee3a785128e352249b13c1b2302e0ba890b6241436c3a9ee816"
+    },
+    "src/fml_app/VisualizerText.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerText.hpp",
+      "sha256": "a2e689d335e31cbb106f9cee24ff1c416ebc744bcca4677d7bfa75369c0f264b"
+    },
+    "src/fml_app/VisualizerTextInspector.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerTextInspector.cpp",
+      "sha256": "9136f6db0106c79445e8117c841030191c79a8964c29ac2a43402797509c8e30"
+    },
+    "src/fml_app/VisualizerTextStyles.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerTextStyles.cpp",
+      "sha256": "b2d94d227e1c2915c7bc38b0c4a4fb14b4fe7a50b3d8cc4ec205c556a92f47e5"
+    },
+    "src/fml_app/VisualizerTimeline.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerTimeline.inl",
+      "sha256": "5431a9b804004fe6e4dd3d7ec606b9b81ab3a61b75fa730ee3e621420075fa1d"
+    },
+    "src/fml_app/VisualizerTimelineLayout.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerTimelineLayout.cpp",
+      "sha256": "724c7dcc04b22e4af89d940da490ba93323de148ee3371192b6bfeb778132e83"
+    },
+    "src/fml_app/VisualizerVideo.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerVideo.cpp",
+      "sha256": "c3a908243d8d7bf57feb5b464333033860f241088772b5d0af317d1e1a8a041b"
+    },
+    "src/fml_app/VisualizerVideoRuntime.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerVideoRuntime.hpp",
+      "sha256": "da5e27ad023cffa4b5c9f9a3a51728d5c9da1a1e6687006f9b29ef23476e90e5"
+    },
+    "src/fml_app/VisualizerVideoTime.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerVideoTime.cpp",
+      "sha256": "f967b74ca98d551a25bf5f4054373e57e6061563fcd83a079a63d13380a6ea28"
+    },
+    "src/fml_app/VisualizerWidgets.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerWidgets.hpp",
+      "sha256": "8acbdf803f585037c1cec3daf1c043768a861d89d334e5eb359fe2840c1a60b9"
+    },
+    "src/fml_app/VisualizerWorkspace.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_app\\VisualizerWorkspace.cpp",
+      "sha256": "10c6e048eb080dce35cc720fc8c785b8c581e31292169194379c9c2aaa5d97c6"
+    },
+    "src/fml_audio/AudioEngine.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_audio\\AudioEngine.cpp",
+      "sha256": "f3d5528b3614a6097c192b5a0bc93269dcde29872d6958d9b13a8bd4e6dcfe5c"
+    },
+    "src/fml_core/AudioSpectrumWindow.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\AudioSpectrumWindow.hpp",
+      "sha256": "210425a98f3e030e1d3e92524f981dc9da6366a0e684b093e2ab8c287574f193"
+    },
+    "src/fml_core/CreativeFx.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\CreativeFx.hpp",
+      "sha256": "f84952e2b13c13ad7b50ce1488197912f161c8fe28033503ca5ddc410dcac3ec"
+    },
+    "src/fml_core/CreativePassTiming.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\CreativePassTiming.hpp",
+      "sha256": "674cbc655ce1c7a44d56347e77f70bff754d5b03a42dc30e7c86ce10006a8837"
+    },
+    "src/fml_core/FrameReadbackPixels.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\FrameReadbackPixels.hpp",
+      "sha256": "5d15f330646ca930757aa4ff1d8bd64d76e8e3236fd96ecb772266ebba2352d0"
+    },
+    "src/fml_core/Pcm16WaveStream.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\Pcm16WaveStream.hpp",
+      "sha256": "964fa5c7e387e0a2a2cfffe1931626582991c8c4e37f48f7a5bc7461f9591575"
+    },
+    "src/fml_core/Pcm16WaveWriter.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\Pcm16WaveWriter.hpp",
+      "sha256": "0cab37e3db82aee2c64f14ef33649644cb585e21f01c196d047b6cd66b9b9786"
+    },
+    "src/fml_core/VisualAdaptivePreview.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualAdaptivePreview.hpp",
+      "sha256": "07119c38a988b0f18f598cbe0bc2b9a8c2dfd41d04e929c73efe3eb54bb1bfe4"
+    },
+    "src/fml_core/VisualAffine2D.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualAffine2D.hpp",
+      "sha256": "0aa19e12734dfc38a128064b2647392c1b9ec36f1ada25efd59bd85106e4fd05"
+    },
+    "src/fml_core/VisualAudioGroupBake.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualAudioGroupBake.hpp",
+      "sha256": "08bf04aa9819ee6a5730147515505ec2875edc4009d52a9164f32749ba3adae5"
+    },
+    "src/fml_core/VisualBakePlan.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualBakePlan.hpp",
+      "sha256": "78f9910944edc1e09d86f225712c8f005e3c3f114c1c183acf50a2697ff48f29"
+    },
+    "src/fml_core/VisualCharacterTiming.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualCharacterTiming.hpp",
+      "sha256": "b620cd92d7374a23777584637f014ed04976865fed1a9d8e817dc741a4b9887d"
+    },
+    "src/fml_core/VisualClipMotion.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualClipMotion.hpp",
+      "sha256": "96e546539093f18bf2790481742b007da15f3654a1828b73bb719782a414d0b4"
+    },
+    "src/fml_core/VisualClipMotionIO.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualClipMotionIO.hpp",
+      "sha256": "8116b6de405b5959c2722224c3e63ccd85700ffd586343cc46b20b432eea1888"
+    },
+    "src/fml_core/VisualContentTiming.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualContentTiming.hpp",
+      "sha256": "2964bb954a00bdd4a17ed31782d24280e5c78562a2ddf2c2afb019f4403fff6a"
+    },
+    "src/fml_core/VisualContentTimingJson.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualContentTimingJson.hpp",
+      "sha256": "c8ffe37e09a1dad12e4b31946f3587924d6f3e4667518999830a72025a88db91"
+    },
+    "src/fml_core/VisualControlIO.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualControlIO.hpp",
+      "sha256": "fded4e7c7bb85bfb38c4627e687fe38d384ccbbee3211701fede1b245e8cf3d5"
+    },
+    "src/fml_core/VisualEditorOperations.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualEditorOperations.hpp",
+      "sha256": "25e49f757753dd1ea1f1be12d7e937fe7ba84d32db51f0b9ba803cb35cf0d2d0"
+    },
+    "src/fml_core/VisualEffectPlacement.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualEffectPlacement.hpp",
+      "sha256": "677770d951d25f5945448b3c2fac2536eeafd5eec4969f8127d9e1354ba3afe5"
+    },
+    "src/fml_core/VisualEffectPlan.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualEffectPlan.hpp",
+      "sha256": "699e449de86d9b538ba3a6f1595ec084fb65c3dd69101f11d5a14b0b1774f610"
+    },
+    "src/fml_core/VisualExportCompletion.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualExportCompletion.hpp",
+      "sha256": "72700ab1eb2c8c9930522fd7f21384013af5cbfbad412aa5af73a841ace7f6e2"
+    },
+    "src/fml_core/VisualGroupTranslationBake.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualGroupTranslationBake.hpp",
+      "sha256": "b4ad6968d4f8685460964c2120d2cc2a58e412c7e4255bba1c2fd44c84d5c563"
+    },
+    "src/fml_core/VisualHoverClock.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualHoverClock.hpp",
+      "sha256": "232948b39a320aeb9fad3b27a0628a0472126a347dfa36766e447e25e3da294e"
+    },
+    "src/fml_core/VisualLayerEditing.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualLayerEditing.hpp",
+      "sha256": "77d63dc6959329c77368ce9928db2fda4085f8a5c16dcc78a82961b143e5a997"
+    },
+    "src/fml_core/VisualMask.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualMask.hpp",
+      "sha256": "1454a9cd0d8fd19a35567763771078b136bcc930645e031387871b3f9adee44a"
+    },
+    "src/fml_core/VisualMaskIO.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualMaskIO.hpp",
+      "sha256": "e7b2dcdfbc620542bbed59724b1848bf3274f95127d91a5971612af86dbe7362"
+    },
+    "src/fml_core/VisualMaskProperties.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualMaskProperties.hpp",
+      "sha256": "ea8799144b70205586479b74d7681716a3a7065ea19b752bf75af49c06fb5aee"
+    },
+    "src/fml_core/VisualMediaValidation.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualMediaValidation.hpp",
+      "sha256": "4247ad775efb020129cfc109a12a5aac2a2d7c2edccf2cec290dd387bc30078f"
+    },
+    "src/fml_core/VisualParameterAudio.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualParameterAudio.hpp",
+      "sha256": "7c9c9eec7002d95a107273723962be317f6fd96153a7d5eeb3c3ba6c45d26009"
+    },
+    "src/fml_core/VisualParticles.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualParticles.hpp",
+      "sha256": "507f657ca1889ca50d60019d245a65e29d4125a285a3ce05ec1b529b333cb8b7"
+    },
+    "src/fml_core/VisualParticleTriggers.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualParticleTriggers.hpp",
+      "sha256": "5bb30f98d9356ae39931fc78972fb3a4a86bdcb8e6e7430276d2e8845020c894"
+    },
+    "src/fml_core/VisualPreviewResolution.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualPreviewResolution.hpp",
+      "sha256": "0d034a30866b849bb8d24f310da8f0871c1c5749220ef3d7d215e6b3d3db9825"
+    },
+    "src/fml_core/VisualRipplePlan.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualRipplePlan.hpp",
+      "sha256": "15d0c5ea03588e1ce458938c8b4626412c2e30d723677ad0c2443c3a8a98062c"
+    },
+    "src/fml_core/VisualSceneGraph.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualSceneGraph.hpp",
+      "sha256": "8a0dd363a1f89729e8b936837258274e81ebece2c02d5cd57d103f136fddc674"
+    },
+    "src/fml_core/VisualSoftFilters.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualSoftFilters.hpp",
+      "sha256": "37c6c2dd194ce6026b04366467ec4bf5f9b2f92c01636a0f64ff66cbc9ec389b"
+    },
+    "src/fml_core/VisualSourceRange.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualSourceRange.hpp",
+      "sha256": "9485e2357ca9fa5ca0e80723f54e502d4eb03a0c23774fefb140ac52b0770c0b"
+    },
+    "src/fml_core/VisualSpectrumAnalysis.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualSpectrumAnalysis.hpp",
+      "sha256": "a422f0cd80fe783f0751736927aec4317c37cc0e1560b583843fde46d5cebc83"
+    },
+    "src/fml_core/VisualSpectrumCache.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualSpectrumCache.hpp",
+      "sha256": "b4cca3c77fef05d4ccb8d1b55622d21064ff1d47e0ad94969072d6aa16d88b46"
+    },
+    "src/fml_core/VisualSpectrumResponse.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualSpectrumResponse.hpp",
+      "sha256": "486524c8e718a9dfe21209bb9fafe123354e32781c98f3e3d706da2542db78b9"
+    },
+    "src/fml_core/VisualTimelineLayout.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualTimelineLayout.hpp",
+      "sha256": "e16a37a486d4a5127a28533fd3abc36e4d8a426c2b95ce5fa9d5ef8616824786"
+    },
+    "src/fml_core/VisualTimelineScope.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualTimelineScope.hpp",
+      "sha256": "2697b6849286a13b6656d26dcecd3e7bc7741d816bc2fb3e389440a529127831"
+    },
+    "src/fml_core/VisualVideoTime.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_core\\VisualVideoTime.hpp",
+      "sha256": "e0eacc9259010a0f559f258d9cc1de8fe8301322ed16faf7dc675f259a7e7743"
+    },
+    "src/fml_formats/VisualParticleJson.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_formats\\VisualParticleJson.hpp",
+      "sha256": "732f42531ecabf2a5b3d643c329f35a58247dad0bf96166c7d5648c11479ccce"
+    },
+    "src/fml_render/BlackBarsShader.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\BlackBarsShader.hpp",
+      "sha256": "36ea018cd1ba6531b3be77e7cb1a5684db2d89ea814eb23264e70d000aed40cf"
+    },
+    "src/fml_render/BlurPassShader.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\BlurPassShader.hpp",
+      "sha256": "7183729599b2f9f28b275e8d85d3732fabde4ef252e6288e4e039f837cc122a1"
+    },
+    "src/fml_render/Creative50Shaders.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\Creative50Shaders.hpp",
+      "sha256": "27f9041dff284b09dc65232292f4b9bd53b6429300f114b886cf50e2a4b05f1c"
+    },
+    "src/fml_render/CreativeFxShader.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\CreativeFxShader.hpp",
+      "sha256": "bb890ef2caa69871060f1d87c4ef1c88b9d5d95ec7e19d2c3ceac797a79ef30d"
+    },
+    "src/fml_render/FxShaders.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\FxShaders.cpp",
+      "sha256": "80c70f656defcf30da69ac59cefe0d6eec5858249110d4fda624d85906f0eaae"
+    },
+    "src/fml_render/GlRenderer.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\GlRenderer.cpp",
+      "sha256": "8519df9e86b70cbaf107d481a472f055b384ad468d85504ccc5ba20ebe2a8fee"
+    },
+    "src/fml_render/GlRenderer.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\GlRenderer.hpp",
+      "sha256": "8862cf79fdd7ab967be2ef44855045928d4f0e22a1708bd758734f832273c042"
+    },
+    "src/fml_render/GlRendererReadback.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\GlRendererReadback.inl",
+      "sha256": "a18d4946b590e9d3d94f920f5e0c2d5abe0e7ad2955e5a9a3ccdac8cfde2d9e7"
+    },
+    "src/fml_render/GpuFrameReadback.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\GpuFrameReadback.hpp",
+      "sha256": "525575a0ef29be6d191cac2a31b1ba8bf109849858dd8a57f010c81b837c7480"
+    },
+    "src/fml_render/GpuPreviewTimer.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\GpuPreviewTimer.hpp",
+      "sha256": "3253f245a5ca2cb8056b5d6e81c6ab4cf6e5eb984b6ed9639def8ad33a5d121f"
+    },
+    "src/fml_render/ImGuiStagedTextures.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\ImGuiStagedTextures.hpp",
+      "sha256": "9849eaa7126549f6472d299f6a8f170b55b553cf31d4bb30e75c9ce244861e8a"
+    },
+    "src/fml_render/SharedTimelineVideoPool.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\SharedTimelineVideoPool.hpp",
+      "sha256": "b07c12e4579f5204a8aea00a60fec98f64ce29b54eeabcb1dfdcd9bd8f6181be"
+    },
+    "src/fml_render/TimelineVideo.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\TimelineVideo.cpp",
+      "sha256": "2ee6f633a7ab18460cbba8f8bd6716ead9f47f628518657e8315290268bba5a0"
+    },
+    "src/fml_render/TimelineVideo.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\TimelineVideo.hpp",
+      "sha256": "785eaf2ae3fd6aa1a9e17a411c1cdfb6e72e93fb365306750f4f0e391bfa19e0"
+    },
+    "src/fml_render/TubeTVShader.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\TubeTVShader.hpp",
+      "sha256": "9f0b07e4055a1d8e02fd83165a31103600f243ffe29cb33eb9f8d13da2e27989"
+    },
+    "src/fml_render/VisualizerCompoundCache.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\VisualizerCompoundCache.hpp",
+      "sha256": "c84987494928d58af39a41afe830110263763bb5a60909676f35a5b76f9dc04e"
+    },
+    "src/fml_render/VisualizerCompoundCacheGpu.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\VisualizerCompoundCacheGpu.inl",
+      "sha256": "4caed9ca8acfa0eccb50728b69b49501e91e9c0600826bb479b58f3b09d05e8d"
+    },
+    "src/fml_render/VisualizerEffectRegion.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\VisualizerEffectRegion.inl",
+      "sha256": "8be1cdd3aef4a75c3997b9ec9cf0bddc5bbb5195fa9cd70f5f15df20a6ba831a"
+    },
+    "src/fml_render/VisualizerExtraShaders.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\VisualizerExtraShaders.hpp",
+      "sha256": "ec03e7d58ac9c155e493a97755ddcb76ff1849d981e44ab8cc9cd2d211614838"
+    },
+    "src/fml_render/VisualizerMaskShader.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\VisualizerMaskShader.hpp",
+      "sha256": "0d743dc79f9c971d2d13f24cbd774514499e661beae041f28e5418ad4315c410"
+    },
+    "src/fml_render/VisualizerPassShaders.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\VisualizerPassShaders.hpp",
+      "sha256": "ee2c77d13c635c151c4899c2ed17b5285c82eb30048fe8c284ac174886b555b9"
+    },
+    "src/fml_render/VisualizerRenderTargets.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\VisualizerRenderTargets.cpp",
+      "sha256": "41faa2fa16eefc3cbedcc65dbc9db03806c2264d0794f9bbdeb5166ef9dd9da9"
+    },
+    "src/fml_render/VisualizerRenderTargets.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\VisualizerRenderTargets.hpp",
+      "sha256": "3dca63dd0580c9d842461bb9616842485e4ca5232a2e8cafecfb18e7089ab268"
+    },
+    "src/fml_render/VlcVideo.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\01_INTEGRAR_EN_FML\\src\\fml_render\\VlcVideo.cpp",
+      "sha256": "c6c6fe55e43c71b19460197cf5de630c07c3d2deed9b5385bdca3b5aff2030b6"
+    },
+    "src/fml_standalone/main.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\02_STANDALONE_REFERENCIA\\src\\fml_standalone\\main.cpp",
+      "sha256": "b4ade8e9ddcae8342f5700f3a12c205766ad7a0495a6964f64223bbd11a0eccb"
+    },
+    "src/fml_standalone/StandaloneAudioHost.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\02_STANDALONE_REFERENCIA\\src\\fml_standalone\\StandaloneAudioHost.hpp",
+      "sha256": "b7e09ad8c6f8a94947527f8410b504fee69f7c01663c22eef2e0e90d204966d5"
+    },
+    "src/fml_standalone/VisualizerPerformanceProbe.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\02_STANDALONE_REFERENCIA\\src\\fml_standalone\\VisualizerPerformanceProbe.hpp",
+      "sha256": "172bc6999766a8ce4daabc2e87229c63043789fc8da900738dd3383c7b2a1589"
+    },
+    "src/fml_standalone/VisualizerStandaloneBridge.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\02_STANDALONE_REFERENCIA\\src\\fml_standalone\\VisualizerStandaloneBridge.hpp",
+      "sha256": "2685768b6add4fc41e35dc8082cd179d2f46c4bd90ad01b891cc6da157a8522e"
+    },
+    "src/tools/CreativePassTimingChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\CreativePassTimingChecks.hpp",
+      "sha256": "4bea2224c3a7bffb1606861f20a8da5cfdb71fc818d625fbcddc416eeceb99e2"
+    },
+    "src/tools/FfmpegPollingChecks.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\FfmpegPollingChecks.inl",
+      "sha256": "96cab793a0afeaaf51e51b6f66b2cd5e7a878257ab812e58b9980d68bd2d170d"
+    },
+    "src/tools/fml_bakecheck.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\fml_bakecheck.cpp",
+      "sha256": "355c2b1717d1f8f16790514f6a3a87d76d2bbb3a4b3cd2e68851bd7490454f51"
+    },
+    "src/tools/fml_performancecheck.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\fml_performancecheck.cpp",
+      "sha256": "93af8473a9099fd8aedf146aca9475dcd6c36bcec6637c3ca690652b29fba760"
+    },
+    "src/tools/fml_proxycheck.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\fml_proxycheck.cpp",
+      "sha256": "8fd58876d0d06c0f5c5dc221572c853a1b5341580376c661d751bb5564cbb71e"
+    },
+    "src/tools/fml_queuecheck.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\fml_queuecheck.cpp",
+      "sha256": "417f1b9a960da87a14fe52688b44d7f8ed59475279651606c3098593b70aea88"
+    },
+    "src/tools/fml_rejectedrender.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\fml_rejectedrender.cpp",
+      "sha256": "7a7c96196a53d2d381172f12cc6094a3f4a06fac4dd7d70eabdfb0eead0fed72"
+    },
+    "src/tools/fml_renderpixelcheck.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\fml_renderpixelcheck.cpp",
+      "sha256": "427270c37b8b941a25011f12e6b100c28be6f6728cbd6c44493b864f746cab94"
+    },
+    "src/tools/fml_timelinevideocheck.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\fml_timelinevideocheck.cpp",
+      "sha256": "7900bcd960e929814cc09b67986228fc22abefaddf1c692a789b91d3451c9d83"
+    },
+    "src/tools/fml_timelinevideopolicycheck.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\fml_timelinevideopolicycheck.cpp",
+      "sha256": "6dfce30ec4b2abad1f048302786ce3e62dd34099dde80681db5df733e9edc3e0"
+    },
+    "src/tools/fml_timelinevideopolicycheck.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\fml_timelinevideopolicycheck.hpp",
+      "sha256": "f4dcdafb92c78ba0bbc5b00e65670dda3afa91c9e2da318560dd0a5d9681d4a3"
+    },
+    "src/tools/fml_uitextcheck.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\fml_uitextcheck.cpp",
+      "sha256": "bb186244aec0471aceea8601bd1ba8c168bd38321b9cc666896c5241c64868d8"
+    },
+    "src/tools/fml_visualizeruicheck.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\fml_visualizeruicheck.cpp",
+      "sha256": "d3ca4a7eadf2376396908cb6b65dbce84feb343d0f1f63b941671b4c69d7988a"
+    },
+    "src/tools/fml_visualizerv2check.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\fml_visualizerv2check.cpp",
+      "sha256": "dbb713643ced681f92fa80b3b512699a48a17c5ec14b5c20ece4130e929065d8"
+    },
+    "src/tools/PcmWaveStepChecks.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\PcmWaveStepChecks.inl",
+      "sha256": "274da42c3280d839237398fba956419637358e6921d1ab31ab3c1874373d2bd4"
+    },
+    "src/tools/PcmWaveStreamChecks.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\PcmWaveStreamChecks.inl",
+      "sha256": "fa026556c4bc0db4aae5e66c28bcecaa3e1f904705a4795b800e213987321a6d"
+    },
+    "src/tools/VisualEditorOperationsChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualEditorOperationsChecks.hpp",
+      "sha256": "3da595bcaaf6c8ec7582ed22c2aef46c231f807b917656a3b51f39871af4e208"
+    },
+    "src/tools/VisualizerAudioPreparationChecks.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerAudioPreparationChecks.inl",
+      "sha256": "57253aef72b9e75c4cf5d77eb5c865043e264a5f9ec8b8bc4e8a1b4f1865c011"
+    },
+    "src/tools/VisualizerBakeGpuChecks.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerBakeGpuChecks.inl",
+      "sha256": "1deba6e36687be857ccfe14da4b52724c44576e46f20869a476dbcba8b4f0ada"
+    },
+    "src/tools/VisualizerClipMotionChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerClipMotionChecks.hpp",
+      "sha256": "ba50dcf11dae511c719763d57ecc26035f9db933c908beab4904e06af404414c"
+    },
+    "src/tools/VisualizerCompoundCacheChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerCompoundCacheChecks.hpp",
+      "sha256": "bbb34009a9afe2311666b3992f4aa3cf203384ddc86312660ed80ab9140d5b85"
+    },
+    "src/tools/VisualizerCompoundChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerCompoundChecks.hpp",
+      "sha256": "436fe43d587f46201f4ecace670c537a7da0a4ebb48d44fbc55ca13283bd70a2"
+    },
+    "src/tools/VisualizerCompoundEditingChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerCompoundEditingChecks.hpp",
+      "sha256": "64ea51c6859f2e51c06458b0de6e7912ed13a26f2221335ffe2c76061e4f961a"
+    },
+    "src/tools/VisualizerControlChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerControlChecks.hpp",
+      "sha256": "b76dce096d7b6fc41655197f5a6af76ff271f92ccc604c72bf3ba76223b67274"
+    },
+    "src/tools/VisualizerCreative50Checks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerCreative50Checks.hpp",
+      "sha256": "8c0a3e816a8cd33aff1b09d4b04bd4a0f91b5d12e9ac1b2e78bec732f4640ddb"
+    },
+    "src/tools/VisualizerEditorHighPriorityChecks.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerEditorHighPriorityChecks.inl",
+      "sha256": "72f315de2b969e1bbcac380ec580de90dc4586508ea4b263a3175359ccafdd82"
+    },
+    "src/tools/VisualizerEditorOperationChecks.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerEditorOperationChecks.inl",
+      "sha256": "fbeb14460d4b95edcec300d2510dd0b9534b82558fd49cb4bbf3a9ac0079798b"
+    },
+    "src/tools/VisualizerEffectAnimationChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerEffectAnimationChecks.hpp",
+      "sha256": "77671b83ff5ba16990192e701a40da08754a5857003b425b15e72ac9d720baaf"
+    },
+    "src/tools/VisualizerEffectPhaseChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerEffectPhaseChecks.hpp",
+      "sha256": "03247850782bdd2fac1811630803ebe54c3cf90cc6b56b95ff712225ae2ebf6f"
+    },
+    "src/tools/VisualizerExportAudioChecks.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerExportAudioChecks.inl",
+      "sha256": "dc16ce541b7d8452f8698844890df8c726a92da5882bfcda4574d803e1021e3b"
+    },
+    "src/tools/VisualizerExportPumpChecks.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerExportPumpChecks.inl",
+      "sha256": "bf3c7f5e8e8a2124c9a8e7621c5034885086c6860fce1901705026be62b540b0"
+    },
+    "src/tools/VisualizerGpuGallery.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerGpuGallery.hpp",
+      "sha256": "0d6bb0e710f20ed4cf7c473551a7f17acd8a25b6ec1a80970eacdfdaeebb3b32"
+    },
+    "src/tools/VisualizerGroupBakeModelChecks.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerGroupBakeModelChecks.inl",
+      "sha256": "74755b3d2cf8e60f9ef4f8e4925bd456909b30acbb33e28d253e95e04c6f21c2"
+    },
+    "src/tools/VisualizerGroupBakeRenderChecks.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerGroupBakeRenderChecks.inl",
+      "sha256": "b739cf2cf911e43664849f4712a720c9ad115ecd9083b12105d2f86e952496e7"
+    },
+    "src/tools/VisualizerGroupCachePhaseChecks.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerGroupCachePhaseChecks.inl",
+      "sha256": "9ed5f7a6f70c536a1bb65a93b4d73a4f894f1f64a4f08442a71a28c51820194c"
+    },
+    "src/tools/VisualizerHoverChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerHoverChecks.hpp",
+      "sha256": "c2d51413906d3086975b591b07978153151fd1779ada961309f831ba79799ba2"
+    },
+    "src/tools/VisualizerMaskChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerMaskChecks.hpp",
+      "sha256": "783e2e8b722fc87b2b3e542e3729541068e287d758db9a44b10b40d08430dc17"
+    },
+    "src/tools/VisualizerMotionChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerMotionChecks.hpp",
+      "sha256": "4eeea9c832ab9f5f7e3af69ee6686ea3a31e2a402a2f63219cc8e52e9e49b8ee"
+    },
+    "src/tools/VisualizerParticleIntegrationChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerParticleIntegrationChecks.hpp",
+      "sha256": "e08635bf72506798b83f5961c89a21675173db938ff6b86580f2153982810852"
+    },
+    "src/tools/VisualizerPreciseEditingChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerPreciseEditingChecks.hpp",
+      "sha256": "fcd69cdfb873eb0efb24e221bbfe85415e61d86f77681d423a6bb1be8630faac"
+    },
+    "src/tools/VisualizerReadbackChecks.inl": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerReadbackChecks.inl",
+      "sha256": "5d3abc8417ac9199a2dfb04966a890ee13fe7b179a8969e62faf1690a3fefcc0"
+    },
+    "src/tools/VisualizerRejectedAdvanced.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerRejectedAdvanced.hpp",
+      "sha256": "d249c6c4bfac6360b177d0b60b72ae45a0f4b04417334e19ff455431b7805971"
+    },
+    "src/tools/VisualizerSpectrumRoutingChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualizerSpectrumRoutingChecks.hpp",
+      "sha256": "4b86759331db998a68f5d8ff0346ae8d402a56f9195e12fd7d1d7014c5ceae6e"
+    },
+    "src/tools/VisualParticleChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualParticleChecks.hpp",
+      "sha256": "6862b078eba1dbcf23f892901be428ecb9ffe4d3dc9efce8d7ebb2792ba57e37"
+    },
+    "src/tools/VisualPerformanceChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualPerformanceChecks.hpp",
+      "sha256": "0e9cdc2b68f489c1848ad7062899facf081e744d5808368d61828f0eeabf1414"
+    },
+    "src/tools/VisualTimelinePerformanceChecks.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\03_PRUEBAS\\src\\tools\\VisualTimelinePerformanceChecks.hpp",
+      "sha256": "24fb564d3fd06b8372d0804d44cc4ea692350c76e82f09963ea1c7e52cfb80a7"
+    },
+    "src/fml_app/UiText.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\UiText.hpp",
+      "sha256": "fe0b87f0ef74af486f206326295c6d4de04f9f14fc10912a242902c41d5febbd"
+    },
+    "src/fml_core/VisualClassicFx.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\VisualClassicFx.hpp",
+      "sha256": "79ae1fcd0f03e2d877640c5a8b856321e0250f79eddb50257f02f429eb55efde"
+    },
+    "src/fml_core/VisualTextShape.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\VisualTextShape.hpp",
+      "sha256": "6832aa890d0b6eec317649810ac462220138d647f7e0b12a85c159d2ab724933"
+    },
+    "src/fml_app/UiPopup.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\UiPopup.hpp",
+      "sha256": "78d076ab85d673b699ffe7ac610837d8c75c9cf9ac8d7ad8ac9b6e76a6262a9c"
+    },
+    "src/fml_app/FileDialog.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\FileDialog.hpp",
+      "sha256": "087adaf332d9add4af7e23bd3664b84a79517d7e2e8dafe62fec0fe0c93cf716"
+    },
+    "src/fml_app/LooseSheet.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\LooseSheet.hpp",
+      "sha256": "7c317ae0b850c4d9936d93dcdf22aac719b2a636b9f2bfcdeb2f79606df5199e"
+    },
+    "src/fml_core/Diagnostics.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\Diagnostics.hpp",
+      "sha256": "d2a52722e62a531cc94bdc6c3f590f125041e751c2aa6200aa68562f8c074d61"
+    },
+    "src/fml_render/TextRaster.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_render\\TextRaster.hpp",
+      "sha256": "286c444cb009c8b8a66f3fd6c6168cd28c5d84c16d7535082e7e517cab5f9cf0"
+    },
+    "src/fml_render/VlcVideo.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_render\\VlcVideo.hpp",
+      "sha256": "b9a1c6dbb9d5fe369469082869273d58eeed6e1f653f19da9e70693b06d08af2"
+    },
+    "src/fml_formats/VisualPatternsJson.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\VisualPatternsJson.hpp",
+      "sha256": "327c3defce39f8a55b1a7c13d86a76f4d8ae03d600d4162af61771fa628c57d5"
+    },
+    "src/fml_core/VisualPlacement.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\VisualPlacement.hpp",
+      "sha256": "c61cb19ba99e22af0c40bea72575e7ddc985398a8c971817ac89f5bdca6a2eb6"
+    },
+    "src/fml_core/VisualImpulse.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\VisualImpulse.hpp",
+      "sha256": "5e31f56c525dbe3fd143511f5f0b5fb45715b62f76514720d9622c43398492af"
+    },
+    "third_party/imgui/imgui.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\imgui\\imgui.h",
+      "sha256": "a99b41a3d3cb7375ca2b620664df8ebbff28abf45dfc76809282e866a877a09d"
+    },
+    "third_party/imgui/imgui_impl_opengl3.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\imgui\\imgui_impl_opengl3.h",
+      "sha256": "f2d77843bd2d067a20c9915d15cec305d5510e4bfee0df0cd474a51278516a14"
+    },
+    "third_party/stb_image_write.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\stb_image_write.h",
+      "sha256": "cbd5f0ad7a9cf4468affb36354a1d2338034f2c12473cf1a8e32053cb6914a05"
+    },
+    "third_party/json.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\json.hpp",
+      "sha256": "086ee65083883e83d916160d1545db748925b421aa72b59a1cbfc5b65521896a"
+    },
+    "src/fml_app/Mp4Writer.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\Mp4Writer.hpp",
+      "sha256": "b528550625b53c37a34f865e8cc327f03f1f5c9ee29a2e49e9847decd9bd56ec"
+    },
+    "src/fml_core/VisualPatterns.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\VisualPatterns.hpp",
+      "sha256": "799aa1bf88b9055a0b6d2a2bf492cddb14505e2d08f6c7498b8d9b8b3642956d"
+    },
+    "src/fml_core/VisualComposition.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\VisualComposition.hpp",
+      "sha256": "dae1384e2a12e83b828e12b143fc60d8726fbeae8c5acab565a56044f88f8785"
+    },
+    "src/fml_core/VisualMediaLibrary.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\VisualMediaLibrary.hpp",
+      "sha256": "c39e58c6e17009fec7c781ea354af8d25bff312149e4906fc84ccdfdfda1ab90"
+    },
+    "src/fml_core/VisualCurveEditing.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\VisualCurveEditing.hpp",
+      "sha256": "a24682fb3ce81a30dc61912fec49fe3977b708fa92b373ab65d21c6b3efb0245"
+    },
+    "third_party/imgui/imgui_internal.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\imgui\\imgui_internal.h",
+      "sha256": "77ad450240462bec37e45291abad588388ac23b6847865f6a71ee1af04afd840"
+    },
+    "third_party/stb_image.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\stb_image.h",
+      "sha256": "594c2fe35d49488b4382dbfaec8f98366defca819d916ac95becf3e75f4200b3"
+    },
+    "src/fml_core/Hash.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\Hash.hpp",
+      "sha256": "42c766b939e6e50f3b9ffe21474098196db7425e27741af0c0ea1af28447dea2"
+    },
+    "src/fml_audio/AudioEngine.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_audio\\AudioEngine.hpp",
+      "sha256": "3cebbac6bbffd748042e05c2ea8276fd9cbca6976065b4cfc7b9dec1a0a6971c"
+    },
+    "third_party/stb_vorbis.c": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\stb_vorbis.c",
+      "sha256": "4c7cb2ff1f7011e9d67950446b7eb9ca044f2e464d76bfbb0b84dd2e23e65636"
+    },
+    "third_party/miniaudio.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\miniaudio.h",
+      "sha256": "ac7af4de748b7e26b777f37e01cee313a308a7296a3eb080e2906b320cc55c89"
+    },
+    "src/fml_render/FxShaders.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_render\\FxShaders.hpp",
+      "sha256": "b803365f379a9463e7e2adc96ca94b489cb02a0f764feb4282a1679b8b29cb9c"
+    },
+    "src/fml_runtime/Scene.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_runtime\\Scene.hpp",
+      "sha256": "645377988b7591e143a16f66bc8fe508cca0d8b1c74787a8d20007cfdaf01ca3"
+    },
+    "src/fml_render/ShaderLibrary.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_render\\ShaderLibrary.hpp",
+      "sha256": "9262ba211069ac71f91b08488546a0a04474572b5797e7ce0f991b829c9df5b1"
+    },
+    "src/fml_runtime/LibraryDependencies.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_runtime\\LibraryDependencies.hpp",
+      "sha256": "d3b7a3b0475b044db32ab0f09790ca9891cb206a8cf63ba6d9471354196d56d6"
+    },
+    "third_party/imgui/imgui_impl_sdl3.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\imgui\\imgui_impl_sdl3.h",
+      "sha256": "a7716305e9312d32d7ffb7806555d3ba518c6df6dbf26077d5f6a6e022c6efe5"
+    },
+    "src/fml_formats/ShaderDefaults.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\ShaderDefaults.hpp",
+      "sha256": "6973c5351e5abb5a50e1dcf7a28cbbc39f9a1dfa52a647ca3f3b135973779d54"
+    },
+    "src/fml_app/SceneRecovery.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\SceneRecovery.hpp",
+      "sha256": "9df76ab4b26b032550237acbadd1de5ed172fa72b08752ea9cbf47e1d8b1fad9"
+    },
+    "src/fml_app/WorkspaceIndexer.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\WorkspaceIndexer.hpp",
+      "sha256": "2a613f78730ce553ae37b9a0c484d7f86a17573d43f3208385d49692582641c5"
+    },
+    "src/fml_adapters/CodenameAdapter.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_adapters\\CodenameAdapter.hpp",
+      "sha256": "917345da938d7cce1d88a10dfa60674e440fea04872dd5c2c383174f4316e160"
+    },
+    "src/fml_adapters/EngineCompatibility.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_adapters\\EngineCompatibility.hpp",
+      "sha256": "1147a94384ec04df81de6c36863a65fd49005de835f004c1cb5b3e86beb53cd4"
+    },
+    "src/fml_runtime/Gameplay.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_runtime\\Gameplay.hpp",
+      "sha256": "adc5b9837684c6d27bcff17f0a3a14ad7805b921d908013785487c1ecacbe89c"
+    },
+    "src/fml_formats/CodenameXml.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\CodenameXml.hpp",
+      "sha256": "da8e95103cdf46cae602a15695066f171ad36b0008e1cc17989ea9a7aec665ba"
+    },
+    "src/fml_formats/LegacyChart.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\LegacyChart.hpp",
+      "sha256": "69d2dfa07e45f2f529731d02e5ec02197c052b86fcd33cc60b7fa5b45d989a4e"
+    },
+    "src/fml_formats/PixelIcon.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PixelIcon.hpp",
+      "sha256": "95e36ee3943bc21b6da6402192a6ed9b49826545c360170f02d70f8af49e3b55"
+    },
+    "src/fml_formats/LuaPort.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\LuaPort.hpp",
+      "sha256": "f32b18b3fee96b8867b6fba3d8cb45b4d662e02ba20af83f6e810a7ce72b7ea5"
+    },
+    "src/fml_formats/PsychBehaviorPlan.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychBehaviorPlan.hpp",
+      "sha256": "a8afe17148e751a40824f27318bb728ba7155d7e61368cd2a15d7a344b81cb00"
+    },
+    "src/fml_formats/PsychCompat.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychCompat.hpp",
+      "sha256": "0420b27d94a889c74f57226ebf614f27932961e6a9b0c12b56134ee95c9c35a8"
+    },
+    "src/fml_formats/XmlModchartPort.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\XmlModchartPort.hpp",
+      "sha256": "8b74519c190811ae0c87a735144e28a981d87fa2b6e23224787441dc9af6c881"
+    },
+    "src/fml_formats/PsychXmlModchart.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychXmlModchart.hpp",
+      "sha256": "17ef4ff258301cf7b38c659efd5c857d82c29ff9a50030afd785d58bde3520b3"
+    },
+    "src/fml_formats/PsychBehaviorSource.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychBehaviorSource.hpp",
+      "sha256": "33c66cdf521acf4802678133174494764d3cb46682305b9970ebe8e5b55f0237"
+    },
+    "src/fml_formats/PsychHaxeEvents.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychHaxeEvents.hpp",
+      "sha256": "45d77c5b70d8cd4cfb53d60e3b12a4e87132f225dc95b7ce494d99ce976ab6c0"
+    },
+    "src/fml_formats/PortManifest.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PortManifest.hpp",
+      "sha256": "db2a58d7c8bdb6d063cf98d88a388ed06109fef1aeefa4c1d6733937cbed1b10"
+    },
+    "src/fml_formats/PortUndo.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PortUndo.hpp",
+      "sha256": "85a93d7575cb926b1402d22b529bf3b34af65afbef3865a8f2ba828a91855026"
+    },
+    "src/fml_formats/BehaviorModule.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\BehaviorModule.hpp",
+      "sha256": "b632d1d1b9244948954d26fca299bf9cf9b4a53c01f72dd82d5f46b7805040d7"
+    },
+    "src/fml_core/TextEncoding.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\TextEncoding.hpp",
+      "sha256": "c7573d8aa4eb08d2a4fa935343ec4c820b2d22b365982d1d188bcc2cf7d21380"
+    },
+    "src/fml_app/MountedSheet.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\MountedSheet.hpp",
+      "sha256": "4832a8d21bf92fae28becc037e1fc8a67f1e530b81b143a53c86f72946fa7a30"
+    },
+    "src/fml_app/PreviewPlacement.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\PreviewPlacement.hpp",
+      "sha256": "b561f82688d5c6b6c88525640bfa708be986f0386a87afb5e5995e0512906e36"
+    },
+    "src/fml_app/AutoCameraFrame.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\AutoCameraFrame.hpp",
+      "sha256": "2c22b33d70a43c20edc260f39e736b42b33cdd1c460f5a97a6f8326f47ca545d"
+    },
+    "src/fml_formats/TimingImport.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\TimingImport.hpp",
+      "sha256": "e04c75f0aa052b61c351d1f88574775b21d18d7fc1a809de39b4d6138294f8bd"
+    },
+    "src/fml_formats/VSliceExport.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\VSliceExport.hpp",
+      "sha256": "4c4550c269a83e35c8988c770788dd84115c20150528ce7eab54fec31ede3eb1"
+    },
+    "src/fml_io/AudioImport.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_io\\AudioImport.hpp",
+      "sha256": "97c446d8e23e17bb42c461fe7e8d35d8de2df2923a6e618ec65a292c8caed4bc"
+    },
+    "src/fml_io/SessionLog.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_io\\SessionLog.hpp",
+      "sha256": "5f609b79a5b1fc1223f554a95298119b825bd8be6b1e4054a78bf70051797568"
+    },
+    "src/fml_runtime/PreviewGameplay.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_runtime\\PreviewGameplay.hpp",
+      "sha256": "25d7d09a738bf1018277810e19142d067ca5ed7a297733df762adfed2ac98e54"
+    },
+    "src/fml_io/Watcher.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_io\\Watcher.hpp",
+      "sha256": "3c00bacde46ba993827fd796a02bda88435b30711bc45abdb700280b7ed389f4"
+    },
+    "src/fml_render/WindowCapture.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_render\\WindowCapture.hpp",
+      "sha256": "dbce346591fbaa4c5ac37eb6410e713f5bece00f902541c2e6046ed325bd70a1"
+    },
+    "src/fml_runtime/RuntimeSession.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_runtime\\RuntimeSession.hpp",
+      "sha256": "5876fad713ab500303e574b86e5d31511d045221b6b3d682de01070c85dba844"
+    },
+    "src/fml_runtime/CameraProjection.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_runtime\\CameraProjection.hpp",
+      "sha256": "34f27dd53772c9c842fb0b4b34f0e486b373dc1067d7c8fd3b6ffb4fb14bc06c"
+    },
+    "src/fml_runtime/RuntimeBridge.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_runtime\\RuntimeBridge.hpp",
+      "sha256": "da9644cec53548588a55471554c9ea9d0d72ced9ff0c05493df79c6545ffe6db"
+    },
+    "src/fml_adapters/CodenameScripts.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_adapters\\CodenameScripts.hpp",
+      "sha256": "6c624a9b5ee93f236662f777f009e2091d9b65a4735c73561ceb7615430985c0"
+    },
+    "src/fml_adapters/HxSourceAnalysis.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_adapters\\HxSourceAnalysis.hpp",
+      "sha256": "a8e9810fd3e086e41f9eec3e0607dbcb9023768bad482f80ad570efa6d9f565d"
+    },
+    "src/fml_app/ChartEditor.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\ChartEditor.hpp",
+      "sha256": "5058ee6343eb037a5dd0d1f55825ca2780aba698a909ada12a0796c309bf3a82"
+    },
+    "src/fml_app/AnimationGif.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\AnimationGif.hpp",
+      "sha256": "45a10ec627a5c76055cd2ff6f10dc60188af1f4c8643507f84d440cef1d38fe9"
+    },
+    "src/fml_app/PsychImport.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\PsychImport.hpp",
+      "sha256": "49793e2c877160bf2be29a5051c75f06f0825a80b3ee63f28f24149cf7ed01e7"
+    },
+    "src/fml_app/StageLayers.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\StageLayers.hpp",
+      "sha256": "d165c871567715fdeddc5adf68457fe6d39df9d81460af632cdb1dd185dd1e7c"
+    },
+    "src/fml_app/WindowPlacement.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\WindowPlacement.hpp",
+      "sha256": "6929c6404e87efab2786b59a4c5ebc1512d9dedab67639fff51a17cdc6070562"
+    },
+    "src/fml_formats/PsychSource.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychSource.hpp",
+      "sha256": "668ac846c5aff86985eae2ea27e81984713d03b609efda914996e1c36bd4a449"
+    },
+    "src/fml_app/FrameProfiler.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\FrameProfiler.hpp",
+      "sha256": "6deb3f7b1c1870c9e2cbeffd9e611e89cc47c77004a83fefbfe5c4805dbf5adc"
+    },
+    "src/fml_app/Recents.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\Recents.hpp",
+      "sha256": "d271cec14402f1033e73dc8fb53bc11de3cf4550c01a1fb5ef3e95ea90510ed2"
+    },
+    "src/fml_app/AuthoringState.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\AuthoringState.hpp",
+      "sha256": "695c5169d82076167dc17a133940529c0907076186fa78d19db2dfc65c7696fd"
+    },
+    "src/fml_app/DiscordPresence.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\DiscordPresence.hpp",
+      "sha256": "19b5f247bce363d543fe64600ba68613f7c565f99fe469e8d56c67a5bf1d0701"
+    },
+    "src/fml_app/SongPanel.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\SongPanel.hpp",
+      "sha256": "b0a1cfa1ce19ab83ba7226c7f295a3d0a44d93f889d719edd3e54f58a994542b"
+    },
+    "src/fml_app/SongBrowser.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\SongBrowser.hpp",
+      "sha256": "3a5ab3515b7b6068848abd2d57c14691dc7365c91dbc514d1f82ca51830b58ee"
+    },
+    "src/fml_app/VideoPreview.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\VideoPreview.hpp",
+      "sha256": "dad304118fd6b20227bc95b5743bc0032be6e3955ee5e0d08d27d0d1dc0bb0a2"
+    },
+    "third_party/pugixml.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\pugixml.hpp",
+      "sha256": "0b7c94701df3d50981ffafe57f177c77b940e347c6e5d01073e4161f61299212"
+    },
+    "src/fml_app/PsychImportTest.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\PsychImportTest.hpp",
+      "sha256": "cb7ca260cc083be23e1f482b44a0985fd88f644e8464f36d71679868103d3382"
+    },
+    "src/fml_app/WorkspaceTransition.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\WorkspaceTransition.hpp",
+      "sha256": "38dfcf0ca36196b56dc5ae4c0e8217d44eaae4b78af2c2eb56ee648cc00c7690"
+    },
+    "src/fml_app/SceneRecoveryUi.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\SceneRecoveryUi.hpp",
+      "sha256": "8b716069b819d4bd3cb4a2409f07ef27706e92f0d1ae32087a799e316aba531d"
+    },
+    "src/fml_app/AuthoringGuardCheck.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\AuthoringGuardCheck.hpp",
+      "sha256": "de2e6a6e8910ab23ba4407f913baba3a1eb0f90ed24ccab1b89771b110728c28"
+    },
+    "src/fml_core/Model.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\Model.hpp",
+      "sha256": "d712e86b336bb8989c8fe26df31322479fdb335c2ec1190a5f18cbd87319eaf2"
+    },
+    "third_party/imgui/imconfig.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\imgui\\imconfig.h",
+      "sha256": "5755e1b8d6ab0d7811a9d7cac0f509878b51fc5ee77e09bd0f235bcb414971e7"
+    },
+    "src/fml_formats/AnimateAtlas.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\AnimateAtlas.hpp",
+      "sha256": "4312b5e4543d97d4f23b78d78cdb7b829aa36e1075f3d3deef5d98b172924ae6"
+    },
+    "src/fml_formats/SparrowAtlas.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\SparrowAtlas.hpp",
+      "sha256": "67c808cc0c0b885afeb5e926d365410a705d9969c92d39ae4974a232c0043909"
+    },
+    "src/fml_core/Chart.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\Chart.hpp",
+      "sha256": "a03a96ea123183d1862c082e4a8d54c8fcd66dbccae7ea8df8a3899e8f346b02"
+    },
+    "src/fml_core/ResolvedSong.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\ResolvedSong.hpp",
+      "sha256": "b08e5e01c26e378841e312f8ddf325ea896360001d1d03b4b61b1a0ec68eb9fb"
+    },
+    "src/fml_io/SafeWrite.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_io\\SafeWrite.hpp",
+      "sha256": "615c733bb275cd2e3ed2e4a92aa2a033b69eab5b642026962b734767e24d5204"
+    },
+    "src/fml_io/Vfs.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_io\\Vfs.hpp",
+      "sha256": "7181ef39338aebb9cf84f8c89ff2e9537ac9f196e44fc6251728de8f1443bf20"
+    },
+    "src/fml_formats/HealthIconFrames.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\HealthIconFrames.hpp",
+      "sha256": "f2881cd28dd0004b52f3d7aa422b66456a8851e79355e6f5d7cf68db47929e47"
+    },
+    "src/fml_core/PortDiagnostic.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\PortDiagnostic.hpp",
+      "sha256": "336d88e452e70581e643045654fa6c6700e600058839845e7d98e0ee8217fd6c"
+    },
+    "src/fml_formats/HscriptEmit.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\HscriptEmit.hpp",
+      "sha256": "9b2ca463d38dc125634886628fffa15f3a5e2eb062fb6530174535c5a5d06dd7"
+    },
+    "src/fml_formats/PsychScriptDependencies.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychScriptDependencies.hpp",
+      "sha256": "63cfcd3629ab3901d8b041e8782a043823921487bbaabcb3e64a4c9395ea7a57"
+    },
+    "src/fml_formats/PsychBundle.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychBundle.hpp",
+      "sha256": "b1cd708a4044bc7ed08cdbd386012443af69583685982d48600a153c8fb2dd83"
+    },
+    "src/fml_formats/PsychHaxeSource.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychHaxeSource.hpp",
+      "sha256": "dce2eb84eff2a58855400e975f136c7b5ea5846a9f334c3ced34b189bcc703b9"
+    },
+    "src/fml_formats/PortProject.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PortProject.hpp",
+      "sha256": "ec436fa96666639c86cd4e637940a0490249be56b942a149d7e1da49aa94f85f"
+    },
+    "src/fml_runtime/ScriptCoordinator.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_runtime\\ScriptCoordinator.hpp",
+      "sha256": "66246128f281b73bef651dc67452912b0b068b99864b62ec7c44385cc2108557"
+    },
+    "src/fml_runtime/EngineFingerprint.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_runtime\\EngineFingerprint.hpp",
+      "sha256": "a57a46201bc8a6de86ef2f45ca600a467e850469a09716c9d72932f6970e8866"
+    },
+    "src/fml_core/ChartDocumentIdentity.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\ChartDocumentIdentity.hpp",
+      "sha256": "80a6e548146836bfca4964839835c982a4a4e322f7f11cc300faabe1846dc48d"
+    },
+    "src/fml_core/Fx.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\Fx.hpp",
+      "sha256": "a9fd392100906f477c3229461da25bf0ad9b34b91e23291216861e46b64faf10"
+    },
+    "src/fml_formats/EventSchema.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\EventSchema.hpp",
+      "sha256": "80ed115dabd0cfd15911dd39e454459592f0613b588f0e573a4e60b770bb6573"
+    },
+    "src/fml_formats/ChartExchange.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\ChartExchange.hpp",
+      "sha256": "7aaf88a31abecce16d66de219a05af3fdb575ef405b096f0a9976c9a63987d9d"
+    },
+    "src/fml_formats/SongMeta.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\SongMeta.hpp",
+      "sha256": "b39128def877d5bc9b3e9daa153e71869c5fd82a2e87950654742df5e47d00e3"
+    },
+    "src/fml_app/ChartReferences.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\ChartReferences.hpp",
+      "sha256": "d47af2c6426edcc77fe00c347494289072ae0006dab637c842bf2559410f2713"
+    },
+    "src/fml_app/GifWriter.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\GifWriter.hpp",
+      "sha256": "db582d75df96b01c4e5722084cc9207a00ad9c5e95ede35be30a3ddeda927af7"
+    },
+    "src/fml_formats/PsychCharacter.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychCharacter.hpp",
+      "sha256": "6744dfb43e7a930d433366807064a644218eb2b0d9dd4107700e6b4bb06ff824"
+    },
+    "src/fml_formats/PsychStage.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychStage.hpp",
+      "sha256": "59c32c2b41a461bdbe8147a3f474acc1136582d55cc8f98ba359c5bc8d8f49c9"
+    },
+    "src/fml_formats/PsychScriptLibrary.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychScriptLibrary.hpp",
+      "sha256": "230a242efd7aec7688fa795479911f61f80eee646057724ccd7135beabb6c560"
+    },
+    "src/fml_formats/PsychScriptRelations.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychScriptRelations.hpp",
+      "sha256": "09f76e9d9741091f682cdb12a7b787473c65c8722d7310c6843b424f1a799061"
+    },
+    "src/fml_core/Timings.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\Timings.hpp",
+      "sha256": "923e2a1a6be5d8933e9e20fbd4d0beaf59e9ad750dd645bb9d4b5238e418b245"
+    },
+    "src/fml_runtime/PreviewLayers.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_runtime\\PreviewLayers.hpp",
+      "sha256": "e5b24f2e4ec3797d467c40ed90f4add9f58f9341892f5044f9780aab76447379"
+    },
+    "src/fml_app/WindowGeometry.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\WindowGeometry.hpp",
+      "sha256": "dffc42cca4d1201f3ab495d11d127ab71cbcf87feab84d281f2b7c147ea0c338"
+    },
+    "src/fml_adapters/CodenameSongAuthor.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_adapters\\CodenameSongAuthor.hpp",
+      "sha256": "8681e3565c4e59fde912e1a4170a3f9dd59debf24e2e75507845901ec8a0546e"
+    },
+    "src/fml_adapters/CodenameDifficultyAudio.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_adapters\\CodenameDifficultyAudio.hpp",
+      "sha256": "c7543e916ebe1985543bcdfec66a3edff6d4d16f306799a0ed86d00a7fbf7ad7"
+    },
+    "src/fml_formats/PsychImportRecovery.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychImportRecovery.hpp",
+      "sha256": "2910ee9caac42dea455db1d4d291ef5f38ab54e815dc854ca1de113b7b52005e"
+    },
+    "third_party/pugiconfig.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\pugiconfig.hpp",
+      "sha256": "e6c51fbc9a765608bd214ea47d229d3bbd6b650036cdffc94b96b498c202495c"
+    },
+    "src/fml_formats/LuaAst.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\LuaAst.hpp",
+      "sha256": "84c2b9dc90c7795934f1f956eb20231d186421689f6545cac4b8f55a13213b1e"
+    },
+    "src/fml_formats/PsychSongAudio.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychSongAudio.hpp",
+      "sha256": "0f1d07ce3bc49f6d40ed7e253d67f5ca988bd28eccaf5fd08a9578f8a63088a6"
+    },
+    "src/fml_formats/SceneFlow.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\SceneFlow.hpp",
+      "sha256": "f6b7a3cfb21570d04217eaa1de7a10374fcb6b72559e2119a79cc9a0c14d9081"
+    },
+    "src/fml_runtime/ScriptHostClient.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_runtime\\ScriptHostClient.hpp",
+      "sha256": "683cf0dd67a9ef5a621c9b624a0708e30259d13c372ca1b58846f7472ae2049b"
+    },
+    "src/fml_runtime/ScriptQueueBudget.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_runtime\\ScriptQueueBudget.hpp",
+      "sha256": "9ab3b2d8a84927fea7ed1c95377a0565b99ab1fc94cc5898922d43fcac369696"
+    },
+    "src/fml_formats/CodenameChart.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\CodenameChart.hpp",
+      "sha256": "cfd49960b4904d6c2cbd2b0b5a870e11c4efcbe4893236d0927aa16f4358d1dc"
+    },
+    "src/fml_formats/PsychStageSource.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychStageSource.hpp",
+      "sha256": "8eff77b1345bfe83597ac830fe8770475fa43a2875f83223f8cb5d7813d8b2eb"
+    },
+    "src/fml_formats/PsychEngineStrings.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\PsychEngineStrings.hpp",
+      "sha256": "d9ef201e61eca1ec0ebbc57cfa99c7bb788a15862fcbc4d930e5d17ab6e74979"
+    },
+    "src/fml_app/VisualizerMidi.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\VisualizerMidi.cpp",
+      "sha256": "f7a83d2f9215cdd920138569c48a8ac421d9a960ad32e938a629dddc259a4226"
+    },
+    "src/fml_app/VisualizerPatterns.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\VisualizerPatterns.cpp",
+      "sha256": "f66b41a6855469bd0bf4d4e02783f7a366176e8b418fadb5874ddef73a005f08"
+    },
+    "src/fml_app/FileDialog.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\FileDialog.cpp",
+      "sha256": "92d0c1df54fb1e5c9cfeefa993146c734bf4b71f5c81649689e743145291f4c5"
+    },
+    "src/fml_app/Recents.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\Recents.cpp",
+      "sha256": "46d92bee16d71f5464ef89f7a6c6f4d51949891a84cd1ad0964aab56df0e1163"
+    },
+    "src/fml_app/Mp4Writer.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\Mp4Writer.cpp",
+      "sha256": "396b1e29242d6b89dbf697a93c5ee831b5eda54499de4c53e7f66b702e8bbcc6"
+    },
+    "src/fml_app/GifWriter.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_app\\GifWriter.cpp",
+      "sha256": "35c9d19f10abb97a57bf0c6b06a5e7e5a398f217697b900f46e73c0f729f389c"
+    },
+    "src/fml_render/TextRaster.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_render\\TextRaster.cpp",
+      "sha256": "cf3b23a60b9d1e79c136a20401dc2067da90d053039b6d284798ab4e0047d7c5"
+    },
+    "src/tools/stb_vorbis_impl.c": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\tools\\stb_vorbis_impl.c",
+      "sha256": "4eb4949e0243a09731130dc7aee2cf848ca76835e15c7ac75f2b5d7f15bd041d"
+    },
+    "third_party/imgui/imgui.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\imgui\\imgui.cpp",
+      "sha256": "0f1c3fe6bb6d25b1b609c15231c50e7c068a76c88cf68e415e8ae8b049a55259"
+    },
+    "third_party/imgui/imgui_draw.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\imgui\\imgui_draw.cpp",
+      "sha256": "3972b7ef530cfde159c6ed59b8ea3c496bc3941126f1bfc4711f6355b03be29b"
+    },
+    "third_party/imgui/imgui_tables.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\imgui\\imgui_tables.cpp",
+      "sha256": "10861e7ef0d093b22bfae970d26c1bcc5aba0c0cb1a1285b872e62a5902ad4f0"
+    },
+    "third_party/imgui/imgui_widgets.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\imgui\\imgui_widgets.cpp",
+      "sha256": "2a980a2cfc5ad66cf6cb0f63545c4d7bda5ca04d1bca67b516fcd7e21666e955"
+    },
+    "third_party/imgui/imgui_impl_opengl3.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\imgui\\imgui_impl_opengl3.cpp",
+      "sha256": "dc2152bb7dbe1acdd55e578ae98135c683cbf97278afc97048dfe61b07f8fd85"
+    },
+    "third_party/imgui/imgui_impl_sdl3.cpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\imgui\\imgui_impl_sdl3.cpp",
+      "sha256": "c51764f6a87e795c3844be254739c6b80f5345299972209c0a1578cf7068631d"
+    },
+    "setup_msvc.bat": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\setup_msvc.bat",
+      "sha256": "b5a7dce983a7a26fc5063ac38ca76eb7dcb92e1ed9d888cf6ae9a64f7d3feb6b"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL.h",
+      "sha256": "d41d33f800f843362af4ec6e22b49691f30d65535ee57c5190429ea00e5136b4"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_assert.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_assert.h",
+      "sha256": "0832e7ba5084c0aaaee64bfaed031b05be07bcdd399e28f69c04c9bbd2dbf19a"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_asyncio.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_asyncio.h",
+      "sha256": "acec5e4c8cbcfe8dc371adb63ad986ff3521685bca9b683ac4cc18ed13b1e840"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_atomic.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_atomic.h",
+      "sha256": "42b130672823adfe1225f7b68d65919444a21b618c86b40e9d44e027db29de9e"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_audio.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_audio.h",
+      "sha256": "244fa8da51ac74d9c01414de18e35ce4371c2e15250c8e450ffe4d67d62d16f3"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_begin_code.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_begin_code.h",
+      "sha256": "00e0196d5356ca8c38557d8d473c78735aacb4412ba0c6d1012e8df387270e28"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_bits.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_bits.h",
+      "sha256": "028c845f51fe13238072778a282514f824d24622f4af0b0af63a3811271d0912"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_blendmode.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_blendmode.h",
+      "sha256": "3a3e25b43bb2ab520b59a50c101a06f4ce17af27e2250a4dfd6cb296c973c3d1"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_camera.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_camera.h",
+      "sha256": "e317c60e7bff8db50358d021813661a9c7de36ac11f655f21fb45b2cf3b3cd2a"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_clipboard.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_clipboard.h",
+      "sha256": "6351b0b419168c98f95d2f131bc2f2208fbe0171ab32085488d25adffe8f6e37"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_close_code.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_close_code.h",
+      "sha256": "67aeed66c5310ac5dc62bc0f1c03713719f28529033cde6bb668d5964d179c27"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_copying.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_copying.h",
+      "sha256": "b5113ee040521690fecda79e1e00d078166d2ec2632153a8ee498f3bcbf40886"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_cpuinfo.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_cpuinfo.h",
+      "sha256": "9307452eccae54d8bf35dff79daa2e804e29f244e2208c5e7932dfadcf3e8c12"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_dialog.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_dialog.h",
+      "sha256": "b81aaf26316299bd9bfb1017c48a5d4b6fe525c64d0058821b70b3223df579db"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_dlopennote.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_dlopennote.h",
+      "sha256": "10449e075868d279114658d3024300b1e59d42ec98cb2374949ba18478544df4"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_egl.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_egl.h",
+      "sha256": "f477f952afad531447dc644d95fb564505d4c2c11d3e246a1affbceabaf779bc"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_endian.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_endian.h",
+      "sha256": "19405eb59c29e5a4eb69afdcf3c38bd678fcf5660a529ec0b8015a82ba602d91"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_error.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_error.h",
+      "sha256": "c3fb65e2899d341f84ab3a0bbe99646d51efab252290fff28ce36ffc7b5f9a34"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_events.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_events.h",
+      "sha256": "bb51b7035b41462b8040ce17677fddc90dd0a1ff3ecd8e97086f474f0be9baa1"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_filesystem.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_filesystem.h",
+      "sha256": "594df8cacd921611186fe9251c4771bb5a9733d36bdd3e821c2fd9382857097a"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_gamepad.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_gamepad.h",
+      "sha256": "55350e07e9569d70a25643e578edb53bce60867aebb2a3550b00250033f60a8b"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_gpu.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_gpu.h",
+      "sha256": "209f37565e01ec0231b4f97a4ca24d157efa33a6454753fcdc255fdb43f54553"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_guid.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_guid.h",
+      "sha256": "556ed320776337ef8af8fada3e3fe4a795dddc2abfb7f4813830acb3272d879e"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_haptic.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_haptic.h",
+      "sha256": "b44f466ce6ffc44f4390c02c0688b9462ea48c0150373a4187c9c4eaf3829e95"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_hidapi.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_hidapi.h",
+      "sha256": "129fcc4b99aca44a30dccb0d1c653c1a0b018f3e57d3547c414c81db7de508af"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_hints.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_hints.h",
+      "sha256": "55e08ab2d465c8741244a3ea02dca17de001360302b2876a5b295662997cb2a2"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_init.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_init.h",
+      "sha256": "54f65b10221de0e1ee59b99d01661a56472bc9abb05690c0d5bd787670965a8d"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_intrin.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_intrin.h",
+      "sha256": "66f00cfb3259e0207d32d608bc326f2aeb25fc96d5223e26ff5501d0efc5bd82"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_iostream.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_iostream.h",
+      "sha256": "81f8719b82f61d00a96dac7b97313115172e82e05361878dbcbaad96e334aed8"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_joystick.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_joystick.h",
+      "sha256": "de936f3314f39bb02aaf3afc758aa3af7cf5cd2152c2265369d7dc5abca1f1bb"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_keyboard.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_keyboard.h",
+      "sha256": "b7664fb34abcf86f669edf4fd5fdef2d58fa025f49d91b4743888f192c519d8d"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_keycode.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_keycode.h",
+      "sha256": "82c54f5b995c952d6bda3dae6a409d0115b604ee17da3c77de8fe62dbb9c8e60"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_loadso.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_loadso.h",
+      "sha256": "14246190e220d2ec52c40a586ceb571ee928215d09e1d82b260675da3a94634f"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_locale.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_locale.h",
+      "sha256": "a65538f0a78a6fc5477c41a0ef359c8b57eacf03c2998d48cac48dd7645bd6f8"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_log.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_log.h",
+      "sha256": "15f28418f4fe636b41f78541bd73217c32ec0e11a2ef0f39c2ba8033fc3702cf"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_main.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_main.h",
+      "sha256": "cc1b4a1ad67b6e090951babc392548ce9cd7e5a33618f262f567a51659239ff9"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_main_impl.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_main_impl.h",
+      "sha256": "e2084e6e8ca5ef1c6948ae2de406e82c0df45bf910c90260433abaa24f232970"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_messagebox.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_messagebox.h",
+      "sha256": "124139156dc7887b3f6fc5f8dfd45b9711d4d834204baa20dec89aebba522918"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_metal.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_metal.h",
+      "sha256": "0689f189d73dc0b9b314013f77505cbeca10d96b23556a057ee8d676b46d8983"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_misc.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_misc.h",
+      "sha256": "3302ddfec11a0f2a1d9e0eda88f6f23ca189cf93d401a01ca826bfcad160e6ec"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_mouse.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_mouse.h",
+      "sha256": "6caff19a4841afc5cab4254e94a73de874a331a6539f87d2d2c61a7c5e5d7e5b"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_mutex.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_mutex.h",
+      "sha256": "c0218aeee31ba40f4f2990dfff5184d22cdd39907da834027d31f75f3a50a32e"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_oldnames.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_oldnames.h",
+      "sha256": "59cb5dde7a441d0b208c52f12f73a949dd747ce6b053f31b356cb64cef20e6dc"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_opengl.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_opengl.h",
+      "sha256": "a8e7681bfff83d2156b4f088b792789c30da791ce4581c7ae64545e80a3522a1"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_opengles.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_opengles.h",
+      "sha256": "d0bec38800302d14ae08dfd3afc3a26d409c95555d77ace5efb64ebfaecb2b08"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_opengles2.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_opengles2.h",
+      "sha256": "cf3445a371fbe8ed9d1c03c929e050d21e450e853f9c9cde8ed3f7dedb442552"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_opengles2_gl2.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_opengles2_gl2.h",
+      "sha256": "d6ec44b1d73f3afce3a20ac6976db7fb3dac656c5190f0b563e4ce90d79a15aa"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_opengles2_gl2ext.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_opengles2_gl2ext.h",
+      "sha256": "4fc5b0034dcde9c125922e3e70d01489a6b335076856ee660294e1a6305a3719"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_opengles2_gl2platform.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_opengles2_gl2platform.h",
+      "sha256": "4779be999acd1904458238f09c86983b7960ac40e612e05db2db97db615f1e0f"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_opengles2_khrplatform.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_opengles2_khrplatform.h",
+      "sha256": "7b1e01aaa7ad8f6fc34b5c7bdf79ebf5189bb09e2c4d2e79fc5d350623d11e83"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_opengl_glext.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_opengl_glext.h",
+      "sha256": "1abb28891c9b0661b6ff3749de2671da5fe12beb5bcb1833b2d6bdf5c89ecdf8"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_pen.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_pen.h",
+      "sha256": "30cf6dacd1a7ce079c4c2e53df32f85ecdf1f4056fce08089abc26208bb32055"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_pixels.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_pixels.h",
+      "sha256": "a4c17ec0b7bd9ddd631cad62cb38bae7d3e1f2b9522914a816a5e86433691ade"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_platform.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_platform.h",
+      "sha256": "9a95a10a7f3c3d8f4958ebaded5c5e3b154f75c7351b1002e32429bc7dd28501"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_platform_defines.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_platform_defines.h",
+      "sha256": "ab5692c00d4aca81466688a6c9abe7f5154070b6118f48a67490d81dff6ad36e"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_power.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_power.h",
+      "sha256": "ed0346c3c7454da4e305feb5a650a0859053442c68b388dc60848e002b86f3e2"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_process.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_process.h",
+      "sha256": "a52b5af99b1130189c3510269ba73d8288b55feb4b7086a1614cfad395794655"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_properties.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_properties.h",
+      "sha256": "f66e621b2b9d7d9c8126bfbc31a50f90f515ddf9e090b6e1cc6ea24b343bdd4a"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_rect.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_rect.h",
+      "sha256": "f5a5c39fbffd41eadbeb50e2ddfa4ffe655ff14241a23e4f20de4cce48e82d6e"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_render.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_render.h",
+      "sha256": "29b5c4a477bf5d20043ed58cd3d32cc71d2ea435edde85cbfeeee94d608d626f"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_revision.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_revision.h",
+      "sha256": "86c07ade111c1cb8f89e2d2d57cbebd0372d203bc104f4b6275e2f9e108a0b7a"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_scancode.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_scancode.h",
+      "sha256": "d5e3bb25b523b61ed354189919f2bcb058f0f2fa08e0529ce8e21480937c8ca5"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_sensor.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_sensor.h",
+      "sha256": "8c91002fc95799b820d07671541c97c012f77bcf8eb16f624e717142fa051c72"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_stdinc.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_stdinc.h",
+      "sha256": "e0d5fca5b28872c2bb67daed0d4c3ad38d349a5a790b85193f02b917f941ce35"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_storage.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_storage.h",
+      "sha256": "fbb7342d44526e0bb683fb645910eb1d3fcffd1468b9c823b0654ef424ba60f0"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_surface.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_surface.h",
+      "sha256": "8c4c6f4127b663b38167be0e431a6015533d9b792f8df42e213b8ec9a1d3ba96"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_system.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_system.h",
+      "sha256": "81d78f7a087bb1d122565b2310ad139a3672d372e3d1c4a615b00c2403edeb90"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_test.h",
+      "sha256": "6d16a15e84da000b0015aebd50ded8f30e519ebcbc02f02a0b8c0f0079cbd86e"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_assert.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_test_assert.h",
+      "sha256": "016c81211ca7d724e7482d55914900ec25d72efe3117e363f069aa7ae167866a"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_common.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_test_common.h",
+      "sha256": "8c0c8f322c93a76beebcb69bd73526a0cd8841532c8f8926e61956b8ae881623"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_compare.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_test_compare.h",
+      "sha256": "d4f06234ec5734cea2ecfe0513cb6ecd1c7e13b3bd04a5f5940763dfd0b9c140"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_crc32.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_test_crc32.h",
+      "sha256": "7d5b4fc7c7bea9e7355198c1b479700ce078a0e2a6aad4ef1cdd767c06407c16"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_font.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_test_font.h",
+      "sha256": "14079a136e0399c71e6b148ce80c6a9b0e392cc1851c6ce8ef7736d4b0c9b42b"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_fuzzer.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_test_fuzzer.h",
+      "sha256": "ad78531a4fe77dbff98fe0d9183ee09622a322d0ecff27aa1fdc07acba99d3b1"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_harness.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_test_harness.h",
+      "sha256": "81f1fe6472b312b3e0a3394e2cc39ac84ef06655dbf3c1265c5bc01a7c0c0c06"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_log.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_test_log.h",
+      "sha256": "001e91743189c4468dd3e93afcb4ccd55f09bd28ed794611323bee41530c7ff7"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_md5.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_test_md5.h",
+      "sha256": "6df30087ddab5d65f291d7f3faa7000eb88ba64c66e971112a8adaf085e9b6dd"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_memory.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_test_memory.h",
+      "sha256": "70cf38368fbf637e191933138a9663097ed22579b73b2382d3290b753c8300c6"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_thread.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_thread.h",
+      "sha256": "b5f2b2d88729338cb0c1e95398f112bccbb343fcf960e2dae080e3695be1be76"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_time.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_time.h",
+      "sha256": "db6dd02434f0b099748e728d1145486888659087e7742f7367da9e4d1120c771"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_timer.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_timer.h",
+      "sha256": "60a809df30e0c549a91b986f517ff94515ab80a529db95d97655a2c417f0f927"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_touch.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_touch.h",
+      "sha256": "e69c97c2fc210f1e8eab7199173097b4f4196a3ea4a39e1d08a48a145cc92132"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_tray.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_tray.h",
+      "sha256": "00fe9d97cef15acc3adb18a85689a619178c74df12990090da475c4f7e0e12a1"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_version.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_version.h",
+      "sha256": "07830cb7cb8cb86db52eb00c07b95827385c340bc0d667861cbbb89c360678c1"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_video.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_video.h",
+      "sha256": "e4a25b506dfb5b0657edc264b7130cfea3bad0abc0265e280e046f9ec4dcaeaf"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_vulkan.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\include\\SDL3\\SDL_vulkan.h",
+      "sha256": "a0d1b8c6a2a7982e419dbdb8ea60fce09e99390238634ca117d82442953a4e1c"
+    },
+    "third_party/SDL3-3.4.14/lib/x64/SDL3.lib": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\lib\\x64\\SDL3.lib",
+      "sha256": "237e514cf888a996fe088338dffaa25a9f6bdc1a0952e898fa4df00a0967d182"
+    },
+    "third_party/SDL3-3.4.14/lib/x64/SDL3.dll": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\lib\\x64\\SDL3.dll",
+      "sha256": "9fa7bcb4c3667bfe4cf5e5b740a1da708151af0d499c2d0afee50c9874ba181c"
+    },
+    "third_party/SDL3-3.4.14/LICENSE.txt": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\SDL3-3.4.14\\LICENSE.txt",
+      "sha256": "1c040b8271b37e5076359f8fd54240e371114112924d2df81ef87c7d6a1dfdfd"
+    },
+    "third_party/imgui/imstb_textedit.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\imgui\\imstb_textedit.h",
+      "sha256": "a985f5fa0ed97353d493b497961e9eef52082edcd045cf6954b69990ec9d0741"
+    },
+    "third_party/imgui/imgui_impl_opengl3_loader.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\imgui\\imgui_impl_opengl3_loader.h",
+      "sha256": "d3aa3e1f3d23c8c88817832e17d8dd0f2d0b599ae28430067c3fad563b8b7cd5"
+    },
+    "third_party/imgui/imstb_rectpack.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\imgui\\imstb_rectpack.h",
+      "sha256": "889b396795202d1457560a797a7242e96f6f132d4b88ca2d69be58bf05e1771f"
+    },
+    "third_party/imgui/imstb_truetype.h": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\third_party\\imgui\\imstb_truetype.h",
+      "sha256": "c51a0f7e7ea760f2366bd3752635ec58e21fccfec4a832501639990ba6ce0528"
+    },
+    "src/fml_core/VisualPatternEditing.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\VisualPatternEditing.hpp",
+      "sha256": "a8b735502229a3e118f6e797fcdc68bb04ea2df4e4f7ec8d654bf888f7f91660"
+    },
+    "src/fml_core/VisualPlaylistEditing.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\VisualPlaylistEditing.hpp",
+      "sha256": "fc962487c9e50577128a850a640ce98e4971acbde0b590d4f66b1f97cd706000"
+    },
+    "src/fml_formats/MidiVisualPatterns.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\MidiVisualPatterns.hpp",
+      "sha256": "4729aafd833f1eec47adf6af9e6ddc07c5119fa62a6fb5189d446729b811672a"
+    },
+    "src/fml_core/AudioPatternAnalysis.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_core\\AudioPatternAnalysis.hpp",
+      "sha256": "26409ed522e78caf1c0846560965a1158eab38ba2afe94db1a582be44490c2b5"
+    },
+    "src/fml_formats/MidiVisualEvents.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_formats\\MidiVisualEvents.hpp",
+      "sha256": "20eb5f66f2b298b4818981c95a8dc0e684b1672c22245d0b75dff0ba89846c2d"
+    },
+    "src/fml_io/AtomicFile.hpp": {
+      "source": "C:\\Users\\<you>\\Downloads\\fnf\\src\\fml_io\\AtomicFile.hpp",
+      "sha256": "4b5e9490fdc0736216824d53620f86d635128b8a7edf10abb8575e14133b797b"
+    },
+    "THIRD-PARTY-NOTICES.md": {
+      "source": "C:\\Users\\<you>\\Downloads\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\VISUALIZADOR-RC9.15-PARA-INTEGRAR\\05_DOCUMENTACION\\THIRD-PARTY-NOTICES.md",
+      "sha256": "fae564b955e8727c46f77f4e44b0747ce883c1a3bc9b356bf125c56369f313bc"
+    }
+  },
+  "tests": [
+    "src/tools/CreativePassTimingChecks.hpp",
+    "src/tools/FfmpegPollingChecks.inl",
+    "src/tools/PcmWaveStepChecks.inl",
+    "src/tools/PcmWaveStreamChecks.inl",
+    "src/tools/VisualEditorOperationsChecks.hpp",
+    "src/tools/VisualParticleChecks.hpp",
+    "src/tools/VisualPerformanceChecks.hpp",
+    "src/tools/VisualTimelinePerformanceChecks.hpp",
+    "src/tools/VisualizerAudioPreparationChecks.inl",
+    "src/tools/VisualizerBakeGpuChecks.inl",
+    "src/tools/VisualizerClipMotionChecks.hpp",
+    "src/tools/VisualizerCompoundCacheChecks.hpp",
+    "src/tools/VisualizerCompoundChecks.hpp",
+    "src/tools/VisualizerCompoundEditingChecks.hpp",
+    "src/tools/VisualizerControlChecks.hpp",
+    "src/tools/VisualizerCreative50Checks.hpp",
+    "src/tools/VisualizerEditorHighPriorityChecks.inl",
+    "src/tools/VisualizerEditorOperationChecks.inl",
+    "src/tools/VisualizerEffectAnimationChecks.hpp",
+    "src/tools/VisualizerEffectPhaseChecks.hpp",
+    "src/tools/VisualizerExportAudioChecks.inl",
+    "src/tools/VisualizerExportPumpChecks.inl",
+    "src/tools/VisualizerGpuGallery.hpp",
+    "src/tools/VisualizerGroupBakeModelChecks.inl",
+    "src/tools/VisualizerGroupBakeRenderChecks.inl",
+    "src/tools/VisualizerGroupCachePhaseChecks.inl",
+    "src/tools/VisualizerHoverChecks.hpp",
+    "src/tools/VisualizerMaskChecks.hpp",
+    "src/tools/VisualizerMotionChecks.hpp",
+    "src/tools/VisualizerParticleIntegrationChecks.hpp",
+    "src/tools/VisualizerPreciseEditingChecks.hpp",
+    "src/tools/VisualizerReadbackChecks.inl",
+    "src/tools/VisualizerRejectedAdvanced.hpp",
+    "src/tools/VisualizerSpectrumRoutingChecks.hpp",
+    "src/tools/fml_bakecheck.cpp",
+    "src/tools/fml_performancecheck.cpp",
+    "src/tools/fml_proxycheck.cpp",
+    "src/tools/fml_queuecheck.cpp",
+    "src/tools/fml_rejectedrender.cpp",
+    "src/tools/fml_renderpixelcheck.cpp",
+    "src/tools/fml_timelinevideocheck.cpp",
+    "src/tools/fml_timelinevideopolicycheck.cpp",
+    "src/tools/fml_timelinevideopolicycheck.hpp",
+    "src/tools/fml_uitextcheck.cpp",
+    "src/tools/fml_visualizer_documentcheck.cpp",
+    "src/tools/fml_visualizer_hostcheck.cpp",
+    "src/tools/fml_visualizer_persistencecheck.cpp",
+    "src/tools/fml_visualizer_processcheck.cpp",
+    "src/tools/fml_visualizeruicheck.cpp",
+    "src/tools/fml_visualizerv2check.cpp",
+    "src/tools/stb_vorbis_impl.c"
+  ],
+  "currentFiles": {
+    ".gitignore": {
+      "bytes": 21,
+      "sha256": "7a36462037c7a47f964fb5defaf7631ca086765d2e2c5a61f93c789cde3a8518"
+    },
+    "build.bat": {
+      "bytes": 487,
+      "sha256": "e1f8db844907417b9f6a0dc26d075ac4a848c880e1d64c6896450efb8553773c"
+    },
+    "DESIGN.md": {
+      "bytes": 578,
+      "sha256": "f304a01fb0cf73fa9e4b09b3468d855af227ea4854a1feb5f89ac578ae16600f"
+    },
+    "FIXES.md": {
+      "bytes": 4568,
+      "sha256": "36b9dee8b165b1bab8635a76fbea9a66b134d5f5a77eb0366fe132dd8f1c0f31"
+    },
+    "FMLVisualizer.vcxproj": {
+      "bytes": 8134,
+      "sha256": "547d34902f75e5c5f693135141f970e501fb4eaefdb2a500cae0f678911a0ba8"
+    },
+    "setup_msvc.bat": {
+      "bytes": 1554,
+      "sha256": "b5a7dce983a7a26fc5063ac38ca76eb7dcb92e1ed9d888cf6ae9a64f7d3feb6b"
+    },
+    "THIRD-PARTY-NOTICES.md": {
+      "bytes": 1624,
+      "sha256": "fae564b955e8727c46f77f4e44b0747ce883c1a3bc9b356bf125c56369f313bc"
+    },
+    "third_party/json.hpp": {
+      "bytes": 1039546,
+      "sha256": "086ee65083883e83d916160d1545db748925b421aa72b59a1cbfc5b65521896a"
+    },
+    "third_party/miniaudio.h": {
+      "bytes": 4108168,
+      "sha256": "ac7af4de748b7e26b777f37e01cee313a308a7296a3eb080e2906b320cc55c89"
+    },
+    "third_party/pugiconfig.hpp": {
+      "bytes": 3060,
+      "sha256": "e6c51fbc9a765608bd214ea47d229d3bbd6b650036cdffc94b96b498c202495c"
+    },
+    "third_party/pugixml.cpp": {
+      "bytes": 363122,
+      "sha256": "5a8e166d87dabaf67047d4fa124b06a9f1c9b36236fd5de5fbf054f9c0767a2c"
+    },
+    "third_party/pugixml.hpp": {
+      "bytes": 57223,
+      "sha256": "0b7c94701df3d50981ffafe57f177c77b940e347c6e5d01073e4161f61299212"
+    },
+    "third_party/stb_image.h": {
+      "bytes": 283010,
+      "sha256": "594c2fe35d49488b4382dbfaec8f98366defca819d916ac95becf3e75f4200b3"
+    },
+    "third_party/stb_image_write.h": {
+      "bytes": 71221,
+      "sha256": "cbd5f0ad7a9cf4468affb36354a1d2338034f2c12473cf1a8e32053cb6914a05"
+    },
+    "third_party/stb_vorbis.c": {
+      "bytes": 192790,
+      "sha256": "4c7cb2ff1f7011e9d67950446b7eb9ca044f2e464d76bfbb0b84dd2e23e65636"
+    },
+    "src/fml_adapters/CodenameAdapter.hpp": {
+      "bytes": 6021,
+      "sha256": "917345da938d7cce1d88a10dfa60674e440fea04872dd5c2c383174f4316e160"
+    },
+    "src/fml_adapters/CodenameDifficultyAudio.hpp": {
+      "bytes": 3965,
+      "sha256": "c7543e916ebe1985543bcdfec66a3edff6d4d16f306799a0ed86d00a7fbf7ad7"
+    },
+    "src/fml_adapters/CodenameScripts.hpp": {
+      "bytes": 1408,
+      "sha256": "6c624a9b5ee93f236662f777f009e2091d9b65a4735c73561ceb7615430985c0"
+    },
+    "src/fml_adapters/CodenameSongAuthor.hpp": {
+      "bytes": 26044,
+      "sha256": "8681e3565c4e59fde912e1a4170a3f9dd59debf24e2e75507845901ec8a0546e"
+    },
+    "src/fml_adapters/EngineCompatibility.hpp": {
+      "bytes": 1445,
+      "sha256": "1147a94384ec04df81de6c36863a65fd49005de835f004c1cb5b3e86beb53cd4"
+    },
+    "src/fml_adapters/HxSourceAnalysis.hpp": {
+      "bytes": 3236,
+      "sha256": "a8e9810fd3e086e41f9eec3e0607dbcb9023768bad482f80ad570efa6d9f565d"
+    },
+    "src/fml_app/AnimationGif.hpp": {
+      "bytes": 1716,
+      "sha256": "45a10ec627a5c76055cd2ff6f10dc60188af1f4c8643507f84d440cef1d38fe9"
+    },
+    "src/fml_app/AuthoringGuardCheck.hpp": {
+      "bytes": 9208,
+      "sha256": "de2e6a6e8910ab23ba4407f913baba3a1eb0f90ed24ccab1b89771b110728c28"
+    },
+    "src/fml_app/AuthoringState.hpp": {
+      "bytes": 2876,
+      "sha256": "695c5169d82076167dc17a133940529c0907076186fa78d19db2dfc65c7696fd"
+    },
+    "src/fml_app/AutoCameraFrame.hpp": {
+      "bytes": 1913,
+      "sha256": "2c22b33d70a43c20edc260f39e736b42b33cdd1c460f5a97a6f8326f47ca545d"
+    },
+    "src/fml_app/ChartEditor.hpp": {
+      "bytes": 21210,
+      "sha256": "5058ee6343eb037a5dd0d1f55825ca2780aba698a909ada12a0796c309bf3a82"
+    },
+    "src/fml_app/ChartReferences.hpp": {
+      "bytes": 6869,
+      "sha256": "d47af2c6426edcc77fe00c347494289072ae0006dab637c842bf2559410f2713"
+    },
+    "src/fml_app/DiscordPresence.hpp": {
+      "bytes": 3260,
+      "sha256": "19b5f247bce363d543fe64600ba68613f7c565f99fe469e8d56c67a5bf1d0701"
+    },
+    "src/fml_app/FfmpegFinishPoll.inl": {
+      "bytes": 3285,
+      "sha256": "9bb50d87ca588a6b30ed20a5498dd0b4edb746b020f45f059d32deea82b6a1e2"
+    },
+    "src/fml_app/FfmpegFramePool.hpp": {
+      "bytes": 1396,
+      "sha256": "f143c3d574bed02846cc7b21cd8e4544bb62aee2b986223e41758e5a6d434481"
+    },
+    "src/fml_app/FfmpegPipe.cpp": {
+      "bytes": 14939,
+      "sha256": "a8e3ff60b5ba9541c6a67d229b5d86e9a361fab6d4d929d3271b31e278352207"
+    },
+    "src/fml_app/FfmpegPipe.hpp": {
+      "bytes": 5279,
+      "sha256": "514a23be5038c9d026ac866d1e43027bca1f5a1f04d724edbed37627a54f9fd3"
+    },
+    "src/fml_app/FfmpegQueuedInput.hpp": {
+      "bytes": 7184,
+      "sha256": "0a0e3001e38b2e256c60941667d900d5fc45e1ab5a8bfad2c1af632345de27a2"
+    },
+    "src/fml_app/FileDialog.cpp": {
+      "bytes": 11955,
+      "sha256": "92d0c1df54fb1e5c9cfeefa993146c734bf4b71f5c81649689e743145291f4c5"
+    },
+    "src/fml_app/FileDialog.hpp": {
+      "bytes": 3065,
+      "sha256": "087adaf332d9add4af7e23bd3664b84a79517d7e2e8dafe62fec0fe0c93cf716"
+    },
+    "src/fml_app/FrameProfiler.hpp": {
+      "bytes": 4542,
+      "sha256": "6deb3f7b1c1870c9e2cbeffd9e611e89cc47c77004a83fefbfe5c4805dbf5adc"
+    },
+    "src/fml_app/GifWriter.cpp": {
+      "bytes": 13747,
+      "sha256": "35c9d19f10abb97a57bf0c6b06a5e7e5a398f217697b900f46e73c0f729f389c"
+    },
+    "src/fml_app/GifWriter.hpp": {
+      "bytes": 1658,
+      "sha256": "db582d75df96b01c4e5722084cc9207a00ad9c5e95ede35be30a3ddeda927af7"
+    },
+    "src/fml_app/LooseSheet.hpp": {
+      "bytes": 8037,
+      "sha256": "7c317ae0b850c4d9936d93dcdf22aac719b2a636b9f2bfcdeb2f79606df5199e"
+    },
+    "src/fml_app/MountedSheet.hpp": {
+      "bytes": 3906,
+      "sha256": "4832a8d21bf92fae28becc037e1fc8a67f1e530b81b143a53c86f72946fa7a30"
+    },
+    "src/fml_app/Mp4Writer.cpp": {
+      "bytes": 16358,
+      "sha256": "396b1e29242d6b89dbf697a93c5ee831b5eda54499de4c53e7f66b702e8bbcc6"
+    },
+    "src/fml_app/Mp4Writer.hpp": {
+      "bytes": 3931,
+      "sha256": "b528550625b53c37a34f865e8cc327f03f1f5c9ee29a2e49e9847decd9bd56ec"
+    },
+    "src/fml_app/PreviewPlacement.hpp": {
+      "bytes": 9447,
+      "sha256": "b561f82688d5c6b6c88525640bfa708be986f0386a87afb5e5995e0512906e36"
+    },
+    "src/fml_app/PsychImport.hpp": {
+      "bytes": 43265,
+      "sha256": "49793e2c877160bf2be29a5051c75f06f0825a80b3ee63f28f24149cf7ed01e7"
+    },
+    "src/fml_app/PsychImportTest.hpp": {
+      "bytes": 17686,
+      "sha256": "cb7ca260cc083be23e1f482b44a0985fd88f644e8464f36d71679868103d3382"
+    },
+    "src/fml_app/Recents.cpp": {
+      "bytes": 6894,
+      "sha256": "46d92bee16d71f5464ef89f7a6c6f4d51949891a84cd1ad0964aab56df0e1163"
+    },
+    "src/fml_app/Recents.hpp": {
+      "bytes": 2615,
+      "sha256": "d271cec14402f1033e73dc8fb53bc11de3cf4550c01a1fb5ef3e95ea90510ed2"
+    },
+    "src/fml_app/SceneRecovery.hpp": {
+      "bytes": 11124,
+      "sha256": "9df76ab4b26b032550237acbadd1de5ed172fa72b08752ea9cbf47e1d8b1fad9"
+    },
+    "src/fml_app/SceneRecoveryUi.hpp": {
+      "bytes": 9596,
+      "sha256": "8b716069b819d4bd3cb4a2409f07ef27706e92f0d1ae32087a799e316aba531d"
+    },
+    "src/fml_app/SongBrowser.hpp": {
+      "bytes": 1172,
+      "sha256": "3a5ab3515b7b6068848abd2d57c14691dc7365c91dbc514d1f82ca51830b58ee"
+    },
+    "src/fml_app/SongPanel.hpp": {
+      "bytes": 17240,
+      "sha256": "b0a1cfa1ce19ab83ba7226c7f295a3d0a44d93f889d719edd3e54f58a994542b"
+    },
+    "src/fml_app/StageLayers.hpp": {
+      "bytes": 1873,
+      "sha256": "d165c871567715fdeddc5adf68457fe6d39df9d81460af632cdb1dd185dd1e7c"
+    },
+    "src/fml_app/UiPopup.hpp": {
+      "bytes": 2266,
+      "sha256": "78d076ab85d673b699ffe7ac610837d8c75c9cf9ac8d7ad8ac9b6e76a6262a9c"
+    },
+    "src/fml_app/UiText.cpp": {
+      "bytes": 303283,
+      "sha256": "34182222cacb3b333696c775fcc442b1e4d2ba6243700c916798ffa2401cbbd5"
+    },
+    "src/fml_app/UiText.hpp": {
+      "bytes": 10179,
+      "sha256": "fe0b87f0ef74af486f206326295c6d4de04f9f14fc10912a242902c41d5febbd"
+    },
+    "src/fml_app/VideoPreview.hpp": {
+      "bytes": 2580,
+      "sha256": "dad304118fd6b20227bc95b5743bc0032be6e3955ee5e0d08d27d0d1dc0bb0a2"
+    },
+    "src/fml_app/Visualizer.cpp": {
+      "bytes": 751856,
+      "sha256": "8843b6e5eac323da025757acfd3c5d7f03495a79b3c9634902b58779ccd4bbdd"
+    },
+    "src/fml_app/Visualizer.hpp": {
+      "bytes": 144717,
+      "sha256": "946c8197f887ed2fa13d2644880c14c43911fca32ae9fa807a48fccacce55977"
+    },
+    "src/fml_app/VisualizerBakeJob.hpp": {
+      "bytes": 2745,
+      "sha256": "a4a32b9b0265d39807a2a3cce2957a884e096c0a2689acca97fb9b0375cd9633"
+    },
+    "src/fml_app/VisualizerBakeStore.hpp": {
+      "bytes": 9442,
+      "sha256": "0f84df4ae22084424689e7bf9aad54538fc9860bd435f85ed4134f03a3b32e83"
+    },
+    "src/fml_app/VisualizerCharacterControls.cpp": {
+      "bytes": 1090,
+      "sha256": "36d5bbd0102e576943289fe868fdbcc30995f9dea55473517f5c24d4f086e49f"
+    },
+    "src/fml_app/VisualizerClipMotion.cpp": {
+      "bytes": 8622,
+      "sha256": "756f823fd55ade05c8894f378c7df0acb4b6da2df3dc80773f490f6f3ecb4174"
+    },
+    "src/fml_app/VisualizerClipMotionUI.cpp": {
+      "bytes": 11485,
+      "sha256": "35a775c7074c6e5e5a689db209fe725f7aafc613daf07ad7903ea7c4e084880f"
+    },
+    "src/fml_app/VisualizerCompoundCache.inl": {
+      "bytes": 7253,
+      "sha256": "29dd02f34a89e22d53e842601bb5be7f1b6614030b44e901b88cc7596b6d63e7"
+    },
+    "src/fml_app/VisualizerCompoundCacheDraw.hpp": {
+      "bytes": 271,
+      "sha256": "d5b60a6cce5274bfc9886ba56830b5847cb123a652bc10e6526019c6a0992be9"
+    },
+    "src/fml_app/VisualizerCompoundEditing.cpp": {
+      "bytes": 7605,
+      "sha256": "dfa3bfc9ab614ffd8560acb606bc79882813b5e350267ca80de076c957590ff1"
+    },
+    "src/fml_app/VisualizerCompounds.cpp": {
+      "bytes": 7752,
+      "sha256": "c0ff44b302629c666a3bf992e41c2aabba5297ad0848818fdeb3ecb846a3a325"
+    },
+    "src/fml_app/VisualizerContentTiming.cpp": {
+      "bytes": 10179,
+      "sha256": "e1cbcc912f61835f66252a5292457eba3efbe936a41bd433a7cecdcf5bc9dccb"
+    },
+    "src/fml_app/VisualizerCurves.cpp": {
+      "bytes": 21503,
+      "sha256": "1a02add0e826b2b7bdc2e9f201c35bf98d40dc944075741a7e9b5b4071a69ed0"
+    },
+    "src/fml_app/VisualizerDocumentIO.cpp": {
+      "bytes": 3131,
+      "sha256": "de246cd533067aa83a5b7c987f28bfe9663c8abb3c510b4db6436ec98444db67"
+    },
+    "src/fml_app/VisualizerDocumentTransaction.cpp": {
+      "bytes": 44669,
+      "sha256": "d1f8f9b12fffa18e22f585f404b9ea9af6b1ef76704508fcab4722e307d11fd7"
+    },
+    "src/fml_app/VisualizerEditorOperations.cpp": {
+      "bytes": 13276,
+      "sha256": "eb57aa2bd24f485c0ece7ce2929e5e443826ecffbfc25aa5bad1db5561080b01"
+    },
+    "src/fml_app/VisualizerEditorTools.cpp": {
+      "bytes": 10798,
+      "sha256": "3479ff902983e36e99a8680c9b6e4ff9267ae14056e277ad6cdba94832fdf089"
+    },
+    "src/fml_app/VisualizerEffectAnimation.cpp": {
+      "bytes": 15233,
+      "sha256": "cfca55e569b7e5ca47a89524fccee09e69477ef207250ba445aa04d5aa82c1c9"
+    },
+    "src/fml_app/VisualizerEffectBrowser.cpp": {
+      "bytes": 11016,
+      "sha256": "ef6e85abf997959443183096ca122bf7876113b2d1e9632c5d80715d0cf78443"
+    },
+    "src/fml_app/VisualizerEffectCatalog.cpp": {
+      "bytes": 30037,
+      "sha256": "031af866c0817b8cdd1a2690768738913ae077e9d2ba405ce76b7157ad44e057"
+    },
+    "src/fml_app/VisualizerEffectRegions.cpp": {
+      "bytes": 1598,
+      "sha256": "4a9dd69be2d8c319bbe61d46aec83bc084c43554df6223c970f216cfa81cae7e"
+    },
+    "src/fml_app/VisualizerEffects.cpp": {
+      "bytes": 32374,
+      "sha256": "28c7a584d15577456096aa73a8f83829d9708b788ea258e88ecee3ca0249b440"
+    },
+    "src/fml_app/VisualizerExportActions.cpp": {
+      "bytes": 4429,
+      "sha256": "29f1b25d102cbb7a790ee9dafa0b837cd69b2a60d6d13ac2b97df7095a1744b6"
+    },
+    "src/fml_app/VisualizerExportAudio.inl": {
+      "bytes": 4813,
+      "sha256": "d07078442e1f4ada8a6e9ce61d6a3daa83fbb5acf225193d2fcf82520e3d688a"
+    },
+    "src/fml_app/VisualizerExportAudioJob.hpp": {
+      "bytes": 345,
+      "sha256": "1eaabcd85e1dbf73b4bd016569492a5ae9123843908876fa106974bb298cfea1"
+    },
+    "src/fml_app/VisualizerExportPreflight.cpp": {
+      "bytes": 2538,
+      "sha256": "69c2615207eea2daa7cc12374e8621f0495db392d61158f4488e018239441451"
+    },
+    "src/fml_app/VisualizerExportPump.inl": {
+      "bytes": 1191,
+      "sha256": "0babc83a92b8b67ecca2cf7e4ca3e6dedd9d3d583ca2482cda94b6219633eabc"
+    },
+    "src/fml_app/VisualizerExportReadback.inl": {
+      "bytes": 1195,
+      "sha256": "12de92e7227383fd22066c2151f40c5386d1e3c4c73ae40764ca1d1767dec7b8"
+    },
+    "src/fml_app/VisualizerFfmpegExport.inl": {
+      "bytes": 2175,
+      "sha256": "458eb6ffef0c9961ea556cdf340b99f657fd2002ebc172cc85a1339b50ae0185"
+    },
+    "src/fml_app/VisualizerFrameEffects.cpp": {
+      "bytes": 4086,
+      "sha256": "80c1e252e98a618dbfe65909f9fa64e86dda37f9b159fb2e3f4b4fd0df76362d"
+    },
+    "src/fml_app/VisualizerGroupEditing.cpp": {
+      "bytes": 19262,
+      "sha256": "0d887d763343a0078e10ccd3399f4e14a9f146d8a84b4742d9b4c63ab6ac5409"
+    },
+    "src/fml_app/VisualizerGroupGeometry.cpp": {
+      "bytes": 4970,
+      "sha256": "28d762f3323a14fe6b8214bb0a2c29acf910f570f6532cebc8eec1def74e6270"
+    },
+    "src/fml_app/VisualizerGroups.cpp": {
+      "bytes": 15625,
+      "sha256": "a76aad4e2edb0e81a96d7826963ea59518cc911678c345f61c5736e227ad404b"
+    },
+    "src/fml_app/VisualizerHistory.cpp": {
+      "bytes": 5242,
+      "sha256": "76abb50eba5223c42fd98f28d5955a846d700202dbdce42efd3ff754d60bb5e9"
+    },
+    "src/fml_app/VisualizerHoverPreview.cpp": {
+      "bytes": 10603,
+      "sha256": "2bce44c080b9b06ac02e2c9acae157d54998de25033c4c3f7eb502477b639c90"
+    },
+    "src/fml_app/VisualizerKeyTiming.cpp": {
+      "bytes": 5487,
+      "sha256": "6cf62eff51fb6150a9ce0be2daa00ed0b8386978688e6cd07b4b12e741945709"
+    },
+    "src/fml_app/VisualizerLayerEditing.cpp": {
+      "bytes": 5546,
+      "sha256": "ee73e8956fb793690b00f3a899b52f69ae31888505bac112e9cd9de496878884"
+    },
+    "src/fml_app/VisualizerLayerKeyActions.cpp": {
+      "bytes": 5249,
+      "sha256": "2fbb75681073573405f0258fdd4c828e47a1d064057b84584ccbf95d73850bde"
+    },
+    "src/fml_app/VisualizerLayerPanel.cpp": {
+      "bytes": 6600,
+      "sha256": "e330615520752691d05ef66796b0ed7f28ffa9b9dce1f99ff4185f86b774dad4"
+    },
+    "src/fml_app/VisualizerLayouts.cpp": {
+      "bytes": 8246,
+      "sha256": "9f5a95d9afd8fd1706957475bd33b6d07ffaef9bded56930dc7ec77205ce2015"
+    },
+    "src/fml_app/VisualizerMasks.cpp": {
+      "bytes": 8649,
+      "sha256": "f8f38044639459b954071ffaca2ea498d2894686080400a42ae393aeb32060ca"
+    },
+    "src/fml_app/VisualizerMediaBrowser.cpp": {
+      "bytes": 13518,
+      "sha256": "e8389043d64646c6659575b2b5f8b3cdd421c8146f6f9391eff327932a88824c"
+    },
+    "src/fml_app/VisualizerMediaImport.cpp": {
+      "bytes": 729,
+      "sha256": "84d9d7cb53f0350a4992fc4059d15a29c7d8c44de9880025ce533f2bf903c66e"
+    },
+    "src/fml_app/VisualizerMidi.cpp": {
+      "bytes": 16137,
+      "sha256": "f7a83d2f9215cdd920138569c48a8ac421d9a960ad32e938a629dddc259a4226"
+    },
+    "src/fml_app/VisualizerMotion.cpp": {
+      "bytes": 9995,
+      "sha256": "8bcc906212b405fce25a0e3cf47c1651b8cf4b2e9f8b6d613331dc0117f41bcf"
+    },
+    "src/fml_app/VisualizerParameterAudio.cpp": {
+      "bytes": 10817,
+      "sha256": "da3a4577d675054172d48633410b7e08d23a743cc1d4673adf2e632c307a90cf"
+    },
+    "src/fml_app/VisualizerParticles.cpp": {
+      "bytes": 10176,
+      "sha256": "99bc863ebb0d63011fd1e838f5ae54cb40e1caf2080fc60f6b7a88dfc7ef7d0e"
+    },
+    "src/fml_app/VisualizerPatterns.cpp": {
+      "bytes": 63011,
+      "sha256": "f66b41a6855469bd0bf4d4e02783f7a366176e8b418fadb5874ddef73a005f08"
+    },
+    "src/fml_app/VisualizerPersistence.hpp": {
+      "bytes": 5993,
+      "sha256": "99ed4a079d99d08ff0ddc2dd2a1f28f2222c0128407c89ba3eeb804e7fa52e52"
+    },
+    "src/fml_app/VisualizerPreciseEditing.cpp": {
+      "bytes": 19172,
+      "sha256": "e7b35d2d4c118b73662bd50414c0de552bb000491c5aa25aa40b9039731d5bec"
+    },
+    "src/fml_app/VisualizerPresetWizard.cpp": {
+      "bytes": 8327,
+      "sha256": "dd3d7c789faa14771da7847c285e81e922f8245267922efd8ea3e3b49df9a261"
+    },
+    "src/fml_app/VisualizerPreviewQuality.hpp": {
+      "bytes": 4280,
+      "sha256": "a087a87eccfb3a14c3db95d7dbe9b13031ab7ac4b421b750fc10d35fc66e699a"
+    },
+    "src/fml_app/VisualizerProxyCache.hpp": {
+      "bytes": 8731,
+      "sha256": "6ca88312be18c273f8c89d71bd74f6eb21ca955326a5949001294f31bce4179b"
+    },
+    "src/fml_app/VisualizerProxyStore.hpp": {
+      "bytes": 5393,
+      "sha256": "56a327222c9e6465e6caf6f02c0f6a63067c78266388ac3a1d3deacc50654364"
+    },
+    "src/fml_app/VisualizerSegmentBake.cpp": {
+      "bytes": 26482,
+      "sha256": "51818c5c341c3a507161f1a3c16ab82397db73eb531135db0aebf1167bd87992"
+    },
+    "src/fml_app/VisualizerSourceEditing.cpp": {
+      "bytes": 2386,
+      "sha256": "9fcda38150b15f1e0603a4cfdccab3bdf955b193728ae74e94e9bd113c5a3413"
+    },
+    "src/fml_app/VisualizerSpectrum.cpp": {
+      "bytes": 3735,
+      "sha256": "0e55cfd4680861dde97a48ffede035d5c3e05154e1af3aebf0f6b7b3937989c7"
+    },
+    "src/fml_app/VisualizerSpectrumSources.cpp": {
+      "bytes": 7332,
+      "sha256": "3b9fd8608bb54ee3a785128e352249b13c1b2302e0ba890b6241436c3a9ee816"
+    },
+    "src/fml_app/VisualizerText.hpp": {
+      "bytes": 90524,
+      "sha256": "a2e689d335e31cbb106f9cee24ff1c416ebc744bcca4677d7bfa75369c0f264b"
+    },
+    "src/fml_app/VisualizerTextInspector.cpp": {
+      "bytes": 12655,
+      "sha256": "9136f6db0106c79445e8117c841030191c79a8964c29ac2a43402797509c8e30"
+    },
+    "src/fml_app/VisualizerTextStyles.cpp": {
+      "bytes": 2566,
+      "sha256": "b2d94d227e1c2915c7bc38b0c4a4fb14b4fe7a50b3d8cc4ec205c556a92f47e5"
+    },
+    "src/fml_app/VisualizerTimeline.inl": {
+      "bytes": 116862,
+      "sha256": "5431a9b804004fe6e4dd3d7ec606b9b81ab3a61b75fa730ee3e621420075fa1d"
+    },
+    "src/fml_app/VisualizerTimelineLayout.cpp": {
+      "bytes": 6136,
+      "sha256": "724c7dcc04b22e4af89d940da490ba93323de148ee3371192b6bfeb778132e83"
+    },
+    "src/fml_app/VisualizerVideo.cpp": {
+      "bytes": 22744,
+      "sha256": "c3a908243d8d7bf57feb5b464333033860f241088772b5d0af317d1e1a8a041b"
+    },
+    "src/fml_app/VisualizerVideoRuntime.hpp": {
+      "bytes": 736,
+      "sha256": "da5e27ad023cffa4b5c9f9a3a51728d5c9da1a1e6687006f9b29ef23476e90e5"
+    },
+    "src/fml_app/VisualizerVideoTime.cpp": {
+      "bytes": 5825,
+      "sha256": "f967b74ca98d551a25bf5f4054373e57e6061563fcd83a079a63d13380a6ea28"
+    },
+    "src/fml_app/VisualizerWidgets.hpp": {
+      "bytes": 4913,
+      "sha256": "8acbdf803f585037c1cec3daf1c043768a861d89d334e5eb359fe2840c1a60b9"
+    },
+    "src/fml_app/VisualizerWorkspace.cpp": {
+      "bytes": 55227,
+      "sha256": "1019706c582e6c335bc3ee3c320c0f37ecd0c47220aff2a441775e298a856e81"
+    },
+    "src/fml_app/WindowGeometry.hpp": {
+      "bytes": 1901,
+      "sha256": "dffc42cca4d1201f3ab495d11d127ab71cbcf87feab84d281f2b7c147ea0c338"
+    },
+    "src/fml_app/WindowPlacement.hpp": {
+      "bytes": 2748,
+      "sha256": "6929c6404e87efab2786b59a4c5ebc1512d9dedab67639fff51a17cdc6070562"
+    },
+    "src/fml_app/WorkspaceIndexer.hpp": {
+      "bytes": 5468,
+      "sha256": "2a613f78730ce553ae37b9a0c484d7f86a17573d43f3208385d49692582641c5"
+    },
+    "src/fml_app/WorkspaceTransition.hpp": {
+      "bytes": 3381,
+      "sha256": "38dfcf0ca36196b56dc5ae4c0e8217d44eaae4b78af2c2eb56ee648cc00c7690"
+    },
+    "src/fml_audio/AudioEngine.cpp": {
+      "bytes": 42149,
+      "sha256": "008e4dd7cbb742e5a44a9774c9900c7618e5b83bcbefc6e3f2583790c0351a64"
+    },
+    "src/fml_audio/AudioEngine.hpp": {
+      "bytes": 6980,
+      "sha256": "3cebbac6bbffd748042e05c2ea8276fd9cbca6976065b4cfc7b9dec1a0a6971c"
+    },
+    "src/fml_core/AudioPatternAnalysis.hpp": {
+      "bytes": 5354,
+      "sha256": "26409ed522e78caf1c0846560965a1158eab38ba2afe94db1a582be44490c2b5"
+    },
+    "src/fml_core/AudioSpectrumWindow.hpp": {
+      "bytes": 460,
+      "sha256": "210425a98f3e030e1d3e92524f981dc9da6366a0e684b093e2ab8c287574f193"
+    },
+    "src/fml_core/Chart.hpp": {
+      "bytes": 6859,
+      "sha256": "a03a96ea123183d1862c082e4a8d54c8fcd66dbccae7ea8df8a3899e8f346b02"
+    },
+    "src/fml_core/ChartDocumentIdentity.hpp": {
+      "bytes": 2252,
+      "sha256": "80a6e548146836bfca4964839835c982a4a4e322f7f11cc300faabe1846dc48d"
+    },
+    "src/fml_core/CreativeFx.hpp": {
+      "bytes": 13190,
+      "sha256": "f84952e2b13c13ad7b50ce1488197912f161c8fe28033503ca5ddc410dcac3ec"
+    },
+    "src/fml_core/CreativePassTiming.hpp": {
+      "bytes": 1902,
+      "sha256": "674cbc655ce1c7a44d56347e77f70bff754d5b03a42dc30e7c86ce10006a8837"
+    },
+    "src/fml_core/Diagnostics.hpp": {
+      "bytes": 4337,
+      "sha256": "d2a52722e62a531cc94bdc6c3f590f125041e751c2aa6200aa68562f8c074d61"
+    },
+    "src/fml_core/FrameReadbackPixels.hpp": {
+      "bytes": 998,
+      "sha256": "5d15f330646ca930757aa4ff1d8bd64d76e8e3236fd96ecb772266ebba2352d0"
+    },
+    "src/fml_core/Fx.hpp": {
+      "bytes": 6892,
+      "sha256": "a9fd392100906f477c3229461da25bf0ad9b34b91e23291216861e46b64faf10"
+    },
+    "src/fml_core/Hash.cpp": {
+      "bytes": 5324,
+      "sha256": "a1cf082784c167bf65f2520335053ac7869935d76e0c4dfa572c004a17370924"
+    },
+    "src/fml_core/Hash.hpp": {
+      "bytes": 534,
+      "sha256": "42c766b939e6e50f3b9ffe21474098196db7425e27741af0c0ea1af28447dea2"
+    },
+    "src/fml_core/Model.hpp": {
+      "bytes": 39978,
+      "sha256": "d712e86b336bb8989c8fe26df31322479fdb335c2ec1190a5f18cbd87319eaf2"
+    },
+    "src/fml_core/Pcm16WaveStream.hpp": {
+      "bytes": 3260,
+      "sha256": "964fa5c7e387e0a2a2cfffe1931626582991c8c4e37f48f7a5bc7461f9591575"
+    },
+    "src/fml_core/Pcm16WaveWriter.hpp": {
+      "bytes": 4230,
+      "sha256": "0cab37e3db82aee2c64f14ef33649644cb585e21f01c196d047b6cd66b9b9786"
+    },
+    "src/fml_core/PortDiagnostic.hpp": {
+      "bytes": 3954,
+      "sha256": "336d88e452e70581e643045654fa6c6700e600058839845e7d98e0ee8217fd6c"
+    },
+    "src/fml_core/ResolvedSong.hpp": {
+      "bytes": 3498,
+      "sha256": "b08e5e01c26e378841e312f8ddf325ea896360001d1d03b4b61b1a0ec68eb9fb"
+    },
+    "src/fml_core/TextEncoding.hpp": {
+      "bytes": 6881,
+      "sha256": "c7573d8aa4eb08d2a4fa935343ec4c820b2d22b365982d1d188bcc2cf7d21380"
+    },
+    "src/fml_core/Timings.hpp": {
+      "bytes": 1701,
+      "sha256": "923e2a1a6be5d8933e9e20fbd4d0beaf59e9ad750dd645bb9d4b5238e418b245"
+    },
+    "src/fml_core/VisualAdaptivePreview.hpp": {
+      "bytes": 1487,
+      "sha256": "07119c38a988b0f18f598cbe0bc2b9a8c2dfd41d04e929c73efe3eb54bb1bfe4"
+    },
+    "src/fml_core/VisualAffine2D.hpp": {
+      "bytes": 1200,
+      "sha256": "0aa19e12734dfc38a128064b2647392c1b9ec36f1ada25efd59bd85106e4fd05"
+    },
+    "src/fml_core/VisualAudioGroupBake.hpp": {
+      "bytes": 1070,
+      "sha256": "08bf04aa9819ee6a5730147515505ec2875edc4009d52a9164f32749ba3adae5"
+    },
+    "src/fml_core/VisualBakePlan.hpp": {
+      "bytes": 1795,
+      "sha256": "78f9910944edc1e09d86f225712c8f005e3c3f114c1c183acf50a2697ff48f29"
+    },
+    "src/fml_core/VisualCharacterTiming.hpp": {
+      "bytes": 497,
+      "sha256": "b620cd92d7374a23777584637f014ed04976865fed1a9d8e817dc741a4b9887d"
+    },
+    "src/fml_core/VisualClassicFx.hpp": {
+      "bytes": 3659,
+      "sha256": "79ae1fcd0f03e2d877640c5a8b856321e0250f79eddb50257f02f429eb55efde"
+    },
+    "src/fml_core/VisualClipMotion.hpp": {
+      "bytes": 3612,
+      "sha256": "96e546539093f18bf2790481742b007da15f3654a1828b73bb719782a414d0b4"
+    },
+    "src/fml_core/VisualClipMotionIO.hpp": {
+      "bytes": 3340,
+      "sha256": "8116b6de405b5959c2722224c3e63ccd85700ffd586343cc46b20b432eea1888"
+    },
+    "src/fml_core/VisualComposition.hpp": {
+      "bytes": 12284,
+      "sha256": "dae1384e2a12e83b828e12b143fc60d8726fbeae8c5acab565a56044f88f8785"
+    },
+    "src/fml_core/VisualContentTiming.hpp": {
+      "bytes": 562,
+      "sha256": "2964bb954a00bdd4a17ed31782d24280e5c78562a2ddf2c2afb019f4403fff6a"
+    },
+    "src/fml_core/VisualContentTimingJson.hpp": {
+      "bytes": 699,
+      "sha256": "c8ffe37e09a1dad12e4b31946f3587924d6f3e4667518999830a72025a88db91"
+    },
+    "src/fml_core/VisualControlIO.hpp": {
+      "bytes": 4673,
+      "sha256": "fded4e7c7bb85bfb38c4627e687fe38d384ccbbee3211701fede1b245e8cf3d5"
+    },
+    "src/fml_core/VisualCurveEditing.hpp": {
+      "bytes": 1976,
+      "sha256": "a24682fb3ce81a30dc61912fec49fe3977b708fa92b373ab65d21c6b3efb0245"
+    },
+    "src/fml_core/VisualEditorOperations.hpp": {
+      "bytes": 2544,
+      "sha256": "25e49f757753dd1ea1f1be12d7e937fe7ba84d32db51f0b9ba803cb35cf0d2d0"
+    },
+    "src/fml_core/VisualEffectPlacement.hpp": {
+      "bytes": 865,
+      "sha256": "677770d951d25f5945448b3c2fac2536eeafd5eec4969f8127d9e1354ba3afe5"
+    },
+    "src/fml_core/VisualEffectPlan.hpp": {
+      "bytes": 1089,
+      "sha256": "699e449de86d9b538ba3a6f1595ec084fb65c3dd69101f11d5a14b0b1774f610"
+    },
+    "src/fml_core/VisualExportCompletion.hpp": {
+      "bytes": 1709,
+      "sha256": "72700ab1eb2c8c9930522fd7f21384013af5cbfbad412aa5af73a841ace7f6e2"
+    },
+    "src/fml_core/VisualGroupTranslationBake.hpp": {
+      "bytes": 2682,
+      "sha256": "b4ad6968d4f8685460964c2120d2cc2a58e412c7e4255bba1c2fd44c84d5c563"
+    },
+    "src/fml_core/VisualHoverClock.hpp": {
+      "bytes": 721,
+      "sha256": "232948b39a320aeb9fad3b27a0628a0472126a347dfa36766e447e25e3da294e"
+    },
+    "src/fml_core/VisualImpulse.hpp": {
+      "bytes": 1231,
+      "sha256": "5e31f56c525dbe3fd143511f5f0b5fb45715b62f76514720d9622c43398492af"
+    },
+    "src/fml_core/VisualLayerEditing.hpp": {
+      "bytes": 6544,
+      "sha256": "77d63dc6959329c77368ce9928db2fda4085f8a5c16dcc78a82961b143e5a997"
+    },
+    "src/fml_core/VisualMask.hpp": {
+      "bytes": 353,
+      "sha256": "1454a9cd0d8fd19a35567763771078b136bcc930645e031387871b3f9adee44a"
+    },
+    "src/fml_core/VisualMaskIO.hpp": {
+      "bytes": 1208,
+      "sha256": "e7b2dcdfbc620542bbed59724b1848bf3274f95127d91a5971612af86dbe7362"
+    },
+    "src/fml_core/VisualMaskProperties.hpp": {
+      "bytes": 1142,
+      "sha256": "ea8799144b70205586479b74d7681716a3a7065ea19b752bf75af49c06fb5aee"
+    },
+    "src/fml_core/VisualMediaLibrary.hpp": {
+      "bytes": 1339,
+      "sha256": "c39e58c6e17009fec7c781ea354af8d25bff312149e4906fc84ccdfdfda1ab90"
+    },
+    "src/fml_core/VisualMediaValidation.hpp": {
+      "bytes": 1128,
+      "sha256": "4247ad775efb020129cfc109a12a5aac2a2d7c2edccf2cec290dd387bc30078f"
+    },
+    "src/fml_core/VisualParameterAudio.hpp": {
+      "bytes": 1901,
+      "sha256": "7c9c9eec7002d95a107273723962be317f6fd96153a7d5eeb3c3ba6c45d26009"
+    },
+    "src/fml_core/VisualParticles.hpp": {
+      "bytes": 11059,
+      "sha256": "507f657ca1889ca50d60019d245a65e29d4125a285a3ce05ec1b529b333cb8b7"
+    },
+    "src/fml_core/VisualParticleTriggers.hpp": {
+      "bytes": 3249,
+      "sha256": "5bb30f98d9356ae39931fc78972fb3a4a86bdcb8e6e7430276d2e8845020c894"
+    },
+    "src/fml_core/VisualPatternEditing.hpp": {
+      "bytes": 4515,
+      "sha256": "a8b735502229a3e118f6e797fcdc68bb04ea2df4e4f7ec8d654bf888f7f91660"
+    },
+    "src/fml_core/VisualPatterns.hpp": {
+      "bytes": 7359,
+      "sha256": "799aa1bf88b9055a0b6d2a2bf492cddb14505e2d08f6c7498b8d9b8b3642956d"
+    },
+    "src/fml_core/VisualPlacement.hpp": {
+      "bytes": 1911,
+      "sha256": "c61cb19ba99e22af0c40bea72575e7ddc985398a8c971817ac89f5bdca6a2eb6"
+    },
+    "src/fml_core/VisualPlaylistEditing.hpp": {
+      "bytes": 2686,
+      "sha256": "fc962487c9e50577128a850a640ce98e4971acbde0b590d4f66b1f97cd706000"
+    },
+    "src/fml_core/VisualPreviewResolution.hpp": {
+      "bytes": 362,
+      "sha256": "0d034a30866b849bb8d24f310da8f0871c1c5749220ef3d7d215e6b3d3db9825"
+    },
+    "src/fml_core/VisualRipplePlan.hpp": {
+      "bytes": 1046,
+      "sha256": "15d0c5ea03588e1ce458938c8b4626412c2e30d723677ad0c2443c3a8a98062c"
+    },
+    "src/fml_core/VisualSceneGraph.hpp": {
+      "bytes": 835,
+      "sha256": "8a0dd363a1f89729e8b936837258274e81ebece2c02d5cd57d103f136fddc674"
+    },
+    "src/fml_core/VisualSoftFilters.hpp": {
+      "bytes": 2176,
+      "sha256": "37c6c2dd194ce6026b04366467ec4bf5f9b2f92c01636a0f64ff66cbc9ec389b"
+    },
+    "src/fml_core/VisualSourceRange.hpp": {
+      "bytes": 828,
+      "sha256": "9485e2357ca9fa5ca0e80723f54e502d4eb03a0c23774fefb140ac52b0770c0b"
+    },
+    "src/fml_core/VisualSpectrumAnalysis.hpp": {
+      "bytes": 2414,
+      "sha256": "a422f0cd80fe783f0751736927aec4317c37cc0e1560b583843fde46d5cebc83"
+    },
+    "src/fml_core/VisualSpectrumCache.hpp": {
+      "bytes": 942,
+      "sha256": "b4cca3c77fef05d4ccb8d1b55622d21064ff1d47e0ad94969072d6aa16d88b46"
+    },
+    "src/fml_core/VisualSpectrumResponse.hpp": {
+      "bytes": 1497,
+      "sha256": "486524c8e718a9dfe21209bb9fafe123354e32781c98f3e3d706da2542db78b9"
+    },
+    "src/fml_core/VisualTextShape.hpp": {
+      "bytes": 1025,
+      "sha256": "6832aa890d0b6eec317649810ac462220138d647f7e0b12a85c159d2ab724933"
+    },
+    "src/fml_core/VisualTimelineLayout.hpp": {
+      "bytes": 2450,
+      "sha256": "e16a37a486d4a5127a28533fd3abc36e4d8a426c2b95ce5fa9d5ef8616824786"
+    },
+    "src/fml_core/VisualTimelineScope.hpp": {
+      "bytes": 1435,
+      "sha256": "2697b6849286a13b6656d26dcecd3e7bc7741d816bc2fb3e389440a529127831"
+    },
+    "src/fml_core/VisualVideoTime.hpp": {
+      "bytes": 3538,
+      "sha256": "e0eacc9259010a0f559f258d9cc1de8fe8301322ed16faf7dc675f259a7e7743"
+    },
+    "src/fml_formats/AnimateAtlas.cpp": {
+      "bytes": 26110,
+      "sha256": "af293fe656532d107efd4d1e6b45f0e3213668bb1f11add0612d0a09f893d128"
+    },
+    "src/fml_formats/AnimateAtlas.hpp": {
+      "bytes": 4447,
+      "sha256": "4312b5e4543d97d4f23b78d78cdb7b829aa36e1075f3d3deef5d98b172924ae6"
+    },
+    "src/fml_formats/BehaviorModule.hpp": {
+      "bytes": 3012,
+      "sha256": "b632d1d1b9244948954d26fca299bf9cf9b4a53c01f72dd82d5f46b7805040d7"
+    },
+    "src/fml_formats/ChartExchange.hpp": {
+      "bytes": 3311,
+      "sha256": "7aaf88a31abecce16d66de219a05af3fdb575ef405b096f0a9976c9a63987d9d"
+    },
+    "src/fml_formats/CodenameChart.hpp": {
+      "bytes": 1394,
+      "sha256": "cfd49960b4904d6c2cbd2b0b5a870e11c4efcbe4893236d0927aa16f4358d1dc"
+    },
+    "src/fml_formats/CodenameXml.hpp": {
+      "bytes": 1192,
+      "sha256": "da8e95103cdf46cae602a15695066f171ad36b0008e1cc17989ea9a7aec665ba"
+    },
+    "src/fml_formats/EventSchema.hpp": {
+      "bytes": 3130,
+      "sha256": "80ed115dabd0cfd15911dd39e454459592f0613b588f0e573a4e60b770bb6573"
+    },
+    "src/fml_formats/HealthIconFrames.hpp": {
+      "bytes": 7332,
+      "sha256": "f2881cd28dd0004b52f3d7aa422b66456a8851e79355e6f5d7cf68db47929e47"
+    },
+    "src/fml_formats/HscriptEmit.hpp": {
+      "bytes": 5273,
+      "sha256": "9b2ca463d38dc125634886628fffa15f3a5e2eb062fb6530174535c5a5d06dd7"
+    },
+    "src/fml_formats/LegacyChart.hpp": {
+      "bytes": 1764,
+      "sha256": "69d2dfa07e45f2f529731d02e5ec02197c052b86fcd33cc60b7fa5b45d989a4e"
+    },
+    "src/fml_formats/LuaAst.hpp": {
+      "bytes": 5063,
+      "sha256": "84c2b9dc90c7795934f1f956eb20231d186421689f6545cac4b8f55a13213b1e"
+    },
+    "src/fml_formats/LuaPort.hpp": {
+      "bytes": 3933,
+      "sha256": "f32b18b3fee96b8867b6fba3d8cb45b4d662e02ba20af83f6e810a7ce72b7ea5"
+    },
+    "src/fml_formats/MidiVisualEvents.hpp": {
+      "bytes": 9104,
+      "sha256": "20eb5f66f2b298b4818981c95a8dc0e684b1672c22245d0b75dff0ba89846c2d"
+    },
+    "src/fml_formats/MidiVisualPatterns.hpp": {
+      "bytes": 4874,
+      "sha256": "4729aafd833f1eec47adf6af9e6ddc07c5119fa62a6fb5189d446729b811672a"
+    },
+    "src/fml_formats/PixelIcon.hpp": {
+      "bytes": 6010,
+      "sha256": "95e36ee3943bc21b6da6402192a6ed9b49826545c360170f02d70f8af49e3b55"
+    },
+    "src/fml_formats/PortManifest.hpp": {
+      "bytes": 4323,
+      "sha256": "db2a58d7c8bdb6d063cf98d88a388ed06109fef1aeefa4c1d6733937cbed1b10"
+    },
+    "src/fml_formats/PortProject.hpp": {
+      "bytes": 2499,
+      "sha256": "ec436fa96666639c86cd4e637940a0490249be56b942a149d7e1da49aa94f85f"
+    },
+    "src/fml_formats/PortUndo.hpp": {
+      "bytes": 3178,
+      "sha256": "85a93d7575cb926b1402d22b529bf3b34af65afbef3865a8f2ba828a91855026"
+    },
+    "src/fml_formats/PsychBehaviorPlan.hpp": {
+      "bytes": 5242,
+      "sha256": "a8afe17148e751a40824f27318bb728ba7155d7e61368cd2a15d7a344b81cb00"
+    },
+    "src/fml_formats/PsychBehaviorSource.hpp": {
+      "bytes": 2027,
+      "sha256": "33c66cdf521acf4802678133174494764d3cb46682305b9970ebe8e5b55f0237"
+    },
+    "src/fml_formats/PsychBundle.hpp": {
+      "bytes": 16198,
+      "sha256": "b1cd708a4044bc7ed08cdbd386012443af69583685982d48600a153c8fb2dd83"
+    },
+    "src/fml_formats/PsychCharacter.hpp": {
+      "bytes": 6526,
+      "sha256": "6744dfb43e7a930d433366807064a644218eb2b0d9dd4107700e6b4bb06ff824"
+    },
+    "src/fml_formats/PsychCompat.hpp": {
+      "bytes": 2211,
+      "sha256": "0420b27d94a889c74f57226ebf614f27932961e6a9b0c12b56134ee95c9c35a8"
+    },
+    "src/fml_formats/PsychEngineStrings.hpp": {
+      "bytes": 27997,
+      "sha256": "d9ef201e61eca1ec0ebbc57cfa99c7bb788a15862fcbc4d930e5d17ab6e74979"
+    },
+    "src/fml_formats/PsychHaxeEvents.hpp": {
+      "bytes": 9103,
+      "sha256": "45d77c5b70d8cd4cfb53d60e3b12a4e87132f225dc95b7ce494d99ce976ab6c0"
+    },
+    "src/fml_formats/PsychHaxeSource.hpp": {
+      "bytes": 49004,
+      "sha256": "dce2eb84eff2a58855400e975f136c7b5ea5846a9f334c3ced34b189bcc703b9"
+    },
+    "src/fml_formats/PsychImportRecovery.hpp": {
+      "bytes": 19868,
+      "sha256": "2910ee9caac42dea455db1d4d291ef5f38ab54e815dc854ca1de113b7b52005e"
+    },
+    "src/fml_formats/PsychScriptDependencies.hpp": {
+      "bytes": 6977,
+      "sha256": "63cfcd3629ab3901d8b041e8782a043823921487bbaabcb3e64a4c9395ea7a57"
+    },
+    "src/fml_formats/PsychScriptLibrary.hpp": {
+      "bytes": 6448,
+      "sha256": "230a242efd7aec7688fa795479911f61f80eee646057724ccd7135beabb6c560"
+    },
+    "src/fml_formats/PsychScriptRelations.hpp": {
+      "bytes": 5125,
+      "sha256": "09f76e9d9741091f682cdb12a7b787473c65c8722d7310c6843b424f1a799061"
+    },
+    "src/fml_formats/PsychSongAudio.hpp": {
+      "bytes": 3647,
+      "sha256": "0f1d07ce3bc49f6d40ed7e253d67f5ca988bd28eccaf5fd08a9578f8a63088a6"
+    },
+    "src/fml_formats/PsychSource.hpp": {
+      "bytes": 16785,
+      "sha256": "668ac846c5aff86985eae2ea27e81984713d03b609efda914996e1c36bd4a449"
+    },
+    "src/fml_formats/PsychStage.hpp": {
+      "bytes": 5038,
+      "sha256": "59c32c2b41a461bdbe8147a3f474acc1136582d55cc8f98ba359c5bc8d8f49c9"
+    },
+    "src/fml_formats/PsychStageSource.hpp": {
+      "bytes": 17785,
+      "sha256": "8eff77b1345bfe83597ac830fe8770475fa43a2875f83223f8cb5d7813d8b2eb"
+    },
+    "src/fml_formats/PsychXmlModchart.hpp": {
+      "bytes": 1322,
+      "sha256": "17ef4ff258301cf7b38c659efd5c857d82c29ff9a50030afd785d58bde3520b3"
+    },
+    "src/fml_formats/SceneFlow.hpp": {
+      "bytes": 3358,
+      "sha256": "f6b7a3cfb21570d04217eaa1de7a10374fcb6b72559e2119a79cc9a0c14d9081"
+    },
+    "src/fml_formats/ShaderDefaults.hpp": {
+      "bytes": 2150,
+      "sha256": "6973c5351e5abb5a50e1dcf7a28cbbc39f9a1dfa52a647ca3f3b135973779d54"
+    },
+    "src/fml_formats/SongMeta.hpp": {
+      "bytes": 4819,
+      "sha256": "b39128def877d5bc9b3e9daa153e71869c5fd82a2e87950654742df5e47d00e3"
+    },
+    "src/fml_formats/SparrowAtlas.cpp": {
+      "bytes": 12536,
+      "sha256": "f467c369aa20a3469f77ce518fb01f313ef2d557ac3099439add3c6dc90f8940"
+    },
+    "src/fml_formats/SparrowAtlas.hpp": {
+      "bytes": 3720,
+      "sha256": "67c808cc0c0b885afeb5e926d365410a705d9969c92d39ae4974a232c0043909"
+    },
+    "src/fml_formats/TimingImport.hpp": {
+      "bytes": 3031,
+      "sha256": "e04c75f0aa052b61c351d1f88574775b21d18d7fc1a809de39b4d6138294f8bd"
+    },
+    "src/fml_formats/VisualParticleJson.hpp": {
+      "bytes": 3160,
+      "sha256": "732f42531ecabf2a5b3d643c329f35a58247dad0bf96166c7d5648c11479ccce"
+    },
+    "src/fml_formats/VisualPatternsJson.hpp": {
+      "bytes": 5026,
+      "sha256": "327c3defce39f8a55b1a7c13d86a76f4d8ae03d600d4162af61771fa628c57d5"
+    },
+    "src/fml_formats/VSliceExport.hpp": {
+      "bytes": 16165,
+      "sha256": "4c4550c269a83e35c8988c770788dd84115c20150528ce7eab54fec31ede3eb1"
+    },
+    "src/fml_formats/XmlModchartPort.hpp": {
+      "bytes": 14206,
+      "sha256": "8b74519c190811ae0c87a735144e28a981d87fa2b6e23224787441dc9af6c881"
+    },
+    "src/fml_io/AtomicFile.hpp": {
+      "bytes": 842,
+      "sha256": "4b5e9490fdc0736216824d53620f86d635128b8a7edf10abb8575e14133b797b"
+    },
+    "src/fml_io/AudioImport.hpp": {
+      "bytes": 1771,
+      "sha256": "97c446d8e23e17bb42c461fe7e8d35d8de2df2923a6e618ec65a292c8caed4bc"
+    },
+    "src/fml_io/SafeWrite.cpp": {
+      "bytes": 60190,
+      "sha256": "232dbb1b70efdfe736720df37e9ad1fc031f07f17e02c10381879ef2576a881a"
+    },
+    "src/fml_io/SafeWrite.hpp": {
+      "bytes": 7770,
+      "sha256": "615c733bb275cd2e3ed2e4a92aa2a033b69eab5b642026962b734767e24d5204"
+    },
+    "src/fml_io/SessionLog.hpp": {
+      "bytes": 2671,
+      "sha256": "5f609b79a5b1fc1223f554a95298119b825bd8be6b1e4054a78bf70051797568"
+    },
+    "src/fml_io/Vfs.cpp": {
+      "bytes": 33619,
+      "sha256": "ac59098d3b107c74ea805aaef3dd860f2ad343aeecc92ddb506b0a2dcc3fcb15"
+    },
+    "src/fml_io/Vfs.hpp": {
+      "bytes": 10092,
+      "sha256": "7181ef39338aebb9cf84f8c89ff2e9537ac9f196e44fc6251728de8f1443bf20"
+    },
+    "src/fml_io/Watcher.hpp": {
+      "bytes": 3352,
+      "sha256": "3c00bacde46ba993827fd796a02bda88435b30711bc45abdb700280b7ed389f4"
+    },
+    "src/fml_render/BlackBarsShader.hpp": {
+      "bytes": 1237,
+      "sha256": "36ea018cd1ba6531b3be77e7cb1a5684db2d89ea814eb23264e70d000aed40cf"
+    },
+    "src/fml_render/BlurPassShader.hpp": {
+      "bytes": 1237,
+      "sha256": "7183729599b2f9f28b275e8d85d3732fabde4ef252e6288e4e039f837cc122a1"
+    },
+    "src/fml_render/Creative50Shaders.hpp": {
+      "bytes": 3228,
+      "sha256": "27f9041dff284b09dc65232292f4b9bd53b6429300f114b886cf50e2a4b05f1c"
+    },
+    "src/fml_render/CreativeFxShader.hpp": {
+      "bytes": 11651,
+      "sha256": "bb890ef2caa69871060f1d87c4ef1c88b9d5d95ec7e19d2c3ceac797a79ef30d"
+    },
+    "src/fml_render/FxShaders.cpp": {
+      "bytes": 16637,
+      "sha256": "80c70f656defcf30da69ac59cefe0d6eec5858249110d4fda624d85906f0eaae"
+    },
+    "src/fml_render/FxShaders.hpp": {
+      "bytes": 4214,
+      "sha256": "b803365f379a9463e7e2adc96ca94b489cb02a0f764feb4282a1679b8b29cb9c"
+    },
+    "src/fml_render/GlRenderer.cpp": {
+      "bytes": 142110,
+      "sha256": "4d4e913e1b2620d428fcd26d85f91624837c63014a425f75fafaf6195c15ec09"
+    },
+    "src/fml_render/GlRenderer.hpp": {
+      "bytes": 33552,
+      "sha256": "8862cf79fdd7ab967be2ef44855045928d4f0e22a1708bd758734f832273c042"
+    },
+    "src/fml_render/GlRendererReadback.inl": {
+      "bytes": 2149,
+      "sha256": "a18d4946b590e9d3d94f920f5e0c2d5abe0e7ad2955e5a9a3ccdac8cfde2d9e7"
+    },
+    "src/fml_render/GpuFrameReadback.hpp": {
+      "bytes": 4935,
+      "sha256": "525575a0ef29be6d191cac2a31b1ba8bf109849858dd8a57f010c81b837c7480"
+    },
+    "src/fml_render/GpuPreviewTimer.hpp": {
+      "bytes": 2756,
+      "sha256": "3253f245a5ca2cb8056b5d6e81c6ab4cf6e5eb984b6ed9639def8ad33a5d121f"
+    },
+    "src/fml_render/ImGuiStagedTextures.hpp": {
+      "bytes": 693,
+      "sha256": "9849eaa7126549f6472d299f6a8f170b55b553cf31d4bb30e75c9ce244861e8a"
+    },
+    "src/fml_render/ShaderLibrary.hpp": {
+      "bytes": 6616,
+      "sha256": "9262ba211069ac71f91b08488546a0a04474572b5797e7ce0f991b829c9df5b1"
+    },
+    "src/fml_render/SharedTimelineVideoPool.hpp": {
+      "bytes": 2591,
+      "sha256": "b07c12e4579f5204a8aea00a60fec98f64ce29b54eeabcb1dfdcd9bd8f6181be"
+    },
+    "src/fml_render/TextRaster.cpp": {
+      "bytes": 21940,
+      "sha256": "cf3b23a60b9d1e79c136a20401dc2067da90d053039b6d284798ab4e0047d7c5"
+    },
+    "src/fml_render/TextRaster.hpp": {
+      "bytes": 4781,
+      "sha256": "286c444cb009c8b8a66f3fd6c6168cd28c5d84c16d7535082e7e517cab5f9cf0"
+    },
+    "src/fml_render/TimelineVideo.cpp": {
+      "bytes": 12058,
+      "sha256": "2ee6f633a7ab18460cbba8f8bd6716ead9f47f628518657e8315290268bba5a0"
+    },
+    "src/fml_render/TimelineVideo.hpp": {
+      "bytes": 4523,
+      "sha256": "785eaf2ae3fd6aa1a9e17a411c1cdfb6e72e93fb365306750f4f0e391bfa19e0"
+    },
+    "src/fml_render/TubeTVShader.hpp": {
+      "bytes": 2166,
+      "sha256": "9f0b07e4055a1d8e02fd83165a31103600f243ffe29cb33eb9f8d13da2e27989"
+    },
+    "src/fml_render/VisualizerCompoundCache.hpp": {
+      "bytes": 204,
+      "sha256": "c84987494928d58af39a41afe830110263763bb5a60909676f35a5b76f9dc04e"
+    },
+    "src/fml_render/VisualizerCompoundCacheGpu.inl": {
+      "bytes": 3415,
+      "sha256": "4caed9ca8acfa0eccb50728b69b49501e91e9c0600826bb479b58f3b09d05e8d"
+    },
+    "src/fml_render/VisualizerEffectRegion.inl": {
+      "bytes": 3331,
+      "sha256": "8be1cdd3aef4a75c3997b9ec9cf0bddc5bbb5195fa9cd70f5f15df20a6ba831a"
+    },
+    "src/fml_render/VisualizerExtraShaders.hpp": {
+      "bytes": 4691,
+      "sha256": "ec03e7d58ac9c155e493a97755ddcb76ff1849d981e44ab8cc9cd2d211614838"
+    },
+    "src/fml_render/VisualizerMaskShader.hpp": {
+      "bytes": 2962,
+      "sha256": "0d743dc79f9c971d2d13f24cbd774514499e661beae041f28e5418ad4315c410"
+    },
+    "src/fml_render/VisualizerPassShaders.hpp": {
+      "bytes": 3180,
+      "sha256": "ee2c77d13c635c151c4899c2ed17b5285c82eb30048fe8c284ac174886b555b9"
+    },
+    "src/fml_render/VisualizerRenderTargets.cpp": {
+      "bytes": 19604,
+      "sha256": "41faa2fa16eefc3cbedcc65dbc9db03806c2264d0794f9bbdeb5166ef9dd9da9"
+    },
+    "src/fml_render/VisualizerRenderTargets.hpp": {
+      "bytes": 1319,
+      "sha256": "3dca63dd0580c9d842461bb9616842485e4ca5232a2e8cafecfb18e7089ab268"
+    },
+    "src/fml_render/VlcVideo.cpp": {
+      "bytes": 21007,
+      "sha256": "c6c6fe55e43c71b19460197cf5de630c07c3d2deed9b5385bdca3b5aff2030b6"
+    },
+    "src/fml_render/VlcVideo.hpp": {
+      "bytes": 3118,
+      "sha256": "b9a1c6dbb9d5fe369469082869273d58eeed6e1f653f19da9e70693b06d08af2"
+    },
+    "src/fml_render/WindowCapture.hpp": {
+      "bytes": 2593,
+      "sha256": "dbce346591fbaa4c5ac37eb6410e713f5bece00f902541c2e6046ed325bd70a1"
+    },
+    "src/fml_runtime/CameraProjection.hpp": {
+      "bytes": 997,
+      "sha256": "34f27dd53772c9c842fb0b4b34f0e486b373dc1067d7c8fd3b6ffb4fb14bc06c"
+    },
+    "src/fml_runtime/EngineFingerprint.hpp": {
+      "bytes": 2663,
+      "sha256": "a57a46201bc8a6de86ef2f45ca600a467e850469a09716c9d72932f6970e8866"
+    },
+    "src/fml_runtime/Gameplay.hpp": {
+      "bytes": 19506,
+      "sha256": "adc5b9837684c6d27bcff17f0a3a14ad7805b921d908013785487c1ecacbe89c"
+    },
+    "src/fml_runtime/LibraryDependencies.cpp": {
+      "bytes": 14056,
+      "sha256": "2b9df56cd7a8060cf5b901093c75ff1fb19fd85d1731fb722b3019ecafc9e2f8"
+    },
+    "src/fml_runtime/LibraryDependencies.hpp": {
+      "bytes": 2181,
+      "sha256": "d3b7a3b0475b044db32ab0f09790ca9891cb206a8cf63ba6d9471354196d56d6"
+    },
+    "src/fml_runtime/PreviewGameplay.hpp": {
+      "bytes": 6957,
+      "sha256": "25d7d09a738bf1018277810e19142d067ca5ed7a297733df762adfed2ac98e54"
+    },
+    "src/fml_runtime/PreviewLayers.hpp": {
+      "bytes": 1373,
+      "sha256": "e5b24f2e4ec3797d467c40ed90f4add9f58f9341892f5044f9780aab76447379"
+    },
+    "src/fml_runtime/RuntimeBridge.hpp": {
+      "bytes": 8034,
+      "sha256": "da9644cec53548588a55471554c9ea9d0d72ced9ff0c05493df79c6545ffe6db"
+    },
+    "src/fml_runtime/RuntimeSession.hpp": {
+      "bytes": 22117,
+      "sha256": "5876fad713ab500303e574b86e5d31511d045221b6b3d682de01070c85dba844"
+    },
+    "src/fml_runtime/Scene.cpp": {
+      "bytes": 80293,
+      "sha256": "c41230e687f7fe1b69ae5da76a60645c654a829aa4db176d50117ea3f30b5cbf"
+    },
+    "src/fml_runtime/Scene.hpp": {
+      "bytes": 27412,
+      "sha256": "645377988b7591e143a16f66bc8fe508cca0d8b1c74787a8d20007cfdaf01ca3"
+    },
+    "src/fml_runtime/ScriptCoordinator.hpp": {
+      "bytes": 4996,
+      "sha256": "66246128f281b73bef651dc67452912b0b068b99864b62ec7c44385cc2108557"
+    },
+    "src/fml_runtime/ScriptHostClient.hpp": {
+      "bytes": 6287,
+      "sha256": "683cf0dd67a9ef5a621c9b624a0708e30259d13c372ca1b58846f7472ae2049b"
+    },
+    "src/fml_runtime/ScriptQueueBudget.hpp": {
+      "bytes": 2646,
+      "sha256": "9ab3b2d8a84927fea7ed1c95377a0565b99ab1fc94cc5898922d43fcac369696"
+    },
+    "src/fml_standalone/main.cpp": {
+      "bytes": 12267,
+      "sha256": "55dffa77f24fe79c6534d6b442704554f0a2f1ddbf74471a33a54b964c67a557"
+    },
+    "src/fml_standalone/SessionLog.hpp": {
+      "bytes": 3417,
+      "sha256": "ecdf6ccf827e3bb7d696ae95795a549c15e419bdbe66aa5c9c0cc1ac686a8ffc"
+    },
+    "src/fml_standalone/StandaloneAudioHost.hpp": {
+      "bytes": 7882,
+      "sha256": "1aa09d66af7fd4e6e7101660f79d1873e421ace2f67228cf7d7c0792c1645970"
+    },
+    "src/fml_standalone/VisualizerPerformanceProbe.hpp": {
+      "bytes": 2068,
+      "sha256": "172bc6999766a8ce4daabc2e87229c63043789fc8da900738dd3383c7b2a1589"
+    },
+    "src/fml_standalone/VisualizerStandaloneBridge.hpp": {
+      "bytes": 10767,
+      "sha256": "2685768b6add4fc41e35dc8082cd179d2f46c4bd90ad01b891cc6da157a8522e"
+    },
+    "src/tools/CreativePassTimingChecks.hpp": {
+      "bytes": 1398,
+      "sha256": "4bea2224c3a7bffb1606861f20a8da5cfdb71fc818d625fbcddc416eeceb99e2"
+    },
+    "src/tools/FfmpegPollingChecks.inl": {
+      "bytes": 4485,
+      "sha256": "96cab793a0afeaaf51e51b6f66b2cd5e7a878257ab812e58b9980d68bd2d170d"
+    },
+    "src/tools/fml_bakecheck.cpp": {
+      "bytes": 17586,
+      "sha256": "355c2b1717d1f8f16790514f6a3a87d76d2bbb3a4b3cd2e68851bd7490454f51"
+    },
+    "src/tools/fml_performancecheck.cpp": {
+      "bytes": 3004,
+      "sha256": "93af8473a9099fd8aedf146aca9475dcd6c36bcec6637c3ca690652b29fba760"
+    },
+    "src/tools/fml_proxycheck.cpp": {
+      "bytes": 2623,
+      "sha256": "8fd58876d0d06c0f5c5dc221572c853a1b5341580376c661d751bb5564cbb71e"
+    },
+    "src/tools/fml_queuecheck.cpp": {
+      "bytes": 6823,
+      "sha256": "417f1b9a960da87a14fe52688b44d7f8ed59475279651606c3098593b70aea88"
+    },
+    "src/tools/fml_rejectedrender.cpp": {
+      "bytes": 14614,
+      "sha256": "7a7c96196a53d2d381172f12cc6094a3f4a06fac4dd7d70eabdfb0eead0fed72"
+    },
+    "src/tools/fml_renderpixelcheck.cpp": {
+      "bytes": 50582,
+      "sha256": "427270c37b8b941a25011f12e6b100c28be6f6728cbd6c44493b864f746cab94"
+    },
+    "src/tools/fml_timelinevideocheck.cpp": {
+      "bytes": 6746,
+      "sha256": "7900bcd960e929814cc09b67986228fc22abefaddf1c692a789b91d3451c9d83"
+    },
+    "src/tools/fml_timelinevideopolicycheck.cpp": {
+      "bytes": 102,
+      "sha256": "6dfce30ec4b2abad1f048302786ce3e62dd34099dde80681db5df733e9edc3e0"
+    },
+    "src/tools/fml_timelinevideopolicycheck.hpp": {
+      "bytes": 6942,
+      "sha256": "f4dcdafb92c78ba0bbc5b00e65670dda3afa91c9e2da318560dd0a5d9681d4a3"
+    },
+    "src/tools/fml_uitextcheck.cpp": {
+      "bytes": 20788,
+      "sha256": "bb186244aec0471aceea8601bd1ba8c168bd38321b9cc666896c5241c64868d8"
+    },
+    "src/tools/fml_visualizeruicheck.cpp": {
+      "bytes": 33153,
+      "sha256": "d3ca4a7eadf2376396908cb6b65dbce84feb343d0f1f63b941671b4c69d7988a"
+    },
+    "src/tools/fml_visualizerv2check.cpp": {
+      "bytes": 14041,
+      "sha256": "dbb713643ced681f92fa80b3b512699a48a17c5ec14b5c20ece4130e929065d8"
+    },
+    "src/tools/fml_visualizer_documentcheck.cpp": {
+      "bytes": 4516,
+      "sha256": "f58d1ded645935be7a4134b425c016222b22a7492978c9a72dd6d9ca9b7d6d50"
+    },
+    "src/tools/fml_visualizer_hostcheck.cpp": {
+      "bytes": 3889,
+      "sha256": "f86cb3e9394e15ef44e1692ecf61200ab350fd22177041e42a301dd0e20793c0"
+    },
+    "src/tools/fml_visualizer_persistencecheck.cpp": {
+      "bytes": 3429,
+      "sha256": "d1877f8edee83b72b7e90db6fb278cd152e8127f0855369d25b90e2d64e9157e"
+    },
+    "src/tools/fml_visualizer_processcheck.cpp": {
+      "bytes": 1765,
+      "sha256": "c8aff6b2076e710c3a836a9dcb1bb57bb92bd19ef23b1d1d451432a90956bc2a"
+    },
+    "src/tools/PcmWaveStepChecks.inl": {
+      "bytes": 3523,
+      "sha256": "274da42c3280d839237398fba956419637358e6921d1ab31ab3c1874373d2bd4"
+    },
+    "src/tools/PcmWaveStreamChecks.inl": {
+      "bytes": 3305,
+      "sha256": "fa026556c4bc0db4aae5e66c28bcecaa3e1f904705a4795b800e213987321a6d"
+    },
+    "src/tools/stb_vorbis_impl.c": {
+      "bytes": 243,
+      "sha256": "4eb4949e0243a09731130dc7aee2cf848ca76835e15c7ac75f2b5d7f15bd041d"
+    },
+    "src/tools/VisualEditorOperationsChecks.hpp": {
+      "bytes": 3785,
+      "sha256": "3da595bcaaf6c8ec7582ed22c2aef46c231f807b917656a3b51f39871af4e208"
+    },
+    "src/tools/VisualizerAudioPreparationChecks.inl": {
+      "bytes": 4108,
+      "sha256": "57253aef72b9e75c4cf5d77eb5c865043e264a5f9ec8b8bc4e8a1b4f1865c011"
+    },
+    "src/tools/VisualizerBakeGpuChecks.inl": {
+      "bytes": 3690,
+      "sha256": "1deba6e36687be857ccfe14da4b52724c44576e46f20869a476dbcba8b4f0ada"
+    },
+    "src/tools/VisualizerClipMotionChecks.hpp": {
+      "bytes": 15408,
+      "sha256": "ba50dcf11dae511c719763d57ecc26035f9db933c908beab4904e06af404414c"
+    },
+    "src/tools/VisualizerCompoundCacheChecks.hpp": {
+      "bytes": 8906,
+      "sha256": "bbb34009a9afe2311666b3992f4aa3cf203384ddc86312660ed80ab9140d5b85"
+    },
+    "src/tools/VisualizerCompoundChecks.hpp": {
+      "bytes": 18274,
+      "sha256": "436fe43d587f46201f4ecace670c537a7da0a4ebb48d44fbc55ca13283bd70a2"
+    },
+    "src/tools/VisualizerCompoundEditingChecks.hpp": {
+      "bytes": 6569,
+      "sha256": "64ea51c6859f2e51c06458b0de6e7912ed13a26f2221335ffe2c76061e4f961a"
+    },
+    "src/tools/VisualizerControlChecks.hpp": {
+      "bytes": 17104,
+      "sha256": "b76dce096d7b6fc41655197f5a6af76ff271f92ccc604c72bf3ba76223b67274"
+    },
+    "src/tools/VisualizerCreative50Checks.hpp": {
+      "bytes": 12041,
+      "sha256": "8c0a3e816a8cd33aff1b09d4b04bd4a0f91b5d12e9ac1b2e78bec732f4640ddb"
+    },
+    "src/tools/VisualizerEditorHighPriorityChecks.inl": {
+      "bytes": 8095,
+      "sha256": "72f315de2b969e1bbcac380ec580de90dc4586508ea4b263a3175359ccafdd82"
+    },
+    "src/tools/VisualizerEditorOperationChecks.inl": {
+      "bytes": 5755,
+      "sha256": "fbeb14460d4b95edcec300d2510dd0b9534b82558fd49cb4bbf3a9ac0079798b"
+    },
+    "src/tools/VisualizerEffectAnimationChecks.hpp": {
+      "bytes": 10811,
+      "sha256": "77671b83ff5ba16990192e701a40da08754a5857003b425b15e72ac9d720baaf"
+    },
+    "src/tools/VisualizerEffectPhaseChecks.hpp": {
+      "bytes": 18428,
+      "sha256": "03247850782bdd2fac1811630803ebe54c3cf90cc6b56b95ff712225ae2ebf6f"
+    },
+    "src/tools/VisualizerExportAudioChecks.inl": {
+      "bytes": 2069,
+      "sha256": "dc16ce541b7d8452f8698844890df8c726a92da5882bfcda4574d803e1021e3b"
+    },
+    "src/tools/VisualizerExportPumpChecks.inl": {
+      "bytes": 3117,
+      "sha256": "bf3c7f5e8e8a2124c9a8e7621c5034885086c6860fce1901705026be62b540b0"
+    },
+    "src/tools/VisualizerGpuGallery.hpp": {
+      "bytes": 5183,
+      "sha256": "0d6bb0e710f20ed4cf7c473551a7f17acd8a25b6ec1a80970eacdfdaeebb3b32"
+    },
+    "src/tools/VisualizerGroupBakeModelChecks.inl": {
+      "bytes": 3809,
+      "sha256": "74755b3d2cf8e60f9ef4f8e4925bd456909b30acbb33e28d253e95e04c6f21c2"
+    },
+    "src/tools/VisualizerGroupBakeRenderChecks.inl": {
+      "bytes": 3246,
+      "sha256": "b739cf2cf911e43664849f4712a720c9ad115ecd9083b12105d2f86e952496e7"
+    },
+    "src/tools/VisualizerGroupCachePhaseChecks.inl": {
+      "bytes": 11185,
+      "sha256": "9ed5f7a6f70c536a1bb65a93b4d73a4f894f1f64a4f08442a71a28c51820194c"
+    },
+    "src/tools/VisualizerHoverChecks.hpp": {
+      "bytes": 5243,
+      "sha256": "c2d51413906d3086975b591b07978153151fd1779ada961309f831ba79799ba2"
+    },
+    "src/tools/VisualizerMaskChecks.hpp": {
+      "bytes": 17881,
+      "sha256": "783e2e8b722fc87b2b3e542e3729541068e287d758db9a44b10b40d08430dc17"
+    },
+    "src/tools/VisualizerMotionChecks.hpp": {
+      "bytes": 3165,
+      "sha256": "4eeea9c832ab9f5f7e3af69ee6686ea3a31e2a402a2f63219cc8e52e9e49b8ee"
+    },
+    "src/tools/VisualizerParticleIntegrationChecks.hpp": {
+      "bytes": 4854,
+      "sha256": "e08635bf72506798b83f5961c89a21675173db938ff6b86580f2153982810852"
+    },
+    "src/tools/VisualizerPreciseEditingChecks.hpp": {
+      "bytes": 23734,
+      "sha256": "fcd69cdfb873eb0efb24e221bbfe85415e61d86f77681d423a6bb1be8630faac"
+    },
+    "src/tools/VisualizerReadbackChecks.inl": {
+      "bytes": 8632,
+      "sha256": "5d3abc8417ac9199a2dfb04966a890ee13fe7b179a8969e62faf1690a3fefcc0"
+    },
+    "src/tools/VisualizerRejectedAdvanced.hpp": {
+      "bytes": 12615,
+      "sha256": "d249c6c4bfac6360b177d0b60b72ae45a0f4b04417334e19ff455431b7805971"
+    },
+    "src/tools/VisualizerSpectrumRoutingChecks.hpp": {
+      "bytes": 4786,
+      "sha256": "4b86759331db998a68f5d8ff0346ae8d402a56f9195e12fd7d1d7014c5ceae6e"
+    },
+    "src/tools/VisualParticleChecks.hpp": {
+      "bytes": 16477,
+      "sha256": "6862b078eba1dbcf23f892901be428ecb9ffe4d3dc9efce8d7ebb2792ba57e37"
+    },
+    "src/tools/VisualPerformanceChecks.hpp": {
+      "bytes": 6125,
+      "sha256": "0e9cdc2b68f489c1848ad7062899facf081e744d5808368d61828f0eeabf1414"
+    },
+    "src/tools/VisualTimelinePerformanceChecks.hpp": {
+      "bytes": 5175,
+      "sha256": "24fb564d3fd06b8372d0804d44cc4ea692350c76e82f09963ea1c7e52cfb80a7"
+    },
+    "third_party/imgui/imconfig.h": {
+      "bytes": 12699,
+      "sha256": "5755e1b8d6ab0d7811a9d7cac0f509878b51fc5ee77e09bd0f235bcb414971e7"
+    },
+    "third_party/imgui/imgui.cpp": {
+      "bytes": 1298040,
+      "sha256": "0f1c3fe6bb6d25b1b609c15231c50e7c068a76c88cf68e415e8ae8b049a55259"
+    },
+    "third_party/imgui/imgui.h": {
+      "bytes": 468065,
+      "sha256": "a99b41a3d3cb7375ca2b620664df8ebbff28abf45dfc76809282e866a877a09d"
+    },
+    "third_party/imgui/imgui_draw.cpp": {
+      "bytes": 383879,
+      "sha256": "3972b7ef530cfde159c6ed59b8ea3c496bc3941126f1bfc4711f6355b03be29b"
+    },
+    "third_party/imgui/imgui_impl_opengl3.cpp": {
+      "bytes": 62258,
+      "sha256": "dc2152bb7dbe1acdd55e578ae98135c683cbf97278afc97048dfe61b07f8fd85"
+    },
+    "third_party/imgui/imgui_impl_opengl3.h": {
+      "bytes": 4704,
+      "sha256": "f2d77843bd2d067a20c9915d15cec305d5510e4bfee0df0cd474a51278516a14"
+    },
+    "third_party/imgui/imgui_impl_opengl3_loader.h": {
+      "bytes": 41175,
+      "sha256": "d3aa3e1f3d23c8c88817832e17d8dd0f2d0b599ae28430067c3fad563b8b7cd5"
+    },
+    "third_party/imgui/imgui_impl_sdl3.cpp": {
+      "bytes": 67190,
+      "sha256": "c51764f6a87e795c3844be254739c6b80f5345299972209c0a1578cf7068631d"
+    },
+    "third_party/imgui/imgui_impl_sdl3.h": {
+      "bytes": 4403,
+      "sha256": "a7716305e9312d32d7ffb7806555d3ba518c6df6dbf26077d5f6a6e022c6efe5"
+    },
+    "third_party/imgui/imgui_internal.h": {
+      "bytes": 337331,
+      "sha256": "77ad450240462bec37e45291abad588388ac23b6847865f6a71ee1af04afd840"
+    },
+    "third_party/imgui/imgui_tables.cpp": {
+      "bytes": 270243,
+      "sha256": "10861e7ef0d093b22bfae970d26c1bcc5aba0c0cb1a1285b872e62a5902ad4f0"
+    },
+    "third_party/imgui/imgui_widgets.cpp": {
+      "bytes": 562806,
+      "sha256": "2a980a2cfc5ad66cf6cb0f63545c4d7bda5ca04d1bca67b516fcd7e21666e955"
+    },
+    "third_party/imgui/imstb_rectpack.h": {
+      "bytes": 20346,
+      "sha256": "889b396795202d1457560a797a7242e96f6f132d4b88ca2d69be58bf05e1771f"
+    },
+    "third_party/imgui/imstb_textedit.h": {
+      "bytes": 60111,
+      "sha256": "a985f5fa0ed97353d493b497961e9eef52082edcd045cf6954b69990ec9d0741"
+    },
+    "third_party/imgui/imstb_truetype.h": {
+      "bytes": 199503,
+      "sha256": "c51a0f7e7ea760f2366bd3752635ec58e21fccfec4a832501639990ba6ce0528"
+    },
+    "third_party/miniz/miniz.c": {
+      "bytes": 26637,
+      "sha256": "6a0314b68c9b804f33e27d89aa3144ef7724fd787043ba8c95d1b19be2d64afd"
+    },
+    "third_party/miniz/miniz.h": {
+      "bytes": 28905,
+      "sha256": "f4a1c9924def38eb2da543add6077c90acae3f3e8775d348abc953ff659b5f89"
+    },
+    "third_party/miniz/miniz_common.h": {
+      "bytes": 2618,
+      "sha256": "fa5bf07d72efa51640f9d8ee11431fd2538e6218aea9e9328905edeb54187997"
+    },
+    "third_party/miniz/miniz_export.h": {
+      "bytes": 126,
+      "sha256": "358f75ba24138c6c6316102c5c964f078e43d0108aa3a8cf21d3ec95a7718d48"
+    },
+    "third_party/miniz/miniz_tdef.c": {
+      "bytes": 77128,
+      "sha256": "69e4d7c2774708cf695cec4ace4bfb0bc3d00479c615d62fdacbe4a1669239b0"
+    },
+    "third_party/miniz/miniz_tdef.h": {
+      "bytes": 10932,
+      "sha256": "13574142e909c529c3c08bbd76be8ac23939370e08fdc9837e635b2e00b4883d"
+    },
+    "third_party/miniz/miniz_tinfl.c": {
+      "bytes": 41415,
+      "sha256": "457e745d8fef9657b07e4c641548b49f029d54dd70d3fc83568253f51194cda4"
+    },
+    "third_party/miniz/miniz_tinfl.h": {
+      "bytes": 8845,
+      "sha256": "ef18f995b0151095a0e9ed718114bd03437c607b302ee979a9d371f157bacf8a"
+    },
+    "third_party/miniz/miniz_zip.c": {
+      "bytes": 213144,
+      "sha256": "c89273ef53c5ecb5170f18fb3c3e32da0255e5925949866c50a04d136c547ae3"
+    },
+    "third_party/miniz/miniz_zip.h": {
+      "bytes": 27196,
+      "sha256": "eff19da6bcd7e127bb4447bf67a6093a6e589ee496fd251a444ec3b58c1d86f4"
+    },
+    "third_party/SDL3-3.4.14/LICENSE.txt": {
+      "bytes": 884,
+      "sha256": "1c040b8271b37e5076359f8fd54240e371114112924d2df81ef87c7d6a1dfdfd"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL.h": {
+      "bytes": 2986,
+      "sha256": "d41d33f800f843362af4ec6e22b49691f30d65535ee57c5190429ea00e5136b4"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_assert.h": {
+      "bytes": 28361,
+      "sha256": "0832e7ba5084c0aaaee64bfaed031b05be07bcdd399e28f69c04c9bbd2dbf19a"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_asyncio.h": {
+      "bytes": 23450,
+      "sha256": "acec5e4c8cbcfe8dc371adb63ad986ff3521685bca9b683ac4cc18ed13b1e840"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_atomic.h": {
+      "bytes": 26048,
+      "sha256": "42b130672823adfe1225f7b68d65919444a21b618c86b40e9d44e027db29de9e"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_audio.h": {
+      "bytes": 98065,
+      "sha256": "244fa8da51ac74d9c01414de18e35ce4371c2e15250c8e450ffe4d67d62d16f3"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_begin_code.h": {
+      "bytes": 18082,
+      "sha256": "00e0196d5356ca8c38557d8d473c78735aacb4412ba0c6d1012e8df387270e28"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_bits.h": {
+      "bytes": 4352,
+      "sha256": "028c845f51fe13238072778a282514f824d24622f4af0b0af63a3811271d0912"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_blendmode.h": {
+      "bytes": 9342,
+      "sha256": "3a3e25b43bb2ab520b59a50c101a06f4ce17af27e2250a4dfd6cb296c973c3d1"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_camera.h": {
+      "bytes": 21109,
+      "sha256": "e317c60e7bff8db50358d021813661a9c7de36ac11f655f21fb45b2cf3b3cd2a"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_clipboard.h": {
+      "bytes": 12441,
+      "sha256": "6351b0b419168c98f95d2f131bc2f2208fbe0171ab32085488d25adffe8f6e37"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_close_code.h": {
+      "bytes": 1567,
+      "sha256": "67aeed66c5310ac5dc62bc0f1c03713719f28529033cde6bb668d5964d179c27"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_copying.h": {
+      "bytes": 984,
+      "sha256": "b5113ee040521690fecda79e1e00d078166d2ec2632153a8ee498f3bcbf40886"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_cpuinfo.h": {
+      "bytes": 11359,
+      "sha256": "9307452eccae54d8bf35dff79daa2e804e29f244e2208c5e7932dfadcf3e8c12"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_dialog.h": {
+      "bytes": 14538,
+      "sha256": "b81aaf26316299bd9bfb1017c48a5d4b6fe525c64d0058821b70b3223df579db"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_dlopennote.h": {
+      "bytes": 8786,
+      "sha256": "10449e075868d279114658d3024300b1e59d42ec98cb2374949ba18478544df4"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_egl.h": {
+      "bytes": 108941,
+      "sha256": "f477f952afad531447dc644d95fb564505d4c2c11d3e246a1affbceabaf779bc"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_endian.h": {
+      "bytes": 20162,
+      "sha256": "19405eb59c29e5a4eb69afdcf3c38bd678fcf5660a529ec0b8015a82ba602d91"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_error.h": {
+      "bytes": 7095,
+      "sha256": "c3fb65e2899d341f84ab3a0bbe99646d51efab252290fff28ce36ffc7b5f9a34"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_events.h": {
+      "bytes": 71634,
+      "sha256": "bb51b7035b41462b8040ce17677fddc90dd0a1ff3ecd8e97086f474f0be9baa1"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_filesystem.h": {
+      "bytes": 22921,
+      "sha256": "594df8cacd921611186fe9251c4771bb5a9733d36bdd3e821c2fd9382857097a"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_gamepad.h": {
+      "bytes": 59615,
+      "sha256": "55350e07e9569d70a25643e578edb53bce60867aebb2a3550b00250033f60a8b"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_gpu.h": {
+      "bytes": 181916,
+      "sha256": "209f37565e01ec0231b4f97a4ca24d157efa33a6454753fcdc255fdb43f54553"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_guid.h": {
+      "bytes": 3430,
+      "sha256": "556ed320776337ef8af8fada3e3fe4a795dddc2abfb7f4813830acb3272d879e"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_haptic.h": {
+      "bytes": 45075,
+      "sha256": "b44f466ce6ffc44f4390c02c0688b9462ea48c0150373a4187c9c4eaf3829e95"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_hidapi.h": {
+      "bytes": 22043,
+      "sha256": "129fcc4b99aca44a30dccb0d1c653c1a0b018f3e57d3547c414c81db7de508af"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_hints.h": {
+      "bytes": 169611,
+      "sha256": "55e08ab2d465c8741244a3ea02dca17de001360302b2876a5b295662997cb2a2"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_init.h": {
+      "bytes": 20850,
+      "sha256": "54f65b10221de0e1ee59b99d01661a56472bc9abb05690c0d5bd787670965a8d"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_intrin.h": {
+      "bytes": 13860,
+      "sha256": "66f00cfb3259e0207d32d608bc326f2aeb25fc96d5223e26ff5501d0efc5bd82"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_iostream.h": {
+      "bytes": 53548,
+      "sha256": "81f8719b82f61d00a96dac7b97313115172e82e05361878dbcbaad96e334aed8"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_joystick.h": {
+      "bytes": 51596,
+      "sha256": "de936f3314f39bb02aaf3afc758aa3af7cf5cd2152c2265369d7dc5abca1f1bb"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_keyboard.h": {
+      "bytes": 21492,
+      "sha256": "b7664fb34abcf86f669edf4fd5fdef2d58fa025f49d91b4743888f192c519d8d"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_keycode.h": {
+      "bytes": 26697,
+      "sha256": "82c54f5b995c952d6bda3dae6a409d0115b604ee17da3c77de8fe62dbb9c8e60"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_loadso.h": {
+      "bytes": 5182,
+      "sha256": "14246190e220d2ec52c40a586ceb571ee928215d09e1d82b260675da3a94634f"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_locale.h": {
+      "bytes": 4524,
+      "sha256": "a65538f0a78a6fc5477c41a0ef359c8b57eacf03c2998d48cac48dd7645bd6f8"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_log.h": {
+      "bytes": 16982,
+      "sha256": "15f28418f4fe636b41f78541bd73217c32ec0e11a2ef0f39c2ba8033fc3702cf"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_main.h": {
+      "bytes": 27472,
+      "sha256": "cc1b4a1ad67b6e090951babc392548ce9cd7e5a33618f262f567a51659239ff9"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_main_impl.h": {
+      "bytes": 5846,
+      "sha256": "e2084e6e8ca5ef1c6948ae2de406e82c0df45bf910c90260433abaa24f232970"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_messagebox.h": {
+      "bytes": 8178,
+      "sha256": "124139156dc7887b3f6fc5f8dfd45b9711d4d834204baa20dec89aebba522918"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_metal.h": {
+      "bytes": 3354,
+      "sha256": "0689f189d73dc0b9b314013f77505cbeca10d96b23556a057ee8d676b46d8983"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_misc.h": {
+      "bytes": 2919,
+      "sha256": "3302ddfec11a0f2a1d9e0eda88f6f23ca189cf93d401a01ca826bfcad160e6ec"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_mouse.h": {
+      "bytes": 31719,
+      "sha256": "6caff19a4841afc5cab4254e94a73de874a331a6539f87d2d2c61a7c5e5d7e5b"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_mutex.h": {
+      "bytes": 36760,
+      "sha256": "c0218aeee31ba40f4f2990dfff5184d22cdd39907da834027d31f75f3a50a32e"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_oldnames.h": {
+      "bytes": 80730,
+      "sha256": "59cb5dde7a441d0b208c52f12f73a949dd747ce6b053f31b356cb64cef20e6dc"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_opengl.h": {
+      "bytes": 126683,
+      "sha256": "a8e7681bfff83d2156b4f088b792789c30da791ce4581c7ae64545e80a3522a1"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_opengles.h": {
+      "bytes": 1244,
+      "sha256": "d0bec38800302d14ae08dfd3afc3a26d409c95555d77ace5efb64ebfaecb2b08"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_opengles2.h": {
+      "bytes": 1615,
+      "sha256": "cf3445a371fbe8ed9d1c03c929e050d21e450e853f9c9cde8ed3f7dedb442552"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_opengles2_gl2.h": {
+      "bytes": 42938,
+      "sha256": "d6ec44b1d73f3afce3a20ac6976db7fb3dac656c5190f0b563e4ce90d79a15aa"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_opengles2_gl2ext.h": {
+      "bytes": 241221,
+      "sha256": "4fc5b0034dcde9c125922e3e70d01489a6b335076856ee660294e1a6305a3719"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_opengles2_gl2platform.h": {
+      "bytes": 646,
+      "sha256": "4779be999acd1904458238f09c86983b7960ac40e612e05db2db97db615f1e0f"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_opengles2_khrplatform.h": {
+      "bytes": 11131,
+      "sha256": "7b1e01aaa7ad8f6fc34b5c7bdf79ebf5189bb09e2c4d2e79fc5d350623d11e83"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_opengl_glext.h": {
+      "bytes": 864070,
+      "sha256": "1abb28891c9b0661b6ff3749de2671da5fe12beb5bcb1833b2d6bdf5c89ecdf8"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_pen.h": {
+      "bytes": 8289,
+      "sha256": "30cf6dacd1a7ce079c4c2e53df32f85ecdf1f4056fce08089abc26208bb32055"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_pixels.h": {
+      "bytes": 59712,
+      "sha256": "a4c17ec0b7bd9ddd631cad62cb38bae7d3e1f2b9522914a816a5e86433691ade"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_platform.h": {
+      "bytes": 1963,
+      "sha256": "9a95a10a7f3c3d8f4958ebaded5c5e3b154f75c7351b1002e32429bc7dd28501"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_platform_defines.h": {
+      "bytes": 12169,
+      "sha256": "ab5692c00d4aca81466688a6c9abe7f5154070b6118f48a67490d81dff6ad36e"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_power.h": {
+      "bytes": 4229,
+      "sha256": "ed0346c3c7454da4e305feb5a650a0859053442c68b388dc60848e002b86f3e2"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_process.h": {
+      "bytes": 18490,
+      "sha256": "a52b5af99b1130189c3510269ba73d8288b55feb4b7086a1614cfad395794655"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_properties.h": {
+      "bytes": 20371,
+      "sha256": "f66e621b2b9d7d9c8126bfbc31a50f90f515ddf9e090b6e1cc6ea24b343bdd4a"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_rect.h": {
+      "bytes": 19081,
+      "sha256": "f5a5c39fbffd41eadbeb50e2ddfa4ffe655ff14241a23e4f20de4cce48e82d6e"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_render.h": {
+      "bytes": 127837,
+      "sha256": "29b5c4a477bf5d20043ed58cd3d32cc71d2ea435edde85cbfeeee94d608d626f"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_revision.h": {
+      "bytes": 2043,
+      "sha256": "86c07ade111c1cb8f89e2d2d57cbebd0372d203bc104f4b6275e2f9e108a0b7a"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_scancode.h": {
+      "bytes": 17246,
+      "sha256": "d5e3bb25b523b61ed354189919f2bcb058f0f2fa08e0529ce8e21480937c8ca5"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_sensor.h": {
+      "bytes": 10498,
+      "sha256": "8c91002fc95799b820d07671541c97c012f77bcf8eb16f624e717142fa051c72"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_stdinc.h": {
+      "bytes": 205971,
+      "sha256": "e0d5fca5b28872c2bb67daed0d4c3ad38d349a5a790b85193f02b917f941ce35"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_storage.h": {
+      "bytes": 25967,
+      "sha256": "fbb7342d44526e0bb683fb645910eb1d3fcffd1468b9c823b0654ef424ba60f0"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_surface.h": {
+      "bytes": 70993,
+      "sha256": "8c4c6f4127b663b38167be0e431a6015533d9b792f8df42e213b8ec9a1d3ba96"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_system.h": {
+      "bytes": 30121,
+      "sha256": "81d78f7a087bb1d122565b2310ad139a3672d372e3d1c4a615b00c2403edeb90"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test.h": {
+      "bytes": 1954,
+      "sha256": "6d16a15e84da000b0015aebd50ded8f30e519ebcbc02f02a0b8c0f0079cbd86e"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_assert.h": {
+      "bytes": 3196,
+      "sha256": "016c81211ca7d724e7482d55914900ec25d72efe3117e363f069aa7ae167866a"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_common.h": {
+      "bytes": 8804,
+      "sha256": "8c0c8f322c93a76beebcb69bd73526a0cd8841532c8f8926e61956b8ae881623"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_compare.h": {
+      "bytes": 2778,
+      "sha256": "d4f06234ec5734cea2ecfe0513cb6ecd1c7e13b3bd04a5f5940763dfd0b9c140"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_crc32.h": {
+      "bytes": 3614,
+      "sha256": "7d5b4fc7c7bea9e7355198c1b479700ce078a0e2a6aad4ef1cdd767c06407c16"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_font.h": {
+      "bytes": 5505,
+      "sha256": "14079a136e0399c71e6b148ce80c6a9b0e392cc1851c6ce8ef7736d4b0c9b42b"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_fuzzer.h": {
+      "bytes": 13205,
+      "sha256": "ad78531a4fe77dbff98fe0d9183ee09622a322d0ecff27aa1fdc07acba99d3b1"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_harness.h": {
+      "bytes": 5374,
+      "sha256": "81f1fe6472b312b3e0a3394e2cc39ac84ef06655dbf3c1265c5bc01a7c0c0c06"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_log.h": {
+      "bytes": 2571,
+      "sha256": "001e91743189c4468dd3e93afcb4ccd55f09bd28ed794611323bee41530c7ff7"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_md5.h": {
+      "bytes": 4633,
+      "sha256": "6df30087ddab5d65f291d7f3faa7000eb88ba64c66e971112a8adaf085e9b6dd"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_test_memory.h": {
+      "bytes": 1942,
+      "sha256": "70cf38368fbf637e191933138a9663097ed22579b73b2382d3290b753c8300c6"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_thread.h": {
+      "bytes": 23725,
+      "sha256": "b5f2b2d88729338cb0c1e95398f112bccbb343fcf960e2dae080e3695be1be76"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_time.h": {
+      "bytes": 8739,
+      "sha256": "db6dd02434f0b099748e728d1145486888659087e7742f7367da9e4d1120c771"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_timer.h": {
+      "bytes": 14683,
+      "sha256": "60a809df30e0c549a91b986f517ff94515ab80a529db95d97655a2c417f0f927"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_touch.h": {
+      "bytes": 6353,
+      "sha256": "e69c97c2fc210f1e8eab7199173097b4f4196a3ea4a39e1d08a48a145cc92132"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_tray.h": {
+      "bytes": 17471,
+      "sha256": "00fe9d97cef15acc3adb18a85689a619178c74df12990090da475c4f7e0e12a1"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_version.h": {
+      "bytes": 5810,
+      "sha256": "07830cb7cb8cb86db52eb00c07b95827385c340bc0d667861cbbb89c360678c1"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_video.h": {
+      "bytes": 142159,
+      "sha256": "e4a25b506dfb5b0657edc264b7130cfea3bad0abc0265e280e046f9ec4dcaeaf"
+    },
+    "third_party/SDL3-3.4.14/include/SDL3/SDL_vulkan.h": {
+      "bytes": 11897,
+      "sha256": "a0d1b8c6a2a7982e419dbdb8ea60fce09e99390238634ca117d82442953a4e1c"
+    },
+    "third_party/SDL3-3.4.14/lib/x64/SDL3.dll": {
+      "bytes": 2842624,
+      "sha256": "9fa7bcb4c3667bfe4cf5e5b740a1da708151af0d499c2d0afee50c9874ba181c"
+    },
+    "third_party/SDL3-3.4.14/lib/x64/SDL3.lib": {
+      "bytes": 283572,
+      "sha256": "237e514cf888a996fe088338dffaa25a9f6bdc1a0952e898fa4df00a0967d182"
+    }
+  },
+  "scope": "Working standalone bug-fix tree; not a packaged developer/public release. Base integration deferred to a Demo 0 update."
+}
