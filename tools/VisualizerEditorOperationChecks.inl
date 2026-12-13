@@ -1,0 +1,45 @@
+{
+    VisualizerEditor e;e.resetProject(12000,false);e.m_fitDurationToContent=false;
+    for(int i=0;i<3;++i){e.addText();auto& l=e.m_layers.back();l.startMs=i*2000;l.endMs=i*2000+1000;l.track=77;l.audioSourceMs=91+i;
+        l.tracks[int(LayerProperty::X)].keys={{l.startMs,300,0},{l.endMs,400,1}};
+        auto effect=e.makeEffect(EffectType::Bloom,l.startMs,l.endMs);effect.audioBand=EffectAudioBand::Off;l.effects={effect};}
+    const int a=e.m_layers[0].id,b=e.m_layers[1].id,c=e.m_layers[2].id;
+    e.addText();e.m_layers.back().startMs=2000;e.m_layers.back().endMs=3000;e.m_layers.back().track=99;
+    const int other=e.m_layers.back().id;const auto otherBefore=e.m_layers.back();e.resetHistory();
+    const auto before=e.serializeDocumentText();
+    check(e.closeTrackGaps(b,1500,false),"editor closes gap on the actual shared timeline row");
+    check(e.m_layers[e.layerIndexById(a)].startMs==0 && e.m_layers[e.layerIndexById(b)].startMs==1000 && e.m_layers[e.layerIndexById(c)].startMs==3000,"gap closing shifts complete suffix exactly once");
+    check(e.m_layers[e.layerIndexById(other)].startMs==otherBefore.startMs && e.m_layers[e.layerIndexById(other)].endMs==otherBefore.endMs,"same channel but different timeline track remains unchanged");
+    check(e.m_layers[e.layerIndexById(b)].audioSourceMs==92 && e.m_layers[e.layerIndexById(b)].effects[0].startMs==1000 && e.m_layers[e.layerIndexById(b)].tracks[int(LayerProperty::X)].keys[0].atMs==1000,"gap closing retains source offsets and shifts all key clocks");
+    const auto closed=e.serializeDocumentText();e.undo();check(e.serializeDocumentText()==before,"gap operation has one complete undo");e.redo();check(e.serializeDocumentText()==closed,"gap operation supports redo");
+    check(e.closeTrackGaps(c,0,true) && e.m_layers[e.layerIndexById(c)].startMs==2000,"close all removes remaining track hole");
+    e.applyDocumentText(before);e.m_layers[e.layerIndexById(c)].locked=true;e.resetHistory();const auto locked=e.serializeDocumentText();
+    check(!e.closeTrackGaps(b,1500,false) && e.serializeDocumentText()==locked,"locked later clip cancels complete move atomically");
+    e.applyDocumentText(before);e.selectLayer(e.layerIndexById(a));e.m_layers[0].startMs=1000;e.m_layers[0].endMs=3000;e.m_layers[0].x=123;e.m_layers[0].color={{.2f,.7f,.9f,.4f}};
+    e.m_layers[0].tracks[int(LayerProperty::X)].keys={{1000,123,0},{2000,456,1}};
+    e.m_layers[0].effects[0].startMs=1500;e.m_layers[0].effects[0].endMs=2500;
+    e.copyLayerAttributes();auto& target=e.m_layers[e.layerIndexById(b)];target.startMs=4000;target.endMs=8000;target.source="keep-original.png";target.text="Keep title";
+    const auto targetId=target.id;const auto targetSource=target.source;const auto targetText=target.text;
+    e.m_pasteTransform=true;e.m_pasteColor=true;e.m_pasteEffects=true;e.m_pasteAnimation=true;e.m_pasteAudio=false;e.resetHistory();
+    const auto original=e.serializeDocumentText();
+    check(e.pasteLayerAttributes({b,b}),"attribute paste deduplicates target IDs");
+    const auto& pasted=e.m_layers[e.layerIndexById(b)];
+    check(pasted.id==targetId && pasted.source==targetSource && pasted.text==targetText && pasted.startMs==4000 && pasted.endMs==8000 && pasted.audioSourceMs==92 && pasted.track==77,"paste preserves target identity, source, content, timing and track");
+    check(pasted.x==123 && pasted.color[1]==.7f && pasted.tracks[int(LayerProperty::X)].keys[0].atMs==4000 && pasted.tracks[int(LayerProperty::X)].keys[1].atMs==5000,"paste aligns animation to target start without stretching");
+    check(pasted.effects[0].id!=e.m_layers[0].effects[0].id && pasted.effects[0].startMs==4500 && pasted.effects[0].endMs==5500,"pasted effects get new IDs and relative timing");
+    const auto after=e.serializeDocumentText();e.undo();check(e.serializeDocumentText()==original,"attribute paste is one undo transaction");e.redo();check(e.serializeDocumentText()==after,"attribute paste supports redo");
+    e.m_layers[e.layerIndexById(c)].locked=true;const auto lockPaste=e.serializeDocumentText();
+    check(!e.pasteLayerAttributes({b,c}) && e.serializeDocumentText()==lockPaste,"locked target prevents partial attribute application");
+    e.m_pasteTransform=e.m_pasteColor=e.m_pasteEffects=e.m_pasteAnimation=e.m_pasteAudio=false;
+    check(!e.pasteLayerAttributes({b}) && e.serializeDocumentText()==lockPaste,"empty attribute categories preserve project");
+    e.m_pasteTransform=true;++e.m_documentSerial;check(!e.pasteLayerAttributes({b}),"attribute snapshot cannot cross document sessions");
+    e.m_layers[e.layerIndexById(b)].locked=false;e.resetHistory();
+    check(e.setClipFade(b,false,false,1000,2),"video fade duration and curve adjust independently");
+    check(std::abs(clipFade(e.m_layers[e.layerIndexById(b)],4250)-.0625f)<1e-6f,"video fade uses selected curve");
+    check(e.setClipFade(b,true,false,1000,3) && std::abs(audioFade(e.m_layers[e.layerIndexById(b)],4250)-.4375f)<1e-6f,"audio fade keeps a curve independent of video");
+    const auto encoded=e.serializeDocumentText();check(nlohmann::json::parse(encoded)["version"]==11,"nonlinear fades require version 11");
+    VisualizerEditor reopened;check(reopened.applyDocumentText(encoded) && reopened.m_layers[reopened.layerIndexById(b)].audioFadeInCurve==3 && reopened.m_layers[reopened.layerIndexById(b)].fadeInCurve==2,"nonlinear fades survive reopening");
+    check(e.setClipFade(b,false,true,999999,1) && e.m_layers[e.layerIndexById(b)].fadeOutMs==4000,"fade length clamps to clip duration");
+    e.m_layers[e.layerIndexById(b)].locked=true;const auto keepFade=e.serializeDocumentText();
+    check(!e.setClipFade(b,false,false,0,0) && e.serializeDocumentText()==keepFade,"locked clip rejects fade changes");
+}
